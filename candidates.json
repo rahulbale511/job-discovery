@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-27",
- "count": 30,
+ "generated": "2026-11-28",
+ "count": 28,
  "jobs": [
   {
    "refnr": "12811-2386512-S",
@@ -58,36 +58,6 @@
    "prelim": 4
   },
   {
-   "refnr": "21376-00003e02f54001-S",
-   "title": "Werkstudent in der Software- und Elektronikentwicklung (modellbasierte Softwareentwicklung) (m/w/d)",
-   "employer": "AMAZONEN-Werke H. Dreyer GmbH & Co. KG",
-   "city": "Hasbergen, Kreis Osnabrück",
-   "region": "NIEDERSACHSEN",
-   "published": "2026-11-24",
-   "updated": "2026-11-24T14:26:28.564",
-   "apply_url": "https://amazone.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21376-00003e02f54001-S",
-   "posted_via": "Amazonen Werke H. Dreyer SE & Co. KG",
-   "fulltime_flag": true,
-   "topic_hits": [
-    "ros2"
-   ],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung",
-    "informatik",
-    "software"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-11-24",
-   "description_excerpt": "Werkstudent in der Software- und Elektronikentwicklung (modellbasierte Softwareentwicklung) (m/w/d) am Standort Hasbergen-Gaste bei Osnabrück Seit über 140 Jahren produziert AMAZONE Hightech für die Landwirtschaft. Jeden Tag vertrauen Kunden in mehr als 70 Ländern auf AMAZONE-Maschinen, um die weltweite Nahrungsmittelversorgung zu sichern. Als innovationsgetriebenes Familienunternehmen verbinden wir Tradition mit Fortschritt und entwickeln gemeinsam mit unseren Mitarbeitenden die Zukunft der Landtechnik. Du möchtest nicht nur Theorie lernen, sondern aktiv an der Entwicklung moderner Landtechnik mitwirken? In deiner Rolle als Werkstudent unterstützt du unser Team bei der modellbasierten Softwareentwicklung und bringst deine Ideen direkt in die Praxis ein. Werde Teil von AMAZONE und gestalte innovative mechatronische Systeme mit uns. Deine Aufgaben / Das bewegst du bei uns - Softwareentwicklung: Du unterstützt den Entwicklungsprozess für Softwarelösungen in mechatronischen Systemen und arbeitest aktiv an innovativen Funktionen mit - Modellbasierte Entwicklung: Du modellierst physikalische Systeme und Funktionseinheiten mit modernen Tools wie Matlab/Simulink - Modulkonzeption: Du entwickelst und realisierst Softwaremodule auf Basis modellbasierter Ansätze - Integration & Testing: Du integrierst Softwarelösungen in bestehende Maschinensysteme und testest diese in enger Abstimmung mit angrenzenden Fachbereichen - Zusammenarbeit: Du arbeitest eng mit interdisziplinären Teams aus So",
-   "prelim": 3
-  },
-  {
    "refnr": "12265-528280_JB5307202-S",
    "title": "Werkstudent (m/w/d) Elektrotechnik",
    "employer": "FERCHAU GmbH Niederlassung Mannheim",
@@ -114,36 +84,6 @@
    "preferred_state": true,
    "first_seen": "2026-11-27",
    "description_excerpt": "Starte noch heute deine IT- und Engineering-Karriere bei FERCHAU und entwickle die Innovationen von morgen. Wir suchen dich: als Werkstudent:in, der:die unser Team in der Niederlassung Mannheim optimal supportet. Als Studierende:r unterstützt du unser Expertenteam und bringst dich mit deinem Know-how ein. MAKE THE DIFFERENCE - join our team! ## Werkstudent (m/w/d) Elektrotechnik **Dein Aufgabengebiet** * Unterstützung bei der Erstellung von Stromlaufplänen und Leitungssätzen * Einarbeitung in die Bordnetzstruktur komplexer Systeme * Abstimmung technischer Details mit internen und externen Kolleg:innen * Erstellung und Pflege von Materiallisten für Projekte * Dokumentation technischer Arbeitsschritte und Ergebnisse * Aufbau, Inbetriebnahme und Wartung von Prüfständen * Anwendung handwerklicher Tätigkeiten wie Crimpen, Löten und Messen * Durchführung von CAN Restbus-Simulationen mit Vector-Tools **Das erwartet dich bei uns** * Flexible Arbeitszeitgestaltung durch Gleitzeitregelungen, Teilzeitmöglichkeiten und z. T. Vertrauensarbeitszeit * Fachliche und persönliche Weiterentwicklungsmöglichkeiten * Networking und einfach Spaß haben bei Teamevents, Weihnachtsfeiern oder Sommerfesten * Ankommen und wohlfühlen mit unserem Onboarding-Programm **Das bringst du mit** * Laufendes Studium im Bereich Elektrotechnik oder vergleichbares Studium * Grundkenntnisse im Umgang mit Stromlaufplänen und Leitungssätzen * Erste Erfahrung im Aufbau elektrischer Schaltungen wünschenswert * Kenntnisse ",
-   "prelim": 2
-  },
-  {
-   "refnr": "10000-1208781309-S",
-   "title": "Werkstudent Data & Visualisierung (m/w/d)",
-   "employer": "V4Smart GmbH & Co. KG",
-   "city": "Nördlingen",
-   "region": "BAYERN",
-   "published": "2026-11-24",
-   "updated": "2026-11-24T14:58:57.932",
-   "apply_url": "http://www.arbeitsagentur.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208781309-S",
-   "posted_via": "arbeitsagentur.de",
-   "fulltime_flag": false,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "data",
-    "development",
-    "entwicklung",
-    "informatik",
-    "python"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-11-24",
-   "description_excerpt": "# Werkstudent Data & Visualisierung (m/w/d) **Electric Power, Human Driven** **V4Smart** steht für Innovation, Performance und modernste Batterietechnologie. Gemeinsam mit rund **400 Mitarbeitenden** entwickeln und produzieren wir **Hochleistungs-Li-Ion Rundzellen** für anspruchsvolle High-Performance-Anwendungen. **Werde Teil unseres Teams und gestalte mit uns die Zukunft!** **Das erwartet dich bei der V4Smart** - **Dashboard Management:** Pflege, Aktualisierung und Qualitätssicherung der bestehenden Grafana-Dashboards - **Dashboard Governance:** Strukturierte Aufnahme und Aufbereitung neuer Dashboard-Anforderungen als Entscheidungsgrundlage für das zuständige Governance-Gremium - **Dashboard Development:** Konzeption, Umsetzung und kontinuierliche Weiterentwicklung neuer Dashboards in enger Abstimmung mit den jeweiligen Fachbereichen - **Data & AI Innovation:** Entwicklung und Umsetzung eigener Projekte zur Integration von KI-gestützten Funktionen sowie zur Verbesserung von Datenaufbereitung, Analyse und Visualisierung **Das macht dich aus** - Du absolvierst derzeit ein Studium im Bereich Wirtschaftsinformatik, Informatik, Wirtschaftsingenieurwesen, Data Science, Mechatronik oder einer vergleichbaren Fachrichtung - Du besitzt fundierte Kenntnisse in Programmier-Hochsprachen, insbesondere Python sowie Visualisierungsprogrammen, vorzugsweise Grafana - Du besitzt Erfahrung mit der Visualisierung von Produktionsdaten - Erste Erfahrungen mit AWS Cloud-Systemen und Datenbanken wi",
    "prelim": 2
   },
   {
@@ -422,29 +362,29 @@
    "prelim": -2
   },
   {
-   "refnr": "10000-1208781182-S",
-   "title": "Werkstudent Quality (m/w/d)",
-   "employer": "V4Smart GmbH & Co. KG",
-   "city": "Nördlingen",
+   "refnr": "14927-b4mg1v-S",
+   "title": "Werkstudent - Bereich Entwicklung (m/w/d)",
+   "employer": "HEINE Optotechnik GmbH & Co. KG",
+   "city": "Gilching",
    "region": "BAYERN",
-   "published": "2026-11-24",
-   "updated": "2026-11-25T14:05:14.320",
-   "apply_url": "http://www.arbeitsagentur.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208781182-S",
-   "posted_via": "arbeitsagentur.de",
-   "fulltime_flag": false,
+   "published": "2026-11-28",
+   "updated": "2026-11-28T07:02:19.464",
+   "apply_url": "https://jobs4us.de/jobad/werkstudent-bereich-entwicklung-_b4mg1v",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-b4mg1v-S",
+   "posted_via": "max reach HR Ltd.",
+   "fulltime_flag": true,
    "topic_hits": [],
    "core_hits_in_title": [],
    "broad_hits": [
-    "daten"
+    "entwicklung"
    ],
    "broad_only": true,
    "german_hard_required": false,
    "german_b_level_mentioned": false,
    "english_mentioned": false,
    "preferred_state": true,
-   "first_seen": "2026-11-24",
-   "description_excerpt": "# Werkstudent Quality (m/w/d) **Electric Power, Human Driven** **V4Smart** steht für Innovation, Performance und modernste Batterietechnologie. Gemeinsam mit rund **400 Mitarbeitenden** entwickeln und produzieren wir **Hochleistungs-Li-Ion Rundzellen** für anspruchsvolle High-Performance-Anwendungen. **Werde Teil unseres Teams und gestalte mit uns die Zukunft!** **Das erwartet dich bei der V4Smart** **Einpflege von Dokumenten in PRIMAS:** - Einpflegen von Kalibrierscheinen, technischen Unterlagen und weiteren Dokumenten in die Datenbank - Übertragung und Abgleich von Informationen aus technischen Dokumenten in digitale Datenbanksysteme - Bearbeitung und Aktualisierung von Dokumenten gemäß internen Vorgaben - Unterstützung bei der Qualitätssicherung von Daten und Dokumentenbeständen **Aufnahme von Prüfmitteln:** - Bezeichnen von Prüfmitteln nach Nummernkreis PRIMAS - Erstellen von Prüfmittellisten nach Bedarf - Aufnahme und Überprüfung von Prüfmitteln der EOL, Formation, Pilotlinie in Ellwangen **Umgang mit Prüfmitteln & Bearbeitung von Messaufträgen:** - Durchführung von Messaufträgen nach Unterweisung an Messmaschinen, Prüfmitteln etc. - Erstellung von Prüfdokumenten und Datenablagen in Laufwerken - Bearbeitung von spezifischen Aufgaben im Messraum **Das macht dich aus** - Du absolvierst derzeit ein Studium im Bereich Maschinenbau, Wirtschaftsingenieurwesen, Qualitätsmanagement oder einer vergleichbaren Fachrichtung - Du besitzt ein technisches Grundverständnis im Bereich Qu",
+   "first_seen": "2026-11-27",
+   "description_excerpt": "Seit 75 Jahren stellen wir medizinische Diagnostik-Instrumente her und sind darin weltweit führend. Der Grund ist einleuchtend: Wir leben und lieben „Quality made in Germany“. Zur Unterstützung unserer Entwicklung suchen wir aktuell Werkstudent - Bereich Entwicklung (m/w/d) Deine Aufgaben &&gt; Du unterstützt uns in der Entwicklung medizinischer Primärdiagnostik-Instrumente. &&gt; Du übernimmst unterschiedliche Tätigkeiten in der Elektronikentwicklung, Dokumentation und Datenpflege. &&gt; Du erweiterst die elektronische Bauteilbibliothek. &&gt; Du pflegst Bestandsprojekte in die Bibliothek ein. &&gt; Du entwickelst erste eigene Schaltungen und Layouts in Altium Designer. &&gt; Du wirkst bei Tests von elektronischen Baugruppen mit und unterstützt beim Aufbau von Mustern. &&gt; Außerdem begleitest Du diverse Projektteilschritte je nach Bedarf. Dein Profil &&gt; Du bist immatrikuliert - idealerweise in der Studienrichtung Elektrotechnik, Mechatronik oder Medizintechnik. &&gt; Erste Kenntnisse mit E-CAD Tools, idealerweise Altium Designer, wären wünschenswert, sind aber kein Muss. &&gt; Du besitzt ein hohes Maß an Verantwortungs- und Qualitätsbewusstsein. &&gt; Du zeichnest dich durch eine engagierte und selbstständige Arbeitsweise aus. &&gt; Freude an der Arbeit im Team und gute Deutschkenntnisse runden Dein Profil ab. Deine Vorteile &&gt; Faire Vergütung und regelmäßige Arbeitszeiten (Montag bis Freitag), keine Schichtarbeit &&gt; Gute Verkehrsanbindung, Parkplätze vor dem Haus",
    "prelim": -2
   },
   {
@@ -500,32 +440,6 @@
    "prelim": -2
   },
   {
-   "refnr": "14927-b4mg1v-S",
-   "title": "Werkstudent - Bereich Entwicklung (m/w/d)",
-   "employer": "HEINE Optotechnik GmbH & Co. KG",
-   "city": "Gilching",
-   "region": "BAYERN",
-   "published": "2026-11-26",
-   "updated": "2026-11-26T14:07:07.882",
-   "apply_url": "https://jobs4us.de/jobad/werkstudent-bereich-entwicklung-_b4mg1v",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-b4mg1v-S",
-   "posted_via": "max reach HR Ltd.",
-   "fulltime_flag": true,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-11-27",
-   "description_excerpt": "Seit 75 Jahren stellen wir medizinische Diagnostik-Instrumente her und sind darin weltweit führend. Der Grund ist einleuchtend: Wir leben und lieben „Quality made in Germany“. Zur Unterstützung unserer Entwicklung suchen wir aktuell Werkstudent - Bereich Entwicklung (m/w/d) Deine Aufgaben &&gt; Du unterstützt uns in der Entwicklung medizinischer Primärdiagnostik-Instrumente. &&gt; Du übernimmst unterschiedliche Tätigkeiten in der Elektronikentwicklung, Dokumentation und Datenpflege. &&gt; Du erweiterst die elektronische Bauteilbibliothek. &&gt; Du pflegst Bestandsprojekte in die Bibliothek ein. &&gt; Du entwickelst erste eigene Schaltungen und Layouts in Altium Designer. &&gt; Du wirkst bei Tests von elektronischen Baugruppen mit und unterstützt beim Aufbau von Mustern. &&gt; Außerdem begleitest Du diverse Projektteilschritte je nach Bedarf. Dein Profil &&gt; Du bist immatrikuliert - idealerweise in der Studienrichtung Elektrotechnik, Mechatronik oder Medizintechnik. &&gt; Erste Kenntnisse mit E-CAD Tools, idealerweise Altium Designer, wären wünschenswert, sind aber kein Muss. &&gt; Du besitzt ein hohes Maß an Verantwortungs- und Qualitätsbewusstsein. &&gt; Du zeichnest dich durch eine engagierte und selbstständige Arbeitsweise aus. &&gt; Freude an der Arbeit im Team und gute Deutschkenntnisse runden Dein Profil ab. Deine Vorteile &&gt; Faire Vergütung und regelmäßige Arbeitszeiten (Montag bis Freitag), keine Schichtarbeit &&gt; Gute Verkehrsanbindung, Parkplätze vor dem Haus",
-   "prelim": -2
-  },
-  {
    "refnr": "12811-2385672-S",
    "title": "Werkstudent Produktentwicklung (m/w/d), christiani.de",
    "employer": "Dr.-Ing. Paul Christiani GmbH & Co. KG",
@@ -549,58 +463,6 @@
    "preferred_state": true,
    "first_seen": "2026-11-25",
    "description_excerpt": "Christiani - Wir bilden voraus Bildung ist das, was Sie mitbringen. Freiraum zum Lernen und Wachsen das, was Sie bei Christiani bekommen. Als Pioniere der technischen Aus- und Weiterbildung bieten wir Ihnen beste Voraussetzungen, Ihr Wissen einzubringen und Ihr Können auszubauen. Für eine Welt, in der wir lebenslang lernen können. Gemeinsam mit - und von Ihnen. Diese Kenntnisse sind bei uns gefragt Mechatronik SPS-Programmierung Elektrotechnik/Elektronik Schaltungs- und Leiterplattendesign (KiCAD) Maschinensicherheit Mikrocontroller (Arduino, Raspberry Pi, STM32) Gebäudeautomation Informatik / Softwareentwicklung Das bringen Sie mit Erste Erfahrungen oder fundierte Kenntnisse in einem oder mehreren der genannten Bereiche Eigeninitiative, technisches Verständnis und Teamgeist Interesse an vielseitigen technischen Aufgabenstellungen Was Sie erwartet Abwechslungsreiche, spannende Aufgaben in der Produktentwicklung Ein engagiertes Team, das Sie unterstützt Flexible Arbeitszeiten und praxisnahe Einblicke Entfalten Sie Ihr Potenzial in einem praxisnahen Umfeld Ihre Vorteile bei Christiani Moderne Geschäftsausstattung Mobiles Arbeiten möglich Flexible Arbeitszeitmodelle für eine ausgeglichene Work-Life-Balance Regelmäßige Firmenevents für optimales Teambuilding Kostenlose Kaltgetränke und Kaffeespezialitäten Zuschuss zum warmen Mittagessen Gesundheitskurse, Hansefit Kostenlose Parkplätze und optimale Anbindung an öffentliche Verkehrsmittel Mittagspause am See - arbeiten wo andere Ur",
-   "prelim": -2
-  },
-  {
-   "refnr": "12511-2026X0000053614-S",
-   "title": "Praktikant / Werkstudent Produktvertrieb und Produktmanagement - Messtechnik (m/w/d)",
-   "employer": "Liebherr-Mischtechnik GmbH",
-   "city": "Bad Schussenried",
-   "region": "BADEN_WUERTTEMBERG",
-   "published": "2026-11-24",
-   "updated": "2026-11-24T15:31:33.373",
-   "apply_url": "https://deinjob.de/jobmanager-arbeitsagentur/673553344?utm_source=arbeitsagentur&utm_medium=arbeitsagentur",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12511-2026X0000053614-S",
-   "posted_via": "deinjob.de",
-   "fulltime_flag": false,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-11-24",
-   "description_excerpt": "Die Liebherr-Mischtechnik GmbH mit Sitz in Bad Schussenried entwickelt und fertigt ein umfangreiches Portfolio hochwertiger Maschinen und Anlagen für die Betonproduktion. Dazu zählen Fahrmischer, Betonpumpen und –mischanlagen sowie Sensoren und Messtechnik. Praktikant / Werkstudent Produktvertrieb und Produktmanagement - Messtechnik (m/w/d) Das sind Ihre Aufgaben: - Durchführung von eigenverantwortlichen Projekten aus dem Aufgabenbereich des Produktmanagements und Produktvertriebs zu aktuellen Megatrends - Eigenverantwortliche Analyse zu neuen Geschäftsmodellen und Geschäftsmöglichkeiten global - Unterstützung bei der Entwicklung und Umsetzung von Kommunikationsmaßnahmen und Promotion - Mitwirkung bei der Organisation und Durchführung von Markt- und Wettbewerbsanalysen - Weiterentwicklung von Schulungskonzepten für die Professionalisierung des internationalen Produktvertriebs - Mitarbeit und Unterstützung des Produktmanagements und des Produktvertriebs im Tagesgeschäft Das bringen Sie mit: - Eingeschriebener Bachelor-/Masterstudent (m/w/d) in den Fachrichtungen Wirtschaftsingenieurwesen, Maschinenbau, Wirtschaftswissenschaften oder einem vergleichbaren Studiengang - Sehr gute Kenntnisse in den MS Office-Anwendungen - Eigeninitiative bei der Verfolgung von Projekten - Kommunikationsstarker und flexibler Teamplayer - Gute Englischkenntnisse von Vorteil Bereit, etwas zu bewegen? Als innovatives Familienunternehmen wissen wir, dass Ihre Ideen unsere Zukunft sind – darum fördern w",
-   "prelim": -2
-  },
-  {
-   "refnr": "10000-1208781653-S",
-   "title": "Werkstudent Patentportfolio-Management & IP Strategy (m/w/d)",
-   "employer": "V4Smart GmbH & Co. KG",
-   "city": "Nördlingen",
-   "region": "BAYERN",
-   "published": "2026-11-24",
-   "updated": "2026-11-24T14:58:58.157",
-   "apply_url": "http://www.arbeitsagentur.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208781653-S",
-   "posted_via": "arbeitsagentur.de",
-   "fulltime_flag": false,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "daten"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-11-24",
-   "description_excerpt": "# Werkstudent Patentportfolio-Management & IP Strategy (m/w/d) **Electric Power, Human Driven** **V4Smart** steht für Innovation, Performance und modernste Batterietechnologie. Gemeinsam mit rund **400 Mitarbeitenden** entwickeln und produzieren wir **Hochleistungs-Li-Ion Rundzellen** für anspruchsvolle High-Performance-Anwendungen. **Werde Teil unseres Teams und gestalte mit uns die Zukunft!** **Das erwartet dich bei der der V4Smart** - Unterstützung in der Strukturierung, Pflege und kontinuierliche Aktualisierung des bestehenden Patentportfolios - Zuarbeit in der Analyse und Kategorisierung bestehender Schutzrechte nach Technologie-, Produkt- und Anwendungsbereichen - Identifikation von Optimierungs- und Konsolidierungspotenzialen innerhalb des Portfolios - Vorbereitung zum Aufbau einer zentralen Patent- und IP-Datenbank - Unterstützende Analyse von Patentlandschaften, Wettbewerberportfolios und Technologietrends - Bewertung des strategischen Nutzens bestehender und geplanter Schutzrechtsaktivitäten - Erstellung von Entscheidungsgrundlagen für Management und F&E - Mitarbeit im Aufbau eines transparenten Portfolio-Management-Systems mit geeigneten KPIs und Reporting-Strukturen - Erstellung von Übersichten, Berichten und Management-Präsentationen - Koordination und Nachverfolgung offener Aufgaben und Entscheidungen - Sammlung, Aufbereitung und Konsolidierung technischer und wirtschaftlicher Informationen **Das macht dich aus** - Du hast eine starke analytische Denkweise und e",
    "prelim": -2
   },
   {
@@ -812,6 +674,84 @@
    "preferred_state": false,
    "first_seen": "2026-11-27",
    "description_excerpt": "Wer wir sind Die Thüringer Landgesellschaft mbH (ThLG) entwickelt seit über 35 Jahren ganzheitlich den ländlichen Raum, insbesondere für den Freistaat Thüringen. Unser Schwerpunkt ist die integrierte Landentwicklung: Flächenmanagement, Flurneuordnung, Wasserbau, Wasserwirtschaft, Regionalentwicklung, Landwirtschaft, Bau und Naturschutz an vier Standorten. Bei uns stimmt nicht nur die Aufgabe, sondern auch das Miteinander. Wir sind professionell, bodenständig, direkt und ehrlich – zu unserer Arbeit und zueinander. Kein Rollenspiel, keine falschen Versprechen. Einfach gute Arbeit mit guten Menschen. Ihre Aufgaben - Mitarbeit an Entwürfen und Erstellung von Planzeichnungen - Mitwirkung bei der Objektplanung von landwirtschaftlichen und kommunalen Bauvorhaben in Thüringen - Unterstützung bei der Umstellung des Zeichenprogramms Was Sie mitbringen Sie absolvieren einen Bachelorstudiengang (mind. 4. Semester) oder Masterstudiengang im Bereich Architektur oder Bauingenieurwesen. Darüber hinaus: - Sicherer und selbstständiger Umgang mit der CAD-Anwendung Allplan, ggf. AutoCAD, sowie Standardsoftware (z. B. MS-Office-Anwendungen) - Erfahrung mit GIS-Programmen wünschenswert - Erste praktische Erfahrungen aus vorherigen Praktika wünschenswert - Teamorientierte Arbeitsweise - Eigeninitiative und Kreativität Was wir bieten - Attraktive Stundenvergütung - Flexible Arbeitszeiten - Strukturierte Einarbeitung - Unterstützung bei der fachlichen und persönlichen Entwicklung durch erfahrene Mita",
+   "prelim": -5
+  },
+  {
+   "refnr": "12811-2386498-S",
+   "title": "Werkstudent (w/m/d) im Bereich des Corporate Carbon Footprint, Dortmund allgemein",
+   "employer": "EDG Entsorgung Dortmund GmbH",
+   "city": null,
+   "region": "",
+   "published": "2026-11-27",
+   "updated": "2026-11-27T14:19:00.434",
+   "apply_url": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-D-Im-Bereich-Des-Corporate-Carbon-Foot-1343143?cp=BA",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2386498-S",
+   "posted_via": "finest-jobs.com",
+   "fulltime_flag": false,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "daten"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": false,
+   "first_seen": "2026-11-27",
+   "description_excerpt": "Wir sind die EDG Entsorgung Dortmund GmbH. Als kommunales Entsorgungsunternehmen mit über 1.000 Beschäftigten tragen wir jeden Tag Verantwortung: Für die Stadt Dortmund, für ihre Bewohner, für die Umwelt und für das soziale Miteinander. Wir sind da. Wir sind da, wo aus Benutztem Genutztes wird. Wo aus altem Kram neue Dinge entstehen. Da wo aus Resten das Beste rausgeholt wird und jeder Schutt uns noch nutzen kann. Wir sind da, wo jeder Stoff einen Wert hat und wo das, was Abfall genannt wird, in Wahrheit am Anfang eines neuen Kreislaufs steht. Wir gestalten echten Wandel und arbeiten aktiv an einer besseren Zukunft. Digital. Krisensicher. Nachhaltig. Denn wir sind nicht da, wo's endet: Wir sind da, wo's losgeht. Ihre Aufgaben Corporate Carbon Footprint erstellen: Du unterstützt bei der Ermittlung und Zusammenstellung der relevanten Daten zur Erstellung des Corporate Carbon Footprints. Daten auswerten & Kennzahlen erstellen: Du wertest Daten aus und unterstützt bei der Ermittlung aussagekräftiger Kennzahlen für die Corporate Sustainability Reporting Directive (CSRD)-Berichterstattung. Emissionsfaktoren recherchieren: Du recherchierst geeignete Emissionsfaktoren für Stoffströme und Ressourcen aus der Energie- und Abfallwirtschaft. Dashboards bearbeiten: Du erstellst und optimierst Dashboards in QlikSence und bearbeitest Daten anschaulich auf. Ihr Profil Studistatus: Du studierst im Bachelor oder Master, idealerweise Umweltingenieurwesen oder einen vergleichbaren Studiengang. Te",
+   "prelim": -5
+  },
+  {
+   "refnr": "10001-1004076733-S",
+   "title": "Studentische Hilfskraft Kindertagesstätte (m/w/d) Frankfurt am Main",
+   "employer": "WUTOW Professional GmbH",
+   "city": "Frankfurt am Main",
+   "region": "HESSEN",
+   "published": "2026-11-26",
+   "updated": "2026-11-26T16:01:45.101",
+   "apply_url": "http://www.arbeitsagentur.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004076733-S",
+   "posted_via": "arbeitsagentur.de",
+   "fulltime_flag": null,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "entwicklung"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": false,
+   "first_seen": "2026-11-26",
+   "description_excerpt": "Sie studieren Erziehungswissenschaften, Soziale Arbeit oder Sozialpädagogik und möchten wertvolle Praxiserfahrung sammeln? Perfekt! **Wutow Professional GmbH** ist Ihr Experte für die Rekrutierung und Vermittlung von pädagogisch qualifizierten Fachkräften im Rhein-Main-Gebiet. **Studentische Hilfskraft Kindertagesstätte (m/w/d) Frankfurt am Main** Ihre Aufgaben: * Bildungs- und Erziehungsprozesse gestalten Sie altersgerecht und kindorientiert in Krippe oder Kindergarten * Sie beobachten, begleiten und dokumentieren die Entwicklung der Kinder * Theoretische Kenntnisse aus Ihrem Studium setzen Sie direkt in die pädagogische Praxis um * Im Team tauschen Sie sich regelmäßig aus und unterstützen sich gegenseitig Ihr Profil: * Sie studieren Erziehungswissenschaften, Soziale Arbeit oder Sozialpädagogik -- auch als pädagogische Hilfskraft (m/w/d), Kita-Hilfskraft (m/w/d) oder Betreuungsassistenz (m/w/d) sind Sie bei uns willkommen * Gute Deutschkenntnisse bringen Sie mit * Freude an der Arbeit mit Kindern und Einfühlungsvermögen zeichnen Sie aus * Auf unterschiedliche kulturelle Hintergründe und soziale Lebenslagen der Kinder können Sie sich flexibel einstellen Ihre Vorteile: * Sie sammeln wertvolle Praxiserfahrung, die Ihr Studium optimal ergänzt * Flexible Einsatzplanung nach Ihren Wünschen und Verfügbarkeiten * Ein internationales, wertschätzendes Team, in dem Vertrauen, Fairness und Teamgeist gelebt werden * Hospitation vor Einsatzbeginn, damit Sie Ihre Wunsch-Einrichtung kennenl",
+   "prelim": -5
+  },
+  {
+   "refnr": "10001-1004076706-S",
+   "title": "Studentische Hilfskraft Kindertagesstätte (m/w/d) Frankfurt am Main",
+   "employer": "WUTOW Professional GmbH",
+   "city": "Frankfurt am Main",
+   "region": "HESSEN",
+   "published": "2026-11-26",
+   "updated": "2026-11-26T15:59:43.215",
+   "apply_url": "http://www.arbeitsagentur.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004076706-S",
+   "posted_via": "arbeitsagentur.de",
+   "fulltime_flag": null,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "entwicklung"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": false,
+   "first_seen": "2026-11-26",
+   "description_excerpt": "Sie studieren Erziehungswissenschaften, Soziale Arbeit oder Sozialpädagogik und möchten wertvolle Praxiserfahrung sammeln? Perfekt! **Wutow Professional GmbH** ist Ihr Experte für die Rekrutierung und Vermittlung von pädagogisch qualifizierten Fachkräften im Rhein-Main-Gebiet. **Studentische Hilfskraft Kindertagesstätte (m/w/d) Frankfurt am Main** Ihre Aufgaben: * Bildungs- und Erziehungsprozesse gestalten Sie altersgerecht und kindorientiert in Krippe oder Kindergarten * Sie beobachten, begleiten und dokumentieren die Entwicklung der Kinder * Theoretische Kenntnisse aus Ihrem Studium setzen Sie direkt in die pädagogische Praxis um * Im Team tauschen Sie sich regelmäßig aus und unterstützen sich gegenseitig Ihr Profil: * Sie studieren Erziehungswissenschaften, Soziale Arbeit oder Sozialpädagogik -- auch als pädagogische Hilfskraft (m/w/d), Kita-Hilfskraft (m/w/d) oder Betreuungsassistenz (m/w/d) sind Sie bei uns willkommen * Gute Deutschkenntnisse bringen Sie mit * Freude an der Arbeit mit Kindern und Einfühlungsvermögen zeichnen Sie aus * Auf unterschiedliche kulturelle Hintergründe und soziale Lebenslagen der Kinder können Sie sich flexibel einstellen Ihre Vorteile: * Sie sammeln wertvolle Praxiserfahrung, die Ihr Studium optimal ergänzt * Flexible Einsatzplanung nach Ihren Wünschen und Verfügbarkeiten * Ein internationales, wertschätzendes Team, in dem Vertrauen, Fairness und Teamgeist gelebt werden * Hospitation vor Einsatzbeginn, damit Sie Ihre Wunsch-Einrichtung kennenl",
    "prelim": -5
   }
  ]
