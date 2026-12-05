@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "count": 30,
  "jobs": [
   {
@@ -67,6 +67,37 @@
    "prelim": 14
   },
   {
+   "refnr": "14934-0069203037-S",
+   "title": "Werkstudent IT-Automatisierung & Digitalisierung (w/m/d)",
+   "employer": "TechniData IT AG",
+   "city": "Markdorf, Baden",
+   "region": "BADEN_WUERTTEMBERG",
+   "published": "2026-12-05",
+   "updated": "2026-12-05T07:17:55.848",
+   "apply_url": "https://www.technidata-gruppe.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14934-0069203037-S",
+   "posted_via": "TechniData IT AG",
+   "fulltime_flag": null,
+   "topic_hits": [],
+   "core_hits_in_title": [
+    "automatisierung"
+   ],
+   "broad_hits": [
+    "data",
+    "entwicklung",
+    "informatik",
+    "python"
+   ],
+   "broad_only": false,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-05",
+   "description_excerpt": "**Unser Angebot** Automatisiere heute, was uns morgen weiterbringt! Du begeisterst dich für innovative Technologien, künstliche Intelligenz und intelligente Automatisierungslösungen? Du möchtest manuelle Prozesse vereinfachen und aktiv zur digitalen Transformation eines IT-Dienstleisters beitragen? Dann bist du bei der TechniData IT-Service genau richtig. Wir bieten: * Abwechslungsreiche Aufgaben mit Gestaltungsspielraum und Eigenverantwortung * Flexible Arbeitszeiten, die sich mit deinem Studium vereinbaren lassen * Individuelle Einarbeitung und persönliche Betreuung * Zusammenarbeit in einem motivierten und kollegialen Team * Möglichkeiten zur fachlichen und persönlichen Weiterentwicklung * Perspektiven für deinen weiteren beruflichen Einstieg in die IT-Branche Deine Chance Bei uns kannst du neue Technologien nicht nur kennenlernen, sondern direkt in der Praxis einsetzen. Gemeinsam gestalten wir effiziente, skalierbare und zukunftsfähige IT-Prozesse. **Deine Aufgaben** * Identifikation und Analyse von Automatisierungspotenzialen innerhalb unserer IT-Service- und Geschäftsprozesse * Entwicklung und Umsetzung von Automatisierungslösungen zur Reduzierung manueller und wiederkehrender Tätigkeiten * Erstellung und Weiterentwicklung von Workflows, Skripten und Schnittstellen * Einsatz von Low-Code- und No-Code-Technologien, beispielsweise Microsoft Power Automate und Power Apps * Evaluierung und Integration von KI-gestützten Lösungen in bestehende Prozesse * Automatisierung von R",
+   "prelim": 11
+  },
+  {
    "refnr": "10001-1004092586-S",
    "title": "Werkstudent (m/w/d) KI & Automatisierung",
    "employer": "Kai Laumann Zimmerei und Bedachungs- GmbH",
@@ -124,6 +155,35 @@
    "prelim": 7
   },
   {
+   "refnr": "12811-2392088-S",
+   "title": "Werkstudent KI in der Produktion (m/w/d), Ohrdruf",
+   "employer": "Brandt Zwieback GmbH + Co. KG",
+   "city": "Ohrdruf",
+   "region": "THUERINGEN",
+   "published": "2026-12-04",
+   "updated": "2026-12-04T17:42:48.985",
+   "apply_url": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-Ki-In-Der-Produktion-D-1346369?cp=BA",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2392088-S",
+   "posted_via": "finest-jobs.com",
+   "fulltime_flag": true,
+   "topic_hits": [],
+   "core_hits_in_title": [
+    "ki"
+   ],
+   "broad_hits": [
+    "daten",
+    "entwicklung"
+   ],
+   "broad_only": false,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": false,
+   "first_seen": "2026-12-05",
+   "description_excerpt": "Was einst als Familienunternehmen in Hagen begann, ist heute eine erfolgreiche Unternehmensgruppe mit starken Marken in den Bereichen Zwieback, Schokolade und Knäckebrot. Unser Unternehmen hat sich in den letzten Jahren positiv entwickelt. Unsere Werte sind jedoch unverändert geblieben. Die Aspekte Qualität, Verlässlichkeit und ein respektvolles Miteinander sind für uns von entscheidender Bedeutung. Für unseren Standort in Ohrdruf suchen wir einen engagierten Werkstudenten (m/w/d), der die Digitalisierung unserer Produktion aktiv mitgestalten möchte und uns für mindestens ein Jahr unterstützt. Du hast Interesse an Künstlicher Intelligenz, digitalen Technologien und innovativen Lösungen? Dann bring deine Ideen ein und sammle wertvolle Praxiserfahrung. Ihre Aufgaben: Analyse bestehender Daten- und Informationsflüsse Identifikation manueller und redundanter Datenerfassungen Aufdeckung von Optimierungs- und Automatisierungspotenzialen Entwicklung digitaler Lösungen mit der Microsoft Power Platform Unterstützung beim Einsatz von KI- und Copilot-Anwendungen Automatisierung von Auswertungen, Reports und Routinetätigkeiten Mitgestaltung durchgängiger digitaler Prozesse im Produktionsumfeld Ihr Profil: Immatrikulation an einer Hochschule oder Universität in einer relevanten Fachrichtung Technisches oder wirtschaftsnahes Studium mit Schwerpunkt Digitalisierung und Daten wünschenswert Grundkenntnisse in digitalen Technologien, Datenanalyse und Prozessautomatisierung Erfahrung mit Micros",
+   "prelim": 6
+  },
+  {
    "refnr": "15861-44606472-121-S",
    "title": "Studentische Hilfskraft (m/w/d): Digitales Planen und Bauen - BIM und digitale Fabrikplanung",
    "employer": "Fraunhofer-Gesellschaft e.V. Zentrale München",
@@ -154,23 +214,22 @@
    "prelim": 2
   },
   {
-   "refnr": "12511-2026X0000050838-S",
-   "title": "Praktikant / Werkstudent Softwareentwicklung Technisches Büro - Messtechnik (m/w/d)",
-   "employer": "Liebherr-Mischtechnik GmbH",
-   "city": "Bad Schussenried",
-   "region": "BADEN_WUERTTEMBERG",
-   "published": "2026-11-27",
-   "updated": "2026-11-27T07:02:31.743",
-   "apply_url": "https://deinjob.de/jobmanager-arbeitsagentur/1270454399?utm_source=arbeitsagentur&utm_medium=arbeitsagentur",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12511-2026X0000050838-S",
-   "posted_via": "deinjob.de",
-   "fulltime_flag": false,
+   "refnr": "19192-261202-79306949-S",
+   "title": "Werkstudent Bauingenieurwesen (m/w/d)",
+   "employer": "SEH Engineering GmbH",
+   "city": "Duisburg",
+   "region": "NORDRHEIN_WESTFALEN",
+   "published": "2026-12-05",
+   "updated": "2026-12-05T07:05:46.168",
+   "apply_url": "https://baugpt.com/jobs/werkstudent-bauingenieurwesen-m-w-d-xti21cwq-alt?utm_source=agenturfuerarbeit",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-261202-79306949-S",
+   "posted_via": "baugpt.com/jobs",
+   "fulltime_flag": true,
    "topic_hits": [],
    "core_hits_in_title": [],
    "broad_hits": [
-    "c++",
+    "daten",
     "entwicklung",
-    "informatik",
     "software"
    ],
    "broad_only": true,
@@ -178,9 +237,9 @@
    "german_b_level_mentioned": false,
    "english_mentioned": false,
    "preferred_state": true,
-   "first_seen": "2026-12-04",
-   "description_excerpt": "Die Liebherr-Mischtechnik GmbH mit Sitz in Bad Schussenried entwickelt und fertigt ein umfangreiches Portfolio hochwertiger Maschinen und Anlagen für die Betonproduktion. Dazu zählen Fahrmischer, Betonpumpen und –mischanlagen sowie Sensoren und Messtechnik. Praktikant / Werkstudent Softwareentwicklung Technisches Büro - Messtechnik (m/w/d) Das sind Ihre Aufgaben: - Mitarbeit bei der Entwicklung und Weiterentwicklung unserer Bediensoftware in modernen Hochsprachen - Umsetzung neuer Funktionen und Unterstützung in der Softwarearchitektur - Durchführung von Tests, Debugging und Performanceoptimierungen - Dokumentation von Entwicklungsfortschritten - Mitarbeit in Entwicklungsprozessen (Code Reviews, kurze Sprints, technische Abstimmungen) Das bringen Sie mit: - Eingeschriebener Bachelor-/Masterstudent (m/w/d) der Informatik, Software Engineering, Technischen Informatik oder einem vergleichbaren Studiengang - Gute Kenntnisse in mindestens einer Hochsprache (.Net: C#, C++ / WPF) - Kenntnisse in der Architektur und dem Aufbau von Datenbanken - Sicherer Umgang mit Git (Branches, Commits, Pull Requests, Merge-Strategien) - Grundlagen in Webtechnologien (z. B. HTML, CSS, JavaScript, APIs oder Webframeworks) - Grundlagen in Linux (Terminal, Dateisystem, einfache Shell-Kommandos und Tools) - Interesse an Softwarearchitektur, Clean Code und modernen Entwicklungsprozessen - Strukturierte, selbstständige Arbeitsweise und Teamfähigkeit Das bieten wir: Bereit, etwas zu bewegen? Als innovative",
-   "prelim": 1
+   "first_seen": "2026-12-05",
+   "description_excerpt": "Stellenangebot: Werkstudent Bauingenieurwesen (m/w/d) Arbeitgeber: SEH Engineering GmbH Arbeitsort: 47051 Duisburg Die ausgeschriebene Tätigkeit \"Werkstudent Bauingenieurwesen (m/w/d)\" richtet sich an Fachkräfte, die Interesse an dem beschriebenen Aufgabenbereich haben und die entsprechenden Voraussetzungen für die Position mitbringen. Die Stelle umfasst die nachfolgend aufgeführten Tätigkeiten und Verantwortlichkeiten. Neben fachlichen Aufgaben können auch organisatorische Tätigkeiten, Kommunikation mit weiteren Beteiligten und die eigenständige Bearbeitung definierter Aufgabenbereiche Bestandteil der Position sein. Die folgende Beschreibung enthält alle wesentlichen Informationen zu den Tätigkeiten, Anforderungen und weiteren Bedingungen der Stelle. Sie soll eine möglichst konkrete Einschätzung des tatsächlichen Arbeitsinhalts ermöglichen. Stelleninhalte, Aufgaben und erforderliche Qualifikationen Seit mehr als 200 Jahren ist Stahl der Werkstoff unserer Wahl. Wir bauen Brücken und Gebäude für öffentliche Auftraggeber und weltweite Konzerne. Unsere Entwicklung von einem Stahlbauunternehmen zu einem national und international agierenden Engineering-Unternehmen hat zu unserem umfassenden Produktportfolio geführt: Brückenbau – Stahlbau – Stahl- und Brückensanierungen – Systembrücken – Fördersysteme Für unser Unternehmen Stahlbau Engineering GmbH suchen wir am Standort Duisburg zum nächstmöglichen Zeitpunkt einen Werkstudenten (m/w/d) zur Begleitung unserer Projekte im Brückenba",
+   "prelim": 0
   },
   {
    "refnr": "20290-2391266-S",
@@ -208,6 +267,34 @@
    "preferred_state": true,
    "first_seen": "2026-12-04",
    "description_excerpt": "### Wir setzen auf unternehmerische Entwicklung \\- und auf Sie Willkommen bei der DEG, einem Tochterunternehmen der KfW. Seit über 60 Jahren sind wir Partner privater Unternehmen, die in Entwicklungs\\- und Schwellenländern investieren. Rund 670 Mitarbeitende sind bei uns beschäftigt \\- in unserer Zentrale in Köln und an 18 Standorten weltweit. **Möchten Sie Ihr theoretisches Wissen in die Praxis umsetzen?** Dann suchen wir Sie für unsere Abteilung **Risikomethoden** \\- zunächst befristet für 1 Jahr - als # **Werkstudent (d/w/m)** ### Ihr Aufgabengebiet Allgemeine, administrative Tätigkeiten zur Entlastung und Unterstützung der Kolleg/innen: - Unterstützung bei Durchführung und Analyse von Stresstests, Pricing und Kapitalplanung - Mitarbeit bei der weiteren Konzeptionierung von Nachhaltigkeitsrisiken in der Risikosteuerung - Weiterentwicklung von Analyse-, Reporting\\- und Automatisierungslösungen sowie Auswertung von Datenbeständen - Optimierung von Prozessen und Anwendungen, auch mit Generativer KI - Erstellung von Präsentationen und Entscheidungsunterlagen ### Ihr Profil - Studium mit quantitativem Schwerpunkt, z. B. Mathematik, Informatik, Statistik, Physik, Wirtschaftswissenschaften - erste Programmiererfahrung (z. B. Python, SQL, SAS oder R) - gute Deutsch\\- und Englischkenntnisse (für schriftliche und mündliche Korrespondenz) - Analytisches Denkvermögen sowie Interesse an Datenanalyse und modernen Technologien - Eigeninitiative, Neugier und Lernbereitschaft - vorausschau",
+   "prelim": 0
+  },
+  {
+   "refnr": "12811-2392520-S",
+   "title": "Studentische Hilfskraft (w/m/d) für Supervision im Arbeitsbereich ,,Surveytechnologie\" i..., Bamberg",
+   "employer": "LIfBi",
+   "city": "Bamberg",
+   "region": "BAYERN",
+   "published": "2026-12-05",
+   "updated": "2026-12-05T07:01:50.778",
+   "apply_url": "https://www.finest-jobs.com/stellenanzeige/Studentische-Hilfskraft-D-Fuer-Supervision-Im-Arbe-1346495?cp=BA",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2392520-S",
+   "posted_via": "finest-jobs.com",
+   "fulltime_flag": false,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "entwicklung",
+    "informatik",
+    "python"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-05",
+   "description_excerpt": "Das Leibniz-Institut für Bildungsverläufe sucht zum 01.02.2026 für die Dauer von zunächst 12 Monaten im Umfang von 10 bis 30 Stunden eine Studentische Hilfskraft (w/m/d) für Supervision im Arbeitsbereich ,,Surveytechnologie\" im Zentrum für Studienmanagement Das Leibniz-Institut für Bildungsverläufe (LIfBi) mit rund 250 Beschäftigten ist eine eigenständige Forschungs- und Infrastruktureinrichtung der empirischen Bildungsforschung und Mitglied der Leibniz-Gemeinschaft. Kern des Instituts ist das Nationale Bildungspanel (NEPS), die größte Langzeit-Bildungsstudie in Deutschland. Ihr Arbeitsumfeld Als Infrastruktureinheit entwickelt und sichert das Zentrum für Studienmanagement Standards und Prozesse zur Durchführung hochkomplexer sozialwissenschaftlicher Studien, gewährleistet deren Umsetzung und etabliert so den betreffenden State of the Art im internationalen Vergleich. Der Arbeitsbereich Surveytechnologie im Zentrum für Studienmanagement verantwortet die Infrastruktur zur Durchführung computerbasierter Befragungen, die online auf Systemen des LIfBi und teilweise in einem eigenen, neu eingerichteten Telefonstudio durchgeführt werden. Für die Durchführung der NEPS-Studie, einer bereits seit 2009 durchgeführten Panelstudie zur Entwicklung von Bildungsverläufen von Kindern, Jugendlichen und Erwachsenen, suchen wir eine studentische Hilfskraft, deren Hauptaufgabe in der Unterstützung bei Druck, Konfektionierung und Versand von studienbegleitenden Kommunikationsmaterialien, wie z.B.",
    "prelim": 0
   },
   {
@@ -400,33 +487,6 @@
    "prelim": -1
   },
   {
-   "refnr": "14343-2391029-S",
-   "title": "Werkstudent (m/w/d) Software Testing (manuell)",
-   "employer": "TOI TOI & DIXI Group GmbH",
-   "city": "Düsseldorf",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-03",
-   "updated": "2026-12-03T12:32:33.171",
-   "apply_url": "https://www.adco.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14343-2391029-S",
-   "posted_via": "Adco Umweltdienste Holding GmbH",
-   "fulltime_flag": null,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "informatik",
-    "software"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-04",
-   "description_excerpt": "Werde Teil unseres QA-Teams Du interessierst dich für Software, arbeitest gerne strukturiert und hast Spaß daran, Fehler zu finden und Dingen auf den Grund zu gehen? Dann unterstütze unser QA-Team als **Werkstudent (m/w/d) im Bereich Quality Assurance / Software Testing.** Als Teil unserer IT-Abteilung unterstützt du uns bei der Qualitätssicherung unserer unternehmenseigenen Webanwendungen. Diese werden intern entwickelt und bilden zentrale Geschäftsprozesse von TOI TOI & DIXI ab \\- von der Kunden\\- und Auftragsverwaltung über die Fakturierung bis hin zur Tourenplanung und Disposition. ### Deine Aufgaben - **Manuelles Testing:** Du testest neue und bestehende Funktionen unserer Webanwendungen selbstständig und manuell aus der Sicht eines echten Users. Dabei bedienst du die Anwendung wie ein Nutzer und prüfst, ob sie intuitiv und wie vorgesehen funktioniert. - **Fehleranalyse:** Du identifizierst Fehler und Abweichungen, dokumentierst diese nachvollziehbar und überprüfst anschließend deren Behebung. - **Qualität im Team:** Du arbeitest eng mit unseren QA-Kollegen und Entwicklern zusammen und bringst deine Beobachtungen und Ideen aktiv ein. - **Schrittweise mehr Verantwortung:** Mit zunehmender Erfahrung übernimmst du eigenständig Tests und weitere Aufgaben innerhalb unseres QA-Prozesses. ### Das solltest du mitbringen - Du bist **aktuell an einer Hochschule oder Universität eingeschrieben** \\- idealerweise in Informatik, Wirtschaftsinformatik oder einem vergleichbaren Studieng",
-   "prelim": -1
-  },
-  {
    "refnr": "20965-2389400-S",
    "title": "Werkstudent*in Organisations- und Prozessentwicklung (m/w/d)",
    "employer": "Hamburg Port Authority AÖR",
@@ -451,6 +511,33 @@
    "preferred_state": true,
    "first_seen": "2026-12-02",
    "description_excerpt": "### Die Hamburg Port Authority Wir machen Hafen: Mit großer Leidenschaft halten wir rund um die Uhr die Infrastruktur des Hamburger Hafens am Laufen. Wir sind mehr als 1.900 HPA-Kolleg*innen, die fortschrittliche Ideen vorantreiben, um Hamburgs Herzstück weiterzuentwickeln und den Hafen jeden Tag ein Stück nachhaltiger zu machen. Unser Herz schlägt für den Hamburger Hafen, das verbindet uns! Die Stabsstelle der Geschäftsführung Corporate Development & Compliance (CDC) ist eine interdisziplinäre Einheit. Sie verantwortet die ganzheitliche Unternehmensentwicklung und wirkt auf die Gestaltung rechtssicherer, effizienter und organisationsweit abgestimmter Prozesse hin. Im Rahmen dieser Werkstudent*innenstelle unterstützt Du CDC insbesondere bei zwei aktuellen Schwerpunkten: der Weiterentwicklung einer Governance-, Risk\\- und Compliance-Software (GRC-Software) sowie der Weiterentwicklung und organisatorischen Etablierung des Demand-Routings. Du arbeitest an der Schnittstelle zwischen Fachbereichen, Organisation, Governance und IT und übernimmst nach einer strukturierten Einarbeitung eigenständig abgegrenzte Arbeitspakete. Diese Stelle ist befristet. Wir suchen für **24 Monate** Unterstützung mit bis zu **20 Stunden/Woche**. ### Diese Aufgaben erwarten Dich - Du unterstützt bei der fachlichen, funktionalen und organisatorischen Weiterentwicklung der GRC-Software. - Darüber hinaus wirkst Du am GRC-Reporting sowie an der Erstellung von Dokumentationen, Anleitungen und Schulungsformat",
+   "prelim": -1
+  },
+  {
+   "refnr": "14343-2391029-S",
+   "title": "Werkstudent (m/w/d) Software Testing (manuell)",
+   "employer": "TOI TOI & DIXI Group GmbH",
+   "city": "Düsseldorf",
+   "region": "NORDRHEIN_WESTFALEN",
+   "published": "2026-12-03",
+   "updated": "2026-12-03T12:32:33.171",
+   "apply_url": "https://www.adco.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14343-2391029-S",
+   "posted_via": "Adco Umweltdienste Holding GmbH",
+   "fulltime_flag": null,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "informatik",
+    "software"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-04",
+   "description_excerpt": "Werde Teil unseres QA-Teams Du interessierst dich für Software, arbeitest gerne strukturiert und hast Spaß daran, Fehler zu finden und Dingen auf den Grund zu gehen? Dann unterstütze unser QA-Team als **Werkstudent (m/w/d) im Bereich Quality Assurance / Software Testing.** Als Teil unserer IT-Abteilung unterstützt du uns bei der Qualitätssicherung unserer unternehmenseigenen Webanwendungen. Diese werden intern entwickelt und bilden zentrale Geschäftsprozesse von TOI TOI & DIXI ab \\- von der Kunden\\- und Auftragsverwaltung über die Fakturierung bis hin zur Tourenplanung und Disposition. ### Deine Aufgaben - **Manuelles Testing:** Du testest neue und bestehende Funktionen unserer Webanwendungen selbstständig und manuell aus der Sicht eines echten Users. Dabei bedienst du die Anwendung wie ein Nutzer und prüfst, ob sie intuitiv und wie vorgesehen funktioniert. - **Fehleranalyse:** Du identifizierst Fehler und Abweichungen, dokumentierst diese nachvollziehbar und überprüfst anschließend deren Behebung. - **Qualität im Team:** Du arbeitest eng mit unseren QA-Kollegen und Entwicklern zusammen und bringst deine Beobachtungen und Ideen aktiv ein. - **Schrittweise mehr Verantwortung:** Mit zunehmender Erfahrung übernimmst du eigenständig Tests und weitere Aufgaben innerhalb unseres QA-Prozesses. ### Das solltest du mitbringen - Du bist **aktuell an einer Hochschule oder Universität eingeschrieben** \\- idealerweise in Informatik, Wirtschaftsinformatik oder einem vergleichbaren Studieng",
    "prelim": -1
   },
   {
@@ -562,6 +649,33 @@
    "prelim": -1
   },
   {
+   "refnr": "15861-44613482-124-S",
+   "title": "Studentische Hilfskraft (m/w/d): CAD-Konstruktion & Prototyping",
+   "employer": "Fraunhofer-Gesellschaft e.V. Zentrale München",
+   "city": "Münster, Westfalen",
+   "region": "NORDRHEIN_WESTFALEN",
+   "published": "2026-12-05",
+   "updated": "2026-12-04T11:50:50.270",
+   "apply_url": "https://www.fraunhofer.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15861-44613482-124-S",
+   "posted_via": "Zentrale der Fraunhofer Gesellschaft e.V.",
+   "fulltime_flag": null,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "entwicklung",
+    "software"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-05",
+   "description_excerpt": "Die Fraunhofer-Gesellschaft (www.fraunhofer.de) ist eine der weltweit führenden Organisationen für anwendungsorientierte Forschung. 74 Institute entwickeln wegweisende Technologien für unsere Wirtschaft und Gesellschaft - genauer: 30 000 Menschen aus Technik, Wissenschaft, Verwaltung und IT. Sie wissen: Wer zu Fraunhofer kommt, will und kann etwas verändern. Für sich, für uns und die Märkte von heute und morgen. Wir, die Fraunhofer-Einrichtung Forschungsfertigung Batteriezelle FFB, haben es uns zur Aufgabe gemacht, zum Zentrum der Entwicklung einer modernen und skalierbaren Batteriezellproduktion für Deutschland und Europa zu werden. Dabei arbeiten wir täglich daran, eine Infrastruktur zu schaffen, mit der Unternehmen und Forschungseinrichtungen die seriennahe Produktion neuer Batterien erproben, umsetzen und optimieren können. So gestalten wir die Batteriezellproduktion von morgen. Unsere Gruppe Zelldesign, in welcher die Stelle verortet ist, befasst sich mit dem Kernprodukt unserer Forschungsfertigung: Der Batteriezelle. An der Schnittstelle zwischen Grundlagenforschung, innovativem- und fertigungsgerechtem Produktdesign, arbeiten wir interdisziplinär auf Komponenten- und Gesamtproduktebene und nutzen hierfür modernste Fertigungsmethoden. Hier sorgst Du für Veränderung * Zu Deinen Tätigkeiten als studentische Hilfskraft zählt die Erstellung digitaler Konstruktionen mithilfe von CAD-Software. * Bei der Arbeit an Prototypen übernimmst Du deren Anfertigung und setzt additive F",
+   "prelim": -1
+  },
+  {
    "refnr": "18624-0069182302-S",
    "title": "Werkstudent*in (m/w/d) Einspeisemanagement",
    "employer": "Stadtwerke Augsburg Holding GmbH",
@@ -611,6 +725,32 @@
    "preferred_state": true,
    "first_seen": "2026-12-03",
    "description_excerpt": "Stellenangebot: Werkstudent Bauingenieurwesen (m/w/d) Arbeitgeber: SEH Engineering GmbH Arbeitsort: 47051 Duisburg Mit diesem Stellenangebot wird die Position \"Werkstudent Bauingenieurwesen (m/w/d)\" ausgeschrieben. Gesucht wird eine Fachkraft, die die nachfolgend beschriebenen Aufgaben übernimmt und die dafür erforderlichen fachlichen Voraussetzungen erfüllt. Die Position beinhaltet ein konkretes Aufgabengebiet, das je nach Tätigkeit technische, kaufmännische, organisatorische, handwerkliche oder projektbezogene Inhalte umfassen kann. Entscheidend sind die in der folgenden Stellenbeschreibung genannten Tätigkeiten und Anforderungen. Zusätzlich zu den fachlichen Aufgaben werden relevante Beschäftigungsbedingungen und organisatorische Rahmenbedingungen dargestellt. Die Beschreibung soll Bewerberinnen und Bewerbern einen umfassenden Eindruck von der Position vermitteln. Aufgabenbereich und Anforderungsprofil im Detail Ihre Aufgaben * Unterstützung des Projektteams bei der Planung und Durchführung von anspruchsvollen Stahlbauprojekten * Mitwirkung bei der Konstruktion von z.B. Montagehilfen * Mitarbeit bei der Erstellung von statischen Berechnungen * Bearbeitung von CAD-Zeichnungen Ihr Profil * Studium des Bauingenieurwesens mit Interesse am Stahlbau * Verständnis für die Inhalte technischer Unterlagen * Versierter Umgang mit allen gängigen MS Office-Programmen * Kenntnisse im Umgang mit Statiksoftware (RFEM 6) und CAD-Software (z.B. AutoCAD) sind wünschenswert Wir bieten * Eine ",
+   "prelim": -2
+  },
+  {
+   "refnr": "15861-44614262-124-S",
+   "title": "Werkstudent*in (m/w/d): Forschungsmarketing",
+   "employer": "Fraunhofer-Gesellschaft e.V. Zentrale München",
+   "city": "Münster, Westfalen",
+   "region": "NORDRHEIN_WESTFALEN",
+   "published": "2026-12-05",
+   "updated": "2026-12-04T15:52:09.749",
+   "apply_url": "https://www.fraunhofer.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15861-44614262-124-S",
+   "posted_via": "Zentrale der Fraunhofer Gesellschaft e.V.",
+   "fulltime_flag": null,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "entwicklung"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-05",
+   "description_excerpt": "Die Fraunhofer-Gesellschaft (www.fraunhofer.de) ist eine der weltweit führenden Organisationen für anwendungsorientierte Forschung. 74 Institute entwickeln wegweisende Technologien für unsere Wirtschaft und Gesellschaft - genauer: 30 000 Menschen aus Technik, Wissenschaft, Verwaltung und IT. Sie wissen: Wer zu Fraunhofer kommt, will und kann etwas verändern. Für sich, für uns und die Märkte von heute und morgen. Wir, die Fraunhofer-Einrichtung Forschungsfertigung Batteriezelle FFB, haben es uns zur Aufgabe gemacht, zum Zentrum der Entwicklung einer modernen und skalierbaren Batteriezellproduktion für Deutschland und Europa zu werden. Dabei arbeiten wir täglich daran, eine Infrastruktur zu schaffen, mit der Unternehmen und Forschungseinrichtungen die seriennahe Produktion neuer Batterien erproben, umsetzen und optimieren können. So gestalten wir die Batteriezellproduktion von morgen. In der Gruppe »Marketing und Public Relations (PR)« arbeiten wir daran, das breite Themenspektrum rund um die Batteriezellproduktion in der Öffentlichkeit sichtbar zu machen. Zum nächstmöglichen Zeitpunkt suchen wir eine engagierte studentische Hilfskraft, die uns mit einem Arbeitsumfang von circa 52 Stunden pro Monat unterstützen möchte, das Marketing unserer Einrichtung mitzugestalten. Hiermit bringst Du Dich ein * Du absolvierst ein Studium der Kommunikations- oder Medienwissenschaft, Geistes- und Sozialwissenschaften, Wirtschaftswissenschaften oder vergleichbare Studienrichtung mit dem Schwerp",
    "prelim": -2
   },
   {
@@ -689,136 +829,6 @@
    "preferred_state": true,
    "first_seen": "2026-12-03",
    "description_excerpt": " Werkstudent (m/w/d) Forderungsmanagement Im Auftrag unseres Kunden, einem bedeutsamen und kundenorientierten Träger der gesetzlichen Krankenversicherung, suchen wir einen Werkstudent (m/w/d) Forderungsmanagement im Gesundheitssektor am Standort Bremen. # DAS WIRD SIE ÜBERZEUGEN - Attraktive Arbeitszeitmodelle z.B. Gleitzeit, Arbeitszeitkonto - Übernahmeoption nach 6 Einsatzmonaten - Modernes und freundliches Arbeitsumfeld - Gute Erreichbarkeit mit ÖPNV # DAS SIND IHRE AUFGABEN - In Ihrer Rolle als Werkstudent (m/w/d) Forderungsmanagement im Gesundheitssektor am Standort Bremen unterstützen Sie die Bearbeitung von Insolvenzverfahren, indem Sie unter anderem vorläufige Forderungsanmeldungen vorbereiten und Unterlagen für die Abrechnung von Insolvenzgeld zusammenstellen - Darüber hinaus tragen Sie zu einer strukturierten Nachverfolgung offener Forderungen bei, indem Sie Vollstreckungsmaßnahmen innerhalb definierter Prozesse einleiten - Mit einem sorgfältigen Blick übernehmen Sie manuelle Nacharbeiten nach Systemumstellungen und wirken dabei an der Sicherstellung einer korrekten Datenbasis mit - Als Werkstudent (m/w/d) Forderungsmanagement im Gesundheitssektor am Standort Bremen unterstützen das Team bei administrativen und organisatorischen Aufgaben, pflegen relevante Daten in den Systemen und tragen zu einer effizienten Bearbeitung der Vorgänge bei # DAMIT KÖNNEN SIE PUNKTEN - Für die Tätigkeit als Werkstudent (m/w/d) Forderungsmanagement im Gesundheitssektor am Standort Breme",
-   "prelim": -2
-  },
-  {
-   "refnr": "12706-44609508-122-S",
-   "title": "Werkstudent Statik Leitungstechnik (m/w/d)",
-   "employer": "Amprion GmbH",
-   "city": "Dortmund",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-03",
-   "updated": "2026-12-02T15:51:13.561",
-   "apply_url": "https://www.amprion.net/karriere",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12706-44609508-122-S",
-   "posted_via": "Amprion GmbH",
-   "fulltime_flag": null,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-03",
-   "description_excerpt": "Amprion verbindet. Unser Übertragungsnetz transportiert Strom für 29 Millionen Menschen in einem Gebiet von der Nordsee bis zu den Alpen. Dort wird ein Drittel der deutschen Wirtschaftsleistung erzeugt. Unsere Leitungen sind Lebensadern der Gesellschaft. Wir halten unser Netz stabil und sicher - und bereiten den Weg für die Energiewende: Wir bauen unser Netz aus und arbeiten an neuen Ideen für ein klimaverträgliches, sicheres und effizientes Energiesystem. DEINE AUFGABEN: * Unterstützung des Teams bei der Projektierung von Neubau-, und Sanierungsprojekten im Höchstspannungsnetz * aktive Mitarbeit an der Entwicklung von internen Datenablageprozessen * eigenverantwortliche Recherche und Aufarbeitung von Themen rund um den Leitungsbau DEIN PROFIL: * laufendes Studium des Bauingenieurwesens * Kenntnisse in den Fachdisziplinen Stahlbau und Grundbau sowie Bodenmechanik sind von Vorteil * selbstständige und sorgfältige Arbeitsweise * einen Stundenumfang von bis zu 20 Stunden pro Woche WAS WIR BIETEN: * Entwicklungsmöglichkeiten * Studierenden-Bindungsprogramm * Familie & Beruf * Sport & Gesundheit * Mitarbeitendenrabatte * kostenlose Stellplätze Filiz Türkmen Recruiting Studierende students@amprion.net",
-   "prelim": -2
-  },
-  {
-   "refnr": "20290-2389520-S",
-   "title": "Werkstudent (d/w/m) | Compliance",
-   "employer": "DEG-Deutsche Investitions- und Entwicklungsgesellschaft mbH",
-   "city": "Köln",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-01",
-   "updated": "2026-12-04T07:36:45.839",
-   "apply_url": "https://deginvest.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20290-2389520-S",
-   "posted_via": "DEG-Deutsche Investitions- und Entwicklungsge",
-   "fulltime_flag": false,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-02",
-   "description_excerpt": "### Wir setzen auf unternehmerische Entwicklung \\- und auf Sie Willkommen bei der DEG, einem Tochterunternehmen der KfW. Seit über 60 Jahren sind wir Partner privater Unternehmen, die in Entwicklungs\\- und Schwellenländern investieren. Rund 670 Mitarbeitende sind bei uns beschäftigt \\- in unserer Zentrale in Köln und an 18 Standorten weltweit. **Möchten Sie Ihr theoretisches Wissen in die Praxis umsetzen?** Dann suchen wir Sie für unsere Abteilung **Compliance**\\- zunächst befristet für 1 Jahr - als # **Werkstudent (d/w/m)** ### Ihr Aufgabengebiet Allgemeine, administrative Tätigkeiten zur Entlastung und Unterstützung der Kolleg/innen: - Erstellung von Auswertungen und Präsentationen und Pflege von Datenbanken - Recherche-Tätigkeiten in regulatorischen Themen - Durchführung von Compliance-Kontrollhandlungen - Unterstützung der bestehenden Verfahren zur Insiderüberwachung Wertpapier-Compliance - Unterstützung bei der Bearbeitung von Fragestellungen aus den Themenbereichen Compliance, Geldwäsche, Terrorismusfinanzierung sowie Sanktionen ### Ihr Profil - wirtschaftswissenschaftlicher oder juristischer Studiengang (z.B. BWL / Wirtschafts-Jura) - idealerweise mit Schwerpunkt Bankwesen oder Compliance - gute Deutsch\\- und Englischkenntnisse (für schriftliche und mündliche Korrespondenz) - vorausschauende, teamorientierte sowie struktu-rierte Arbeitsweise, gut organisiert, engagiert und flexibelsicherer Umgang in MS-Office Der Arbeitsumfang beträgt 15 \\- 20 Stunden / Woche; während ",
-   "prelim": -2
-  },
-  {
-   "refnr": "12265-312758_JB5310541-S",
-   "title": "Werkstudent (m/w/d) Projektmanagement Aviation",
-   "employer": "FERCHAU GmbH GB Aviation München",
-   "city": "Garching bei München",
-   "region": "BAYERN",
-   "published": "2026-12-01",
-   "updated": "2026-12-01T07:55:10.348",
-   "apply_url": "https://www.ferchau.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-312758_JB5310541-S",
-   "posted_via": "FERCHAU Engineering GmbH",
-   "fulltime_flag": true,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-02",
-   "description_excerpt": "Menschen und Technologien zu verbinden, den Perfect Match für unsere Kunden zu gestalten, immer die richtigen Expert:innen für die jeweilige Herausforderung zu finden - das ist unser Anspruch bei FERCHAU und dafür suchen wir dich: als ambitionierte:r Kolleg:in, der:die wie wir Technologien auf die nächste Stufe bringen möchte. Wir realisieren spannende Projekte für namhafte Kunden in der Luft- und Raumfahrtindustrie und sorgen für sichere und nachhaltige Technologielösungen. Als Studierende:r unterstützt du deine Kolleg:innen mit aktuellem Hochschulwissen und bringst dich mit deinem Know-how ein. ## Werkstudent (m/w/d) Projektmanagement Aviation **Das sind deine Aufgaben in unserem Team** * Projektmanagement im Bereich Engineering und IT für die Luft- und Raumfahrtbranche * Organisation von Events * Besuch von Karrieremessen an Hochschulen und Universitäten * Unterstützung des Project-Management-Office **Das sind deine Perspektiven für die Zukunft** * Faszinierende und wegweisende Entwicklung von technologischen Lösungen für die Verteidigung und Sicherheit in der Luft- und Raumfahrtbranche * Die Möglichkeit, sich in einem talentierten und internationalen Team zu entfalten * Sehr gute Vereinbarkeit von Familie, Privatem und Beruf durch flexible Arbeitszeitmodelle mit bis zu 2 mobilen Arbeitstagen pro Woche * Karriereperspektiven und individuelle Weiterentwicklung innerhalb unseres Teams durch verschiedene Institute: u.a. Trainings in Soft- und Hardskills sowie vorgefertigte te",
-   "prelim": -2
-  },
-  {
-   "refnr": "12288-5016938539-S",
-   "title": "Werkstudent (m/w/d) im Bereich Cloud Governance",
-   "employer": "SIGNAL IDUNA",
-   "city": "Hamburg",
-   "region": "HAMBURG",
-   "published": "2026-12-01",
-   "updated": "2026-12-01T18:07:22.956",
-   "apply_url": "https://www.persy.jobs/persy/l/job-jxt4u-b",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5016938539-S",
-   "posted_via": "XING GmbH & Co. KG",
-   "fulltime_flag": true,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "daten"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-02",
-   "description_excerpt": "Das sind wir SIGNAL IDUNA ist ein Versicherungs- und Finanzdienstleister mit Hauptsitz in Hamburg und Dortmund. In den letzten Jahren haben wir uns als Unternehmen stark verändert. Wir haben eine moderne Arbeitswelt geschaffen und innerhalb unserer neuen Organisationsstruktur etablieren sich agile Arbeitsweisen. Wir arbeiten nutzerzentriert, entscheiden datenbasiert und vertrauen einander. Wir sind bereit für Neues und haben Raum für Ideen. Wir möchten gemeinsam mit dir das Jetzt verändern. Die digitale Transformation ist einer der Grundpfeiler unserer Zukunftsstrategie bei der SIGNAL IDUNA. Wir setzen auf innovative Technologien und moderne Infrastrukturen, um unseren Kund:innen den bestmöglichen Service zu bieten. Ein zentraler Baustein dabei ist unsere Multi-Cloud-Strategie – und dabei ganz besonders unsere strategische Partnerschaft mit Google. Um diesen Weg sicher, effizient und compliant zu gestalten, suchen wir dich als engagierte Verstärkung für unser Team im Bereich Cloud Governance und Informationssicherheit. Werde Teil unseres Teams und gestalte die Cloud-Zukunft eines der führenden deutschen Versicherer aktiv mit! Dein Aufgabengebiet Gestaltung des Cloud Governance Frameworks: Du unterstützt aktiv bei der Konzeption, Dokumentation und Weiterentwicklung unserer zentralen Cloud-Governance-Richtlinien Prozessoptimierung und Dokumentation: Du analysierst bestehende Prozesse, identifizierst Verbesserungspotenziale und dokumentierst diese verständlich und nachvollziehba",
-   "prelim": -2
-  },
-  {
-   "refnr": "10001-1004114695-S",
-   "title": "Werkstudent (m/w/d) für die Bereiche Patient und Government Affairs",
-   "employer": "Daiichi Sankyo Deutschland GmbH",
-   "city": "München",
-   "region": "BAYERN",
-   "published": "2026-12-04",
-   "updated": "2026-12-04T13:13:49.726",
-   "apply_url": "http://www.arbeitsagentur.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004114695-S",
-   "posted_via": "arbeitsagentur.de",
-   "fulltime_flag": null,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "development"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": true,
-   "preferred_state": true,
-   "first_seen": "2026-12-04",
-   "description_excerpt": "## EDie Position: Als Teil unserer Business Unit Oncology arbeitest Du eng sowohl mit der Patient Affairs Managerin als auch dem mit Director Governmental Affairs zusammen. Während Deiner Tätigkeit wirst Du umfassende Einblicke in die Zusammenarbeit mit Patientenorganisationen und Selbsthilfegruppe in der Onkologie und dem gesundheitspolitischen Umfeld, das für Pharma relevant ist, bekommen. ## Angaben zur Tätigkeit: - Unterstützung bei der Planung und Umsetzung von gemeinsamen Projekten mit Patientenorganisationen und Selbsthilfegruppen (u.a. Materialerstellung, Webseiteninhalte, Awarenesskampagnen, Präsenzmeetings mit Patienten, Adboards etc.) - Unterstützung bei der Bearbeitung und Umsetzung von Sponsoringanfragen und Spenden (Kommunikation, Vertragserstellung und -abwicklung) - Managen der Anzeigenplatzierung mit den Zeitschriftenredaktionen„Eigenes Projekt“ nach Absprache (z.B. Kampagne zum Krebs-Awarenessmonat) - Teilnahme an relevanten Team-Meetings - Cross-funktionales Arbeiten im Team mit dem Abteilungen Communications, Medical Affairs, Governmental Affairs, Marketing - Kontinuierliche Recherche zu relevanten Gesetzesvorhaben, parlamentarischen Initiativen und Ausschuss-Terminen, Priorisierung nach Relevanz - Erstellen kompakter Briefing-Dossiers und Talking Points für interne Stakeholder - Projektbezogene Koordination und Abstimmung zwischen Verbänden und Agenturen - Überprüfung, Weiterentwicklung und Unterstützung bei der Konzeption bestehender wie neuer Formate zu",
    "prelim": -2
   }
  ]
