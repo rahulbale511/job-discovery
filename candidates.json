@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "count": 30,
  "jobs": [
   {
@@ -32,6 +32,36 @@
    "first_seen": "2026-12-08",
    "description_excerpt": "Die Thiem-Research GmbU ist eine gemeinnützige 100%ige Tochtergesellschaft der Medizinischen Universität Lausitz - Carl Thiem (MUL-CT). Als Teil eines zukunftsorientierten Universitätsverbundes fördern wir die Entwicklung un den praxisnahen Transfer innovativer Lösungen im Gesundheitswesen. Die MUL-CT ist eine junge, wachstumsstarke Universitätsmedizin im Herzen von Cottbus und zugleich größter Arbeitgeber der Region. Mit rund 3.000 Mitarbeitenden aus über 40 Nationen, 1.200 Betten und mehr als 150.000 Patienten pro Jahr leisten wir mit 22 Kliniken und 4 Instituten Spitzenmedizin auf Universitätsniveau. In der Modellregion Gesundheit Lausitz gestalten wir die Gesundheitsversorgung von morgen - praxisnah, forschungsorientiert und interdisziplinär. Ein zentrales Projekt der Thiem-Research ist der Startup Lausitz Accelerator - ein umfassendes Entwicklungsprogramm zur gezielten Förderung von Startups aller Branchen mit besonderem Fokus auf den Gesundheitssektor. In enger Anbindung an die Medizinitsche Universität Lausitz - Carl Thiem begleiten wir innovative Gründungsteams auf den Weg zur Marktreife: mit strukturiertem Mentoring, praxisorientierten Workshops, individueller Förderung und Zugang zu einer modernen Infrastruktur mit Büros, Laboren und Werkstätten. Besonders für Startups aus dem Bereich Health & MedTech bieten wir spezialisierte Formate - von der Produktentwicklung über regulatorische Beratung bis hin zur klinischen Umsetzung. Mit unserer Expertise, unseren Netzwerken",
    "prelim": 11
+  },
+  {
+   "refnr": "17402-44621391-128-S",
+   "title": "Werkstudent AI & Data Engineering (m/w/d)",
+   "employer": "ENERCON GmbH",
+   "city": "Bremen",
+   "region": "BREMEN",
+   "published": "2026-12-09",
+   "updated": "2026-12-08T15:21:52.653",
+   "apply_url": "https://www.enercon.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17402-44621391-128-S",
+   "posted_via": "ENERCON GmbH",
+   "fulltime_flag": true,
+   "topic_hits": [],
+   "core_hits_in_title": [
+    "ai"
+   ],
+   "broad_hits": [
+    "data",
+    "daten",
+    "python"
+   ],
+   "broad_only": false,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": true,
+   "preferred_state": true,
+   "first_seen": "2026-12-09",
+   "description_excerpt": "ENERCON GmbH Deine Aufgaben * Du verstärkst das Lakehouse-Team von ENERCON und hilfst dabei, die Datengrundlage für Analysen, digitale Produkte und KI-Anwendungen im gesamten Unternehmen aufzubauen * Du entwickelst und wartest End-to-End-Datenpipelines mit PySpark, Delta Lake und Azure Databricks * Du bindest verschiedene Quellsysteme an, transformierst Daten und validierst sie für unser Lakehouse * Du implementierst automatisierte Prüfungen der Datenqualität und richtest ein Monitoring ein * Du unterstützt den Betrieb produktiver Datenpipelines und wirkst bei MLOps-Prozessen wie dem Tracking von Experimenten, der Bereitstellung von Modellen und deren Überwachung mit * Du arbeitest mit Data Engineers und Data Scientists zusammen und erkundest neue Technologien Deine Qualifikationen * Du bist eingeschriebener Student im BereichInformatik, Data Science, Data Engineering, Wirtschaftsinformatik oder vergleichbaren Studiengängen * Du hast erste praktische Erfahrung mit PySpark, Python oder SQL, erste Erfahrung mit MLOps ist von Vorteil * Du interessierst dich für Cloud Computing, Softwareentwicklung und moderne Datenplattformen * Du denkst analytisch und löst gerne technische Probleme * Vor allem bringst du Neugier und die Bereitschaft mit, dazuzulernen und dich weiterzuentwickeln * Du arbeitest auch remote eigenständig und tauschst dich aktiv mit dem Team aus * Du kannst dich gut auf auf Deutsch und Englisch verständigen (jeweils mindestens B2 Niveau)",
+   "prelim": 10
   },
   {
    "refnr": "14934-0069231697-S",
@@ -70,7 +100,7 @@
    "city": "Baiersdorf, Mittelfranken",
    "region": "BAYERN",
    "published": "2026-12-08",
-   "updated": "2026-12-08T14:39:26.317",
+   "updated": "2026-12-09T09:19:31.239",
    "apply_url": "http://www.arbeitsagentur.de",
    "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004128867-S",
    "posted_via": "arbeitsagentur.de",
@@ -92,33 +122,34 @@
    "prelim": 8
   },
   {
-   "refnr": "12811-2392088-S",
-   "title": "Werkstudent KI in der Produktion (m/w/d), Ohrdruf",
-   "employer": "Brandt Zwieback GmbH + Co. KG",
-   "city": "Ohrdruf",
-   "region": "THUERINGEN",
-   "published": "2026-12-04",
-   "updated": "2026-12-04T17:42:48.985",
-   "apply_url": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-Ki-In-Der-Produktion-D-1346369?cp=BA",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2392088-S",
+   "refnr": "12811-2395154-S",
+   "title": "Werkstudent (m/w/d): HF- & Mikrowellensensorik / Testingenieurwesen, WORK Microwave GmbH",
+   "employer": "WORK Microwave GmbH",
+   "city": "Holzkirchen, Oberbayern",
+   "region": "BAYERN",
+   "published": "2026-12-09",
+   "updated": "2026-12-09T17:39:21.709",
+   "apply_url": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-D-Hf-Amp-Mikrowellensensorik-Testingen-1347912?cp=BA",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2395154-S",
    "posted_via": "finest-jobs.com",
-   "fulltime_flag": true,
-   "topic_hits": [],
-   "core_hits_in_title": [
-    "ki"
+   "fulltime_flag": false,
+   "topic_hits": [
+    "simulation"
    ],
+   "core_hits_in_title": [],
    "broad_hits": [
-    "daten",
-    "entwicklung"
+    "entwicklung",
+    "python",
+    "simulation"
    ],
-   "broad_only": false,
+   "broad_only": true,
    "german_hard_required": false,
    "german_b_level_mentioned": false,
    "english_mentioned": false,
-   "preferred_state": false,
-   "first_seen": "2026-12-05",
-   "description_excerpt": "Was einst als Familienunternehmen in Hagen begann, ist heute eine erfolgreiche Unternehmensgruppe mit starken Marken in den Bereichen Zwieback, Schokolade und Knäckebrot. Unser Unternehmen hat sich in den letzten Jahren positiv entwickelt. Unsere Werte sind jedoch unverändert geblieben. Die Aspekte Qualität, Verlässlichkeit und ein respektvolles Miteinander sind für uns von entscheidender Bedeutung. Für unseren Standort in Ohrdruf suchen wir einen engagierten Werkstudenten (m/w/d), der die Digitalisierung unserer Produktion aktiv mitgestalten möchte und uns für mindestens ein Jahr unterstützt. Du hast Interesse an Künstlicher Intelligenz, digitalen Technologien und innovativen Lösungen? Dann bring deine Ideen ein und sammle wertvolle Praxiserfahrung. Ihre Aufgaben: Analyse bestehender Daten- und Informationsflüsse Identifikation manueller und redundanter Datenerfassungen Aufdeckung von Optimierungs- und Automatisierungspotenzialen Entwicklung digitaler Lösungen mit der Microsoft Power Platform Unterstützung beim Einsatz von KI- und Copilot-Anwendungen Automatisierung von Auswertungen, Reports und Routinetätigkeiten Mitgestaltung durchgängiger digitaler Prozesse im Produktionsumfeld Ihr Profil: Immatrikulation an einer Hochschule oder Universität in einer relevanten Fachrichtung Technisches oder wirtschaftsnahes Studium mit Schwerpunkt Digitalisierung und Daten wünschenswert Grundkenntnisse in digitalen Technologien, Datenanalyse und Prozessautomatisierung Erfahrung mit Micros",
-   "prelim": 6
+   "preferred_state": true,
+   "first_seen": "2026-12-09",
+   "description_excerpt": "WORK Microwave - weltweit führende Spitzentechnologie. Wir entwickeln und fertigen seit 40 Jahren Hightechprodukte in den Bereichen Satellitenkommunikation, Radarsysteme und Mikrowellen-Sensoren. Wir bieten die Vorteile eines mittelständischen Unternehmens: rund 180 Kollegen, kurze Wege, flache Hierarchien und echtes Teamwork- alles unter einem Dach in Holzkirchen mit Vertriebskollegen in aller Welt. Agil, innovativ, offen für Ideen: Wir geben Verantwortung statt Vorschriften und bieten Raum für Entwicklung - fachlich wie menschlich. Wir suchen eine neugierige, motivierte und eigenständige studentische Hilfskraft (m/w/d) zur Verstärkung unserer Sensorik-Abteilung. In dieser Rolle arbeitest du direkt mit Mikrowellensensoren, die auf Hohlraumresonanz und Transmissionsdämpfung (Path-Loss) basieren. Idealerweise begeisterst du dich aufrichtig für Hochfrequenztechnik - und verbindest die Freude an praktischer Laborarbeit mit dem Interesse an der dahinterliegenden Theorie und digitalen Simulation. Was dich in dieser Rolle erwartet Testautomatisierung & Skripterstellung: Entwicklung und Pflege von Python-Skripten zur Automatisierung von Testabläufen - einschließlich System-Setup, Auslesen von Sensordaten und Erfassung von Hilfssensorik (z. B. Temperatur und Gewicht). Gerätesteuerung: Programmgesteuerte Kontrolle von Labor- und Messhardware über Python, darunter: Vektornetzwerkanalysatoren (VNAs) Spektrumanalysatoren Netzteile und Klimakammern Motoren und Positioniersysteme für Probe",
+   "prelim": 3
   },
   {
    "refnr": "15861-44617122-127-S",
@@ -149,6 +180,36 @@
    "first_seen": "2026-12-08",
    "description_excerpt": "Die Fraunhofer-Gesellschaft (www.fraunhofer.de) ist eine der weltweit führenden Organisationen für anwendungsorientierte Forschung. 74 Institute entwickeln wegweisende Technologien für unsere Wirtschaft und Gesellschaft - genauer: 30 000 Menschen aus Technik, Wissenschaft, Verwaltung und IT. Sie wissen: Wer zu Fraunhofer kommt, will und kann etwas verändern. Für sich, für uns und die Märkte von heute und morgen. Wir, die Fraunhofer-Einrichtung Forschungsfertigung Batteriezelle FFB, haben es uns zur Aufgabe gemacht, zum Zentrum der Entwicklung einer modernen und skalierbaren Batteriezellproduktion für Deutschland und Europa zu werden. Dabei arbeiten wir täglich daran, eine Infrastruktur zu schaffen, mit der Unternehmen und Forschungseinrichtungen die seriennahe Produktion neuer Batterien erproben, umsetzen und optimieren können. So gestalten wir die Batteriezellproduktion von morgen. In der Gruppe Assemblierung und Finalisierung beschäftigen wir uns mit sämtlichen Prozessen von der fertigen Elektrodenfolie bis hin zur geladenen und charakterisierten Batteriezelle. Die Finalisierung umfasst dabei unter anderem die Formierung, die ersten Lade- und Entladezyklen der Zelle, das anschließende Aging und die moderne elektrochemische Charakterisierung der fertigen Batteriezellen. Dabei forschen wir insbesondere an der Kostenreduktion und der Verkürzung der Prozesszeit, da die Finalisierung hier einen Flaschenhals innerhalb der Zellherstellung darstellt und dadurch großes Potenzial für",
    "prelim": 3
+  },
+  {
+   "refnr": "12706-44621964-128-S",
+   "title": "Werkstudent Life-Cycle-Management Stationen (m/w/d)",
+   "employer": "Amprion GmbH",
+   "city": "Dortmund",
+   "region": "NORDRHEIN_WESTFALEN",
+   "published": "2026-12-09",
+   "updated": "2026-12-08T16:51:13.812",
+   "apply_url": "https://www.amprion.net/karriere",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12706-44621964-128-S",
+   "posted_via": "Amprion GmbH",
+   "fulltime_flag": null,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "data",
+    "daten",
+    "entwicklung",
+    "informatik",
+    "python"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-09",
+   "description_excerpt": "Amprion verbindet. Unser Übertragungsnetz transportiert Strom für 29 Millionen Menschen in einem Gebiet von der Nordsee bis zu den Alpen. Dort wird ein Drittel der deutschen Wirtschaftsleistung erzeugt. Unsere Leitungen sind Lebensadern der Gesellschaft. Wir halten unser Netz stabil und sicher - und bereiten den Weg für die Energiewende: Wir bauen unser Netz aus und arbeiten an neuen Ideen für ein klimaverträgliches, sicheres und effizientes Energiesystem. Das Team des Life-Cycle-Managements (LCM) Stationen entwickelt Strategien für die Instandhaltung und Erneuerung der Assets unserer Umspannanlagen. Durch die Analyse und Bewertung von Betriebsmitteln werden Maßnahmen zur Sicherstellung der technischen Sicherheit und Verfügbarkeit des Bestandsnetzes abgeleitet. Damit leistet das Team einen wichtigen Beitrag zur Energiewende und zur Transformation des Stromnetzes. DEINE AUFGABEN: * Analyse, Aufbereitung und Qualitätssicherung von Daten sowie Weiterentwicklung bestehender Datenbestände zu nutzbaren Datenprodukten in Microsoft Azure/Fabric * fachliche Analyse und Verknüpfung unterschiedlicher Datenquellen in Zusammenarbeit mit unseren Fachexpertinnen und Fachexperten * Konzeption und Entwicklung von Kennzahlen, Visualisierungen und webbasierten Reports zur Analyse und Bewertung unseres Asset-Portfolios * weiterführende statistische Analysen zur Identifikation von Mustern, Zusammenhängen, Auffälligkeiten und Trends * Unterstützung bei der Bereitstellung und Weiterentwicklung unse",
+   "prelim": 2
   },
   {
    "refnr": "18989-988999006-S",
@@ -238,34 +299,6 @@
    "prelim": 1
   },
   {
-   "refnr": "19192-261202-79306949-S",
-   "title": "Werkstudent Bauingenieurwesen (m/w/d)",
-   "employer": "SEH Engineering GmbH",
-   "city": "Duisburg",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-05",
-   "updated": "2026-12-05T07:05:46.168",
-   "apply_url": "https://baugpt.com/jobs/werkstudent-bauingenieurwesen-m-w-d-xti21cwq-alt?utm_source=agenturfuerarbeit",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-261202-79306949-S",
-   "posted_via": "baugpt.com/jobs",
-   "fulltime_flag": true,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "daten",
-    "entwicklung",
-    "software"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-05",
-   "description_excerpt": "Stellenangebot: Werkstudent Bauingenieurwesen (m/w/d) Arbeitgeber: SEH Engineering GmbH Arbeitsort: 47051 Duisburg Die ausgeschriebene Tätigkeit \"Werkstudent Bauingenieurwesen (m/w/d)\" richtet sich an Fachkräfte, die Interesse an dem beschriebenen Aufgabenbereich haben und die entsprechenden Voraussetzungen für die Position mitbringen. Die Stelle umfasst die nachfolgend aufgeführten Tätigkeiten und Verantwortlichkeiten. Neben fachlichen Aufgaben können auch organisatorische Tätigkeiten, Kommunikation mit weiteren Beteiligten und die eigenständige Bearbeitung definierter Aufgabenbereiche Bestandteil der Position sein. Die folgende Beschreibung enthält alle wesentlichen Informationen zu den Tätigkeiten, Anforderungen und weiteren Bedingungen der Stelle. Sie soll eine möglichst konkrete Einschätzung des tatsächlichen Arbeitsinhalts ermöglichen. Stelleninhalte, Aufgaben und erforderliche Qualifikationen Seit mehr als 200 Jahren ist Stahl der Werkstoff unserer Wahl. Wir bauen Brücken und Gebäude für öffentliche Auftraggeber und weltweite Konzerne. Unsere Entwicklung von einem Stahlbauunternehmen zu einem national und international agierenden Engineering-Unternehmen hat zu unserem umfassenden Produktportfolio geführt: Brückenbau – Stahlbau – Stahl- und Brückensanierungen – Systembrücken – Fördersysteme Für unser Unternehmen Stahlbau Engineering GmbH suchen wir am Standort Duisburg zum nächstmöglichen Zeitpunkt einen Werkstudenten (m/w/d) zur Begleitung unserer Projekte im Brückenba",
-   "prelim": 0
-  },
-  {
    "refnr": "14089-01519779-S",
    "title": "eine studentische/wissenschaftliche Hilfskraft (m/w/d)",
    "employer": "Deutsches Institut für Erwachsenenbildung",
@@ -294,22 +327,48 @@
    "prelim": 0
   },
   {
-   "refnr": "12811-2392520-S",
-   "title": "Studentische Hilfskraft (w/m/d) für Supervision im Arbeitsbereich ,,Surveytechnologie\" i..., Bamberg",
-   "employer": "LIfBi",
-   "city": "Bamberg",
-   "region": "BAYERN",
-   "published": "2026-12-05",
-   "updated": "2026-12-07T12:33:00.372",
-   "apply_url": "https://www.finest-jobs.com/stellenanzeige/Studentische-Hilfskraft-D-Fuer-Supervision-Im-Arbe-1346495?cp=BA",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2392520-S",
-   "posted_via": "finest-jobs.com",
+   "refnr": "20965-2394830-S",
+   "title": "Werkstudent*in im Energiemanagement",
+   "employer": "Hamburg Port Authority AÖR",
+   "city": "Hamburg",
+   "region": "HAMBURG",
+   "published": "2026-12-09",
+   "updated": "2026-12-09T12:35:28.983",
+   "apply_url": "http://www.hamburg-port-authority.de/",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20965-2394830-S",
+   "posted_via": "Hamburg Port Authority AÖR",
    "fulltime_flag": false,
    "topic_hits": [],
    "core_hits_in_title": [],
    "broad_hits": [
-    "entwicklung",
-    "informatik",
+    "daten",
+    "entwicklung"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-09",
+   "description_excerpt": "### Die Hamburg Port Authority Wir machen Hafen: Mit großer Leidenschaft halten wir rund um die Uhr die Infrastruktur des Hamburger Hafens am Laufen. Wir sind mehr als 1.900 HPA-Kolleg*innen, die fortschrittliche Ideen vorantreiben, um Hamburgs Herzstück weiterzuentwickeln und den Hafen jeden Tag ein Stück nachhaltiger zu machen. Unser Herz schlägt für den Hamburger Hafen, das verbindet uns! Das Team \"Operativer Klima\\- und Umweltschutz\" unterstützt mit Fachwissen und Expertise die nachhaltige Entwicklung der HPA in den Themenfeldern Energie, Abfall und Emissionen. Wir haben den Überblick über die Umweltdaten, unterstützen die Fachbereiche bei der Erreichung ihrer Umweltziele und sind der Kommunikations\\- und Informationsknotenpunkt zu Umweltthemen nach innen und nach außen. Für unser Team suchen wir befristet für **24 Monate,** Unterstützung mit **18 Wochenstunden**. ### Diese Aufgaben erwarten Dich **Unterstützung des Energiemanagement-Beauftragten** - Du unterstützt bei der Erhebung, Aufbereitung und Pflege von Energieverbrauchs\\- und Zählerdaten und sorgst für eine hohe Datenqualität. - Die Analyse und Dokumentation von Energiekennzahlen (EnPl) gehört ebenso zu Deinem Aufgabenbereich. - Maßnahmen, Aktionspläne und Projekte zur Steigerung der Energieeffizienz werden von Dir nachverfolgt und dokumentiert. - Du wirkst bei der Weiterentwicklung des Energiemanagementsystems durch die Pflege und Aktualisierung relevanter Unterlagen mit. - Die Kommunikation mit Energie\\- und Net",
+   "prelim": -1
+  },
+  {
+   "refnr": "12288-5020565729-S",
+   "title": "Werkstudent (m/w/d) Kalkulation Krankenversicherung",
+   "employer": "SIGNAL IDUNA",
+   "city": "Hamburg",
+   "region": "HAMBURG",
+   "published": "2026-12-09",
+   "updated": "2026-12-09T18:07:06.835",
+   "apply_url": "https://www.persy.jobs/persy/l/job-jyxa4-b",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5020565729-S",
+   "posted_via": "XING GmbH & Co. KG",
+   "fulltime_flag": true,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "data",
     "python"
    ],
    "broad_only": true,
@@ -317,9 +376,9 @@
    "german_b_level_mentioned": false,
    "english_mentioned": false,
    "preferred_state": true,
-   "first_seen": "2026-12-05",
-   "description_excerpt": "Das Leibniz-Institut für Bildungsverläufe sucht zum 01.02.2027 für die Dauer von zunächst 12 Monaten im Umfang von 10 bis 30 Stunden eine Studentische Hilfskraft (w/m/d) für Supervision im Arbeitsbereich ,,Surveytechnologie\" im Zentrum für Studienmanagement Das Leibniz-Institut für Bildungsverläufe (LIfBi) mit rund 250 Beschäftigten ist eine eigenständige Forschungs- und Infrastruktureinrichtung der empirischen Bildungsforschung und Mitglied der Leibniz-Gemeinschaft. Kern des Instituts ist das Nationale Bildungspanel (NEPS), die größte Langzeit-Bildungsstudie in Deutschland. Ihr Arbeitsumfeld Als Infrastruktureinheit entwickelt und sichert das Zentrum für Studienmanagement Standards und Prozesse zur Durchführung hochkomplexer sozialwissenschaftlicher Studien, gewährleistet deren Umsetzung und etabliert so den betreffenden State of the Art im internationalen Vergleich. Der Arbeitsbereich Surveytechnologie im Zentrum für Studienmanagement verantwortet die Infrastruktur zur Durchführung computerbasierter Befragungen, die online auf Systemen des LIfBi und teilweise in einem eigenen, neu eingerichteten Telefonstudio durchgeführt werden. Für die Durchführung der NEPS-Studie, einer bereits seit 2009 durchgeführten Panelstudie zur Entwicklung von Bildungsverläufen von Kindern, Jugendlichen und Erwachsenen, suchen wir eine studentische Hilfskraft, deren Hauptaufgabe in der Unterstützung bei Druck, Konfektionierung und Versand von studienbegleitenden Kommunikationsmaterialien, wie z.B.",
-   "prelim": 0
+   "first_seen": "2026-12-09",
+   "description_excerpt": "Das sind wir SIGNAL IDUNA ist ein Versicherungs- und Finanzdienstleister mit Hauptsitz in Hamburg und Dortmund. In den letzten Jahren haben wir uns als Unternehmen stark verändert. Wir haben eine moderne Arbeitswelt geschaffen und innerhalb unserer neuen Organisationsstruktur etablieren sich agile Arbeitsweisen. Wir arbeiten nutzerzentriert, entscheiden datenbasiert und vertrauen einander. Wir sind bereit für Neues und haben Raum für Ideen. Wir möchten gemeinsam mit dir das Jetzt verändern. Dein Aufgabengebiet Aktive Mitwirkung bei der Nachkalkulation von Tarifbeiträgen auf Grund anstehender Anpassungen Unterstützung bei der aktuariellen Bewertung und Festlegung von Kalkulationsgrundlagen Erstellung und Pflege von technischen Berechnungsgrundlagen zur nachvollziehbaren Dokumentation Nutzung verschiedener versicherungsmathematischer Module und Tools zur Berechnung und Dokumentation der Kalkulation Du bist immatrikulierte:r Student:in der (Wirtschafts-)Mathematik, Statistik, Physik, Data Science oder eines vergleichbaren Studiengangs verfügst über ausgeprägtes analytisches Denkvermögen sowie eine gut strukturierte, systematische und lösungsorientierte Arbeitsweise hast fundierte Kenntnisse in MS Office, insbesondere Excel und Word hast idealerweise bereits erste Erfahrungen im Umgang mit Python gesammelt zeichnest dich durch ein hohes Maß an Eigenverantwortung, Sorgfalt und Freude an der Zusammenarbeit im aktuariellen Team aus Sonstiges Bitte lade deine vollständigen Bewerbungs",
+   "prelim": -1
   },
   {
    "refnr": "12811-2393546-S",
@@ -484,33 +543,6 @@
    "prelim": -1
   },
   {
-   "refnr": "15861-44613482-124-S",
-   "title": "Studentische Hilfskraft (m/w/d): CAD-Konstruktion & Prototyping",
-   "employer": "Fraunhofer-Gesellschaft e.V. Zentrale München",
-   "city": "Münster, Westfalen",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-05",
-   "updated": "2026-12-04T11:50:50.270",
-   "apply_url": "https://www.fraunhofer.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15861-44613482-124-S",
-   "posted_via": "Zentrale der Fraunhofer Gesellschaft e.V.",
-   "fulltime_flag": null,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung",
-    "software"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-05",
-   "description_excerpt": "Die Fraunhofer-Gesellschaft (www.fraunhofer.de) ist eine der weltweit führenden Organisationen für anwendungsorientierte Forschung. 74 Institute entwickeln wegweisende Technologien für unsere Wirtschaft und Gesellschaft - genauer: 30 000 Menschen aus Technik, Wissenschaft, Verwaltung und IT. Sie wissen: Wer zu Fraunhofer kommt, will und kann etwas verändern. Für sich, für uns und die Märkte von heute und morgen. Wir, die Fraunhofer-Einrichtung Forschungsfertigung Batteriezelle FFB, haben es uns zur Aufgabe gemacht, zum Zentrum der Entwicklung einer modernen und skalierbaren Batteriezellproduktion für Deutschland und Europa zu werden. Dabei arbeiten wir täglich daran, eine Infrastruktur zu schaffen, mit der Unternehmen und Forschungseinrichtungen die seriennahe Produktion neuer Batterien erproben, umsetzen und optimieren können. So gestalten wir die Batteriezellproduktion von morgen. Unsere Gruppe Zelldesign, in welcher die Stelle verortet ist, befasst sich mit dem Kernprodukt unserer Forschungsfertigung: Der Batteriezelle. An der Schnittstelle zwischen Grundlagenforschung, innovativem- und fertigungsgerechtem Produktdesign, arbeiten wir interdisziplinär auf Komponenten- und Gesamtproduktebene und nutzen hierfür modernste Fertigungsmethoden. Hier sorgst Du für Veränderung * Zu Deinen Tätigkeiten als studentische Hilfskraft zählt die Erstellung digitaler Konstruktionen mithilfe von CAD-Software. * Bei der Arbeit an Prototypen übernimmst Du deren Anfertigung und setzt additive F",
-   "prelim": -1
-  },
-  {
    "refnr": "15939-BB-636302-7878-1900-S",
    "title": "Werkstudent Procurement (m/w/d)",
    "employer": "Rheinmetall AG",
@@ -586,32 +618,6 @@
    "preferred_state": true,
    "first_seen": "2026-12-07",
    "description_excerpt": "Stellenangebot: Werkstudent (m/w/d) Bauingenieurwesen Arbeitgeber: Ingenieurbüro Funk Arbeitsort: 88499 Riedlingen Vergütung: 28.500 € bis 43.100 € brutto pro Jahr Die Position \"Werkstudent (m/w/d) Bauingenieurwesen\" umfasst ein klar beschriebenes Tätigkeitsfeld mit fachlichen Aufgaben, Verantwortlichkeiten und Anforderungen. Für die Besetzung wird eine Person gesucht, die die erforderlichen Kenntnisse und Qualifikationen mitbringt und die beschriebenen Aufgaben zuverlässig übernehmen kann. Zum Stellenprofil gehören neben den eigentlichen fachlichen Tätigkeiten auch organisatorische Abläufe, Abstimmungen, mögliche Einsatzorte und weitere Rahmenbedingungen. Diese können je nach Position unter anderem Projektarbeit, Arbeiten vor Ort, Zusammenarbeit mit weiteren Beteiligten oder eigenverantwortliche Aufgabenbereiche umfassen. Nachfolgend finden Sie die vollständige Beschreibung der konkreten Stelle. Die darin enthaltenen Angaben zu Aufgaben, Voraussetzungen und Arbeitsbedingungen sind maßgeblich für die ausgeschriebene Tätigkeit. Tätigkeitsprofil, Voraussetzungen und Rahmenbedingungen Wir sind ein traditionsreiches Ingenieurbüro mit dem Firmensitz in Riedlingen/Baden-Württemberg. In lockerer Arbeitsatmosphäre sammelst Du gemeinsam mit unserem 25-köpfigen Team Erfahrungen in anspruchsvollen Infrastrukturprojekten. Wir decken ein breites Spektrum an Planungs- und Entwicklungsleistungen ab. Dabei legen wir Wert auf flache Hierarchien, kurze Wege und die Nutzung innovativer Technik.",
-   "prelim": -2
-  },
-  {
-   "refnr": "15861-44614262-124-S",
-   "title": "Werkstudent*in (m/w/d): Forschungsmarketing",
-   "employer": "Fraunhofer-Gesellschaft e.V. Zentrale München",
-   "city": "Münster, Westfalen",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-05",
-   "updated": "2026-12-04T15:52:09.749",
-   "apply_url": "https://www.fraunhofer.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15861-44614262-124-S",
-   "posted_via": "Zentrale der Fraunhofer Gesellschaft e.V.",
-   "fulltime_flag": null,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-05",
-   "description_excerpt": "Die Fraunhofer-Gesellschaft (www.fraunhofer.de) ist eine der weltweit führenden Organisationen für anwendungsorientierte Forschung. 74 Institute entwickeln wegweisende Technologien für unsere Wirtschaft und Gesellschaft - genauer: 30 000 Menschen aus Technik, Wissenschaft, Verwaltung und IT. Sie wissen: Wer zu Fraunhofer kommt, will und kann etwas verändern. Für sich, für uns und die Märkte von heute und morgen. Wir, die Fraunhofer-Einrichtung Forschungsfertigung Batteriezelle FFB, haben es uns zur Aufgabe gemacht, zum Zentrum der Entwicklung einer modernen und skalierbaren Batteriezellproduktion für Deutschland und Europa zu werden. Dabei arbeiten wir täglich daran, eine Infrastruktur zu schaffen, mit der Unternehmen und Forschungseinrichtungen die seriennahe Produktion neuer Batterien erproben, umsetzen und optimieren können. So gestalten wir die Batteriezellproduktion von morgen. In der Gruppe »Marketing und Public Relations (PR)« arbeiten wir daran, das breite Themenspektrum rund um die Batteriezellproduktion in der Öffentlichkeit sichtbar zu machen. Zum nächstmöglichen Zeitpunkt suchen wir eine engagierte studentische Hilfskraft, die uns mit einem Arbeitsumfang von circa 52 Stunden pro Monat unterstützen möchte, das Marketing unserer Einrichtung mitzugestalten. Hiermit bringst Du Dich ein * Du absolvierst ein Studium der Kommunikations- oder Medienwissenschaft, Geistes- und Sozialwissenschaften, Wirtschaftswissenschaften oder vergleichbare Studienrichtung mit dem Schwerp",
    "prelim": -2
   },
   {
@@ -725,6 +731,32 @@
    "prelim": -2
   },
   {
+   "refnr": "10001-1004132328-S",
+   "title": "Werkstudent (w/m/d) - Compensation & Benefits /1724",
+   "employer": "IONOS SE",
+   "city": "Karlsruhe, Baden",
+   "region": "BADEN_WUERTTEMBERG",
+   "published": "2026-12-09",
+   "updated": "2026-12-09T10:22:54.056",
+   "apply_url": "http://www.arbeitsagentur.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004132328-S",
+   "posted_via": "arbeitsagentur.de",
+   "fulltime_flag": true,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "daten"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": true,
+   "preferred_state": true,
+   "first_seen": "2026-12-09",
+   "description_excerpt": "### Über IONOS Bei IONOS verwalten wir nicht nur Server, wir prägen mit unseren Lösungen die digitale Zukunft für über 6,2 Millionen Kundinnen und Kunden weltweit. Als Europas führender Hosting-Anbieter und Pionier für unabhängige Cloud-Lösungen bauen wir eine Infrastruktur der nächsten Generation: von souveränen Cloud-Architekturen und hochperformanten GPU-Clustern bis hin zu integrierten KI-Automatisierungstools. Was uns antreibt: Digitale Entscheidungsfreiheit für Europa und echter Impact für kleine und mittlere Unternehmen (KMU) sowie Großunternehmen. Wir arbeiten in agilen Teams, setzen auf transparente Strukturen und glauben daran, dass Exzellenz und Innovation nur mit echtem Teamgeist entstehen. Bereit für Deinen nächsten Schritt? Werde ein Teil von IONOS und wachse mit uns. Für die Weiterentwicklung unseres Bereichs Compensation & Benefits innerhalb der IONOS Group suchen wir Verstärkung durch eine engagierte studentische Persönlichkeit, die analytische Präzision mit Hands-on-Mentalität verbindet. ### Aufgabenbereich - Du unterstützt bei der operativen Umsetzung und Weiterentwicklung gruppenweiter Vergütungs- und Benefits-Programme innerhalb der IONOS Group. - Du unterstützt bei der Pflege, Aufbereitung und Analyse von Vergütungsdaten und -berichten. - Du unterstützt bei der Verwaltung und Qualitätssicherung von Daten im HR-System (SAP SuccessFactors). - Du bringst dich im operativen Tagesgeschäft sowie bei spannenden HR-Projekten im Bereich Vergütung und Mitarbeiter-",
+   "prelim": -2
+  },
+  {
    "refnr": "10000-1208952842-S",
    "title": "Werkstudent (m/w/d) Qualitätskontrolllabor im Bereich BtM",
    "employer": "MEDICE Arzneimittel Pütter GmbH & Co. KG",
@@ -774,32 +806,6 @@
    "preferred_state": true,
    "first_seen": "2026-12-07",
    "description_excerpt": "Menschen und Technologien zu verbinden, den Perfect Match für unsere Kunden zu gestalten, immer die richtigen Expert:innen für die jeweilige Herausforderung zu finden - das ist unser Anspruch bei FERCHAU und dafür suchen wir dich als Werkstudent:in, der:die unser Team in der Niederlassung Köln CONTRACT optimal supportet. Als Studierende:r unterstützt du deine Kolleg:innen mit aktuellem Hochschulwissen und bringst dich mit deinem Know-how ein. MAKE THE DIFFERENCE - join our team! ## Werkstudent (m/w/d) Business Operations & Projektkoordination **Deine Aufgaben** * Du unterstützt bei der Prüfung, Erstellung und Nachverfolgung von Verträgen, Bestellungen und weiteren projektbezogenen Unterlagen * Du bist Ansprechpartner für unsere externen Berater bei organisatorischen Fragestellungen und unterstützt bei der Betreuung während des Projekteinsatzes * Du unterstützt bei der Planung, Vorbereitung und Nachbereitung von internen Workshops, Meetings und Veranstaltungen * Du pflegst und aktualisierst projekt- und vertragsrelevante Daten in unseren Systemen und sorgst für eine hohe Datenqualität * Du arbeitest eng mit den Bereichen Vertrieb, Recruiting, Finance, HR und Legal zusammen und unterstützt bei der Abstimmung bereichsübergreifender Themen **Deine Benefits bei uns** * Flexible Arbeitszeitgestaltung durch Gleitzeitregelungen * Möglichkeit zur Übernahme von Verantwortung, Einbringung eigener Ideen und aktiver Mitgestaltung * Einblicke in das IT-Projektmanagement sowie Aufbau einer ",
-   "prelim": -2
-  },
-  {
-   "refnr": "14934-0069202987-S",
-   "title": "Werkstudent IT Service Management (w/m/d)",
-   "employer": "TechniData IT AG",
-   "city": "Markdorf, Baden",
-   "region": "BADEN_WUERTTEMBERG",
-   "published": "2026-12-04",
-   "updated": "2026-12-04T18:31:04.104",
-   "apply_url": "https://www.technidata-gruppe.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14934-0069202987-S",
-   "posted_via": "TechniData IT AG",
-   "fulltime_flag": null,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "informatik"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-05",
-   "description_excerpt": "**Das bieten wir dir** **Gestalte mit uns die IT-Services von morgen!** Du möchtest neben deinem Studium wertvolle Praxiserfahrung sammeln und die Abläufe eines IT-Dienstleisters aktiv mitgestalten? Du interessierst dich für IT-Serviceprozesse, Digitalisierung und die kontinuierliche Verbesserung von Dienstleistungen? Dann bist du bei der TechniData IT-Service genau richtig. * Spannende Einblicke in das professionelle IT Service Management * Abwechslungsreiche Aufgaben mit Gestaltungsspielraum und Eigenverantwortung * Flexible Arbeitszeiten, die sich mit deinem Studium vereinbaren lassen * Individuelle Einarbeitung und persönliche Betreuung * Zusammenarbeit in einem motivierten und kollegialen Team * Möglichkeiten zur fachlichen und persönlichen Weiterentwicklung * Perspektiven für deinen weiteren beruflichen Einstieg in die IT-Branche **Deine Chance** Bei uns bist du von Anfang an Teil des Teams. Du unterstützt uns nicht nur im Tagesgeschäft, sondern bringst deine eigenen Ideen ein und wirkst aktiv an der Weiterentwicklung unserer Servicequalität mit. **Deine Aufgaben** * Du unterstützt das Service Management im operativen Tagesgeschäft. * Bei der Steuerung und kontinuierlichen Optimierung unserer IT-Serviceprozesse wirkst dumit. * Die Erstellung und Auswertung vonReports, Kennzahlen (KPIs) und Service Level Agreements (SLAs) gehört ebenso in dein Aufgabengebiet. * Du bereitest Service-Review-Meetings vor. * Unsere Prozess- und Servicedokumentationen pflegst und entwickelst ",
    "prelim": -2
   },
   {
