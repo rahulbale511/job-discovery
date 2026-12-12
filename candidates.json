@@ -1,37 +1,7 @@
 {
  "generated": "2026-12-12",
- "count": 24,
+ "count": 25,
  "jobs": [
-  {
-   "refnr": "10001-1004147768-S",
-   "title": "Werkstudent*in (m/w/d) Erforschung KI-Anwendungen",
-   "employer": "Lovion GmbH",
-   "city": "Dortmund",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-11",
-   "updated": "2026-12-11T13:22:55.518",
-   "apply_url": "http://www.arbeitsagentur.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004147768-S",
-   "posted_via": "arbeitsagentur.de",
-   "fulltime_flag": null,
-   "topic_hits": [],
-   "core_hits_in_title": [
-    "ki"
-   ],
-   "broad_hits": [
-    "data",
-    "informatik",
-    "software"
-   ],
-   "broad_only": false,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-12",
-   "description_excerpt": "Willkommen bei der **ITS Gruppe**, einem Unternehmen mit **über 600 Mitarbeitenden** an Bord und 20 Standorten in Deutschland und weltweit. Wir sind bekannt für unsere führende Rolle in Sachen Software und Services und sind die Wegbereiter für die Veränderungen von morgen. Unsere Kundinnen und Kunden im Bereich der Netzbetreiber setzen schon heute auf unsere Lösungen im Bereich Geographische Informationssysteme (GIS) und Betriebsinformationssysteme (BIS). **Aber jetzt zu Dir**: Bist Du bereit, Teil eines engagierten und qualifizierten Teams zu werden, das nicht nur zusammenarbeitet, sondern auch gemeinsam Großes erreichen möchte? Bei uns geht es nicht nur um Karriere, sondern auch um die Möglichkeit, Deinen eigenen Weg zu gestalten. **Bei uns steht der Mensch im Mittelpunkt.** Wir glauben fest daran, dass Vielfalt die Grundlage für Innovation und Erfolg ist. Deshalb fördern wir ein offenes, respektvolles Arbeitsumfeld, in dem sich jede Person unabhängig von Herkunft, Geschlecht, Alter, sexueller Orientierung oder individuellen Lebenswegen entfalten kann. Unsere Unternehmenskultur zeichnet sich durch Zusammenarbeit, gegenseitige Unterstützung und einen starken Teamgeist aus. Wir bieten Dir die Flexibilität, Beruf- und Privatleben in Einklang zu bringen, und schaffen Raum für persönliche und berufliche Weiterentwicklung. Gemeinsam gestalten wir die digitale Zukunft – und dabei zählt jede Meinung. Zur Verstärkung unseres Teams suchen wir aktuell einen **Werkstudent\\*in (m/w/d) E",
-   "prelim": 10
-  },
   {
    "refnr": "17402-44621391-128-S",
    "title": "Werkstudent AI & Data Engineering (m/w/d)",
@@ -60,6 +30,36 @@
    "preferred_state": true,
    "first_seen": "2026-12-09",
    "description_excerpt": "ENERCON GmbH Deine Aufgaben * Du verstärkst das Lakehouse-Team von ENERCON und hilfst dabei, die Datengrundlage für Analysen, digitale Produkte und KI-Anwendungen im gesamten Unternehmen aufzubauen * Du entwickelst und wartest End-to-End-Datenpipelines mit PySpark, Delta Lake und Azure Databricks * Du bindest verschiedene Quellsysteme an, transformierst Daten und validierst sie für unser Lakehouse * Du implementierst automatisierte Prüfungen der Datenqualität und richtest ein Monitoring ein * Du unterstützt den Betrieb produktiver Datenpipelines und wirkst bei MLOps-Prozessen wie dem Tracking von Experimenten, der Bereitstellung von Modellen und deren Überwachung mit * Du arbeitest mit Data Engineers und Data Scientists zusammen und erkundest neue Technologien Deine Qualifikationen * Du bist eingeschriebener Student im BereichInformatik, Data Science, Data Engineering, Wirtschaftsinformatik oder vergleichbaren Studiengängen * Du hast erste praktische Erfahrung mit PySpark, Python oder SQL, erste Erfahrung mit MLOps ist von Vorteil * Du interessierst dich für Cloud Computing, Softwareentwicklung und moderne Datenplattformen * Du denkst analytisch und löst gerne technische Probleme * Vor allem bringst du Neugier und die Bereitschaft mit, dazuzulernen und dich weiterzuentwickeln * Du arbeitest auch remote eigenständig und tauschst dich aktiv mit dem Team aus * Du kannst dich gut auf auf Deutsch und Englisch verständigen (jeweils mindestens B2 Niveau)",
+   "prelim": 10
+  },
+  {
+   "refnr": "10001-1004147768-S",
+   "title": "Werkstudent*in (m/w/d) Erforschung KI-Anwendungen",
+   "employer": "Lovion GmbH",
+   "city": "Dortmund",
+   "region": "NORDRHEIN_WESTFALEN",
+   "published": "2026-12-11",
+   "updated": "2026-12-11T13:22:55.518",
+   "apply_url": "http://www.arbeitsagentur.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004147768-S",
+   "posted_via": "arbeitsagentur.de",
+   "fulltime_flag": null,
+   "topic_hits": [],
+   "core_hits_in_title": [
+    "ki"
+   ],
+   "broad_hits": [
+    "data",
+    "informatik",
+    "software"
+   ],
+   "broad_only": false,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-12",
+   "description_excerpt": "Willkommen bei der **ITS Gruppe**, einem Unternehmen mit **über 600 Mitarbeitenden** an Bord und 20 Standorten in Deutschland und weltweit. Wir sind bekannt für unsere führende Rolle in Sachen Software und Services und sind die Wegbereiter für die Veränderungen von morgen. Unsere Kundinnen und Kunden im Bereich der Netzbetreiber setzen schon heute auf unsere Lösungen im Bereich Geographische Informationssysteme (GIS) und Betriebsinformationssysteme (BIS). **Aber jetzt zu Dir**: Bist Du bereit, Teil eines engagierten und qualifizierten Teams zu werden, das nicht nur zusammenarbeitet, sondern auch gemeinsam Großes erreichen möchte? Bei uns geht es nicht nur um Karriere, sondern auch um die Möglichkeit, Deinen eigenen Weg zu gestalten. **Bei uns steht der Mensch im Mittelpunkt.** Wir glauben fest daran, dass Vielfalt die Grundlage für Innovation und Erfolg ist. Deshalb fördern wir ein offenes, respektvolles Arbeitsumfeld, in dem sich jede Person unabhängig von Herkunft, Geschlecht, Alter, sexueller Orientierung oder individuellen Lebenswegen entfalten kann. Unsere Unternehmenskultur zeichnet sich durch Zusammenarbeit, gegenseitige Unterstützung und einen starken Teamgeist aus. Wir bieten Dir die Flexibilität, Beruf- und Privatleben in Einklang zu bringen, und schaffen Raum für persönliche und berufliche Weiterentwicklung. Gemeinsam gestalten wir die digitale Zukunft – und dabei zählt jede Meinung. Zur Verstärkung unseres Teams suchen wir aktuell einen **Werkstudent\\*in (m/w/d) E",
    "prelim": 10
   },
   {
@@ -402,6 +402,32 @@
    "preferred_state": true,
    "first_seen": "2026-12-12",
    "description_excerpt": " Befristete Teilzeitstelle - Bewirb Dich jetzt! Deine Aufgaben - Unterstützung bei allgemeinen Verwaltungsaufgaben des Fachdienstes „Interner Service“ - Pflege von Daten, Dokumenten und internen Abläufen - Unterstützung bei der Verwaltung der IT - Redaktionelle Betreuung des behördeninternen Intranets sowie der öffentlichen Webseite - Mitarbeit bei Projekten zur Digitalisierung Dein Profil - Aktives Studium die Fachrichtung ist zweitrangig, solange Dein Interesse an Organisation und Technik stimmt - Fundierte Kenntnisse in den gängigen MS-Office-Anwendungen - Ausgeprägte IT-Affinität & die Bereitschaft zur Einarbeitung in fachspezifische Softwarelösungen - Eine strukturierte, zuverlässige & serviceorientierte Arbeitsweise - Kommunikationsstärke sowie ein freundliches & sicheres Auftreten - Teamfähigkeit & die Bereitschaft, flexibel auf aktuelle Anforderungen zu reagieren - Verfügbarkeit in Abstimmung mit den Studienzeiten (vormittags/nachmittags) Das bieten wir - Befristete Tätigkeit bis zum 30. April 2027 - Wöchentliche Arbeitszeit bis zu 20 Stunden - Flexible Gestaltung der Arbeitszeit in Abstimmung mit dem Studium in den Vormittags- oder Nachmittagsstunden - Work-Life-Balance durch flexible Arbeitszeiten & die Möglichkeit zum Homeoffice nach erfolgreicher Einarbeitung - Tarifliche Vergütung nach Entgeltgruppe 5 TVöD mit einem Stundensatz von 18,42 Euro - Urlaub nach TVöD - Hervorragende Verkehrsanbindung Worauf wartest du noch? Jetzt bewerben! Wir freuen uns auf deine Bewe",
+   "prelim": -2
+  },
+  {
+   "refnr": "10001-1004149651-S",
+   "title": "Grafikdesign & Gestaltung (m/w/d) – Minijob oder Werkstudent/in",
+   "employer": "arevo GmbH",
+   "city": "Hannover",
+   "region": "NIEDERSACHSEN",
+   "published": "2026-12-12",
+   "updated": "2026-12-12T10:20:12.539",
+   "apply_url": "http://www.arbeitsagentur.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004149651-S",
+   "posted_via": "arbeitsagentur.de",
+   "fulltime_flag": null,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "daten"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-12",
+   "description_excerpt": "Wir sind arevo, eine junge Immobilienberatung aus Hannover für Wohn- und Gewerbeimmobilien. Wir vermarkten, verkaufen und vermieten – und dafür brauchen wir Werbemittel, die auffallen. Unser Team ist klein, motiviert und unternimmt auch gern etwas zusammen. Für unsere Gestaltung suchen wir dich – ab Januar 2027, als Minijob oder Werkstudent/in. ## Was du bei uns machst - Du gestaltest Online-Werbemittel: Grafiken für unsere Website, Banner und Skyscraper, Anzeigen. - Du gestaltest Print und Außenwerbung: Visitenkarten, Flyer, Plakate, Bauschilder und Maklernasen. - Du setzt unser Corporate Design um und entwickelst es weiter. - Du übernimmst gestalterische Aufgaben eigenständig – vom Briefing bis zur druckfertigen Datei. ## Was du mitbringst - Du studierst Kommunikationsdesign, Mediendesign oder etwas Ähnliches – oder du hast eine Ausbildung in dem Bereich. - Du arbeitest sicher mit Photoshop, Illustrator und InDesign. - Du hast ein gutes Auge für Typografie und Layout und kannst druckfertige Daten anlegen. - Du arbeitest kreativ, zuverlässig und selbstständig. - Quereinsteiger/innen mit starkem Portfolio sind ebenfalls willkommen. ## Was wir dir bieten - 15 € pro Stunde – als Minijob oder Werkstudentenstelle, Arbeitszeiten flexibel neben dem Studium. - Echte Projekte mit sichtbarem Ergebnis – deine Arbeit hängt in Hannover an Häusern und auf Plakaten. - Adobe Creative Cloud und ein modernes Büro in der Luisenstraße 5. - Kurze Wege und direkte Abstimmung mit der Geschäftsführ",
    "prelim": -2
   },
   {
