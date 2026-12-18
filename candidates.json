@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "count": 30,
  "jobs": [
   {
@@ -294,6 +294,38 @@
    "prelim": 3
   },
   {
+   "refnr": "15537-JOB-879596-S",
+   "title": "Werkstudent Data (m/w/d)",
+   "employer": "SMA Solar Technology AG",
+   "city": "Kassel, Hessen",
+   "region": "HESSEN",
+   "published": "2026-12-18",
+   "updated": "2026-12-18T12:10:29.772",
+   "apply_url": "https://www.karriere-in-nordhessen.de/stellenangebot/werkstudent-data-879596",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-879596-S",
+   "posted_via": "ontavio GmbH karriere-in-nordhessen.de",
+   "fulltime_flag": true,
+   "topic_hits": [
+    "machine learning"
+   ],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "data",
+    "daten",
+    "entwicklung",
+    "informatik",
+    "python"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": false,
+   "first_seen": "2026-12-18",
+   "description_excerpt": "Deine Mission – das erwartet dich bei uns: - Datenanalyse – Daten aus unterschiedlichen Quellen aufbereiten, strukturieren und auswerten, um belastbare Erkenntnisse und Entscheidungsgrundlagen zu schaffen. - Machine Learning & KI – Bei der Entwicklung, Implementierung und Weiterentwicklung von Machine-Learning- und KI-Lösungen mitarbeiten und neue Anwendungsfälle identifizieren. - Reporting & Visualisierung – Dashboards, Reports und Kennzahlenlösungen erstellen, optimieren und automatisieren, insbesondere mit Microsoft Power BI. - Research & Innovation – Markt-, Technologie- und Trendentwicklungen im Umfeld Data Analytics, Künstliche Intelligenz und Innovationen im Energiesektor analysieren und bewerten. - Zusammenarbeit – Fachliche Anforderungen mit unterschiedlichen Stakeholdern abstimmen und datengetriebene Lösungen gemeinsam im Team voranbringen. Dein Profil – das bringst du mit: - Laufendes Studium der Informatik, Data Science, Wirtschaftsinformatik, Mathematik oder eines vergleichbaren Studiengangs. - Sehr gute Kenntnisse in Python sowie praktische Erfahrung mit Datenanalyse-, Machine-Learning- oder KI-Bibliotheken. - Kenntnisse im Bereich Generative AI und Agentic AI sind wünschenswert. - Erfahrung mit Datenvisualisierung und Business-Intelligence-Tools, vorzugsweise Microsoft Power BI. - Analytische und strukturierte Arbeitsweise, ausgeprägtes Interesse an Daten, Künstlicher Intelligenz und innovativen Lösungen für die Energieversorgung sowie verhandlungssichere Deuts",
+   "prelim": 2
+  },
+  {
    "refnr": "10000-1209072687-S",
    "title": "Teilzeitkraft / Werkstudent\\*in im Bereich open data (m/w/d)",
    "employer": "Stadt Münster Verwaltung",
@@ -349,6 +381,37 @@
    "preferred_state": true,
    "first_seen": "2026-12-17",
    "description_excerpt": "Körber ist ein weltweit tätiger Technologiekonzern für intelligente Produktions- und Supply-Chain-Lösungen. Als zuverlässiger Innovationspartner setzt Körber unternehmerisches Denken in Erfolg für seine Kunden um und bietet führende Technologien, die den nächsten Schritt ermöglichen - von der End-to-End-Pharmaproduktion, über moderne Supply-Chain-Lösungen bis hin zu Hightech-Maschinen und -Prozessanlagen. Körber verbindet fundiertes Fachwissen mit integrierter Hardware und Software sowie digitalen Serviceleistungen, um Kunden dabei zu helfen, den nächsten Schritt zu gehen Zur Verstärkung unseres Teams am Standort Hamburg („Berliner Bogen\") suchen wir ab Januar 2027 Unterstützung. Deine Rolle in unserem Team Die zentrale Körber-Nachhaltigkeitsinitiative koordiniert geschäftsfeld- und funktionsübergreifend die Entwicklung und Umsetzung der konzernweiten Nachhaltigkeitsstrategie. Schwerpunkte sind die Nachhaltigkeitsberichterstattung, das ESG-Datenmanagement inklusive der Erstellung der Treibhausgasbilanz (Scope 1, 2 und 3). Darüber hinaus unterstützt das Team die weiteren Nachhaltigkeitsaktivitäten des Konzerns, darunter Klimastrategie, ESG-Ratings, ESG-Digitalisierung, Nachhaltigkeitsgovernance sowie interne und externe Kommunikation. Dabei arbeitet es eng mit den Nachhaltigkeitsverantwortlichen der Geschäftsfelder und zentralen Funktionen zusammen. * Du wirkst bei der Erstellung unseres Nachhaltigkeitsberichts, bei Datenanalysen und bei der Vorbereitung auf die Berichterstatt",
+   "prelim": 1
+  },
+  {
+   "refnr": "15537-JOB-883175-S",
+   "title": "Werkstudent Data Science & Operations im Spare Parts Mana...",
+   "employer": "SMA Solar Technology AG",
+   "city": "Kassel, Hessen",
+   "region": "HESSEN",
+   "published": "2026-12-18",
+   "updated": "2026-12-18T12:10:38.526",
+   "apply_url": "https://www.karriere-in-nordhessen.de/stellenangebot/werkstudent-data-science-operations-im-spare-parts-management-883175",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-883175-S",
+   "posted_via": "ontavio GmbH karriere-in-nordhessen.de",
+   "fulltime_flag": true,
+   "topic_hits": [
+    "machine learning"
+   ],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "data",
+    "daten",
+    "entwicklung",
+    "informatik"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": false,
+   "first_seen": "2026-12-18",
+   "description_excerpt": "Deine Mission – das erwartet dich bei uns: - Datenanalyse & Reporting: Unterstützung bei der Analyse, Strukturierung und Aufbereitung von Betriebs-, Liefer- und Bestandsdaten sowie bei der Erstellung aussagekräftiger Auswertungen und Kennzahlen. - Dashboards & Visualisierung: Mitarbeit bei der Entwicklung, Pflege und Weiterentwicklung datenbasierter Dashboards und Reporting-Lösungen, um operative Prozesse transparent darzustellen und Entscheidungen zu unterstützen. - Data Science & Machine Learning: Untersuchung umfangreicher Datenmengen und Zeitreihen sowie Unterstützung bei der Anwendung datenbasierter Methoden zur Erkennung von Mustern, Normalverhalten und Anomalien. - Supply Chain & Operations: Analyse und Aufbereitung von Informationen zu Lieferprozessen, Lagerbeständen und operativen Abläufen sowie Unterstützung bei der Erstellung von Entscheidungsgrundlagen und Themen der Leistungserbringungssteuerung. - Prozessoptimierung & Datenqualität: Identifikation von Optimierungs- und Automatisierungspotenzialen, Unterstützung bei der Verbesserung der Datenqualität sowie Dokumentation von Analyseergebnissen und entwickelten Lösungsansätzen. Dein Profil – das bringst du mit: - Laufendes Studium im Bereich Data Science, Informatik, Computer Science, Mathematik, Physik, Wirtschaftsingenieurwesen oder einer vergleichbaren technischen bzw. naturwissenschaftlichen Fachrichtung. - Erste Kenntnisse in Data Science und Machine Learning sowie Interesse an der Analyse und Visualisierung k",
    "prelim": 1
   },
   {
@@ -408,6 +471,66 @@
    "prelim": 0
   },
   {
+   "refnr": "15537-JOB-879632-S",
+   "title": "Werkstudent Data Engineering (m/w/d)",
+   "employer": "SMA Solar Technology AG",
+   "city": "Kassel, Hessen",
+   "region": "HESSEN",
+   "published": "2026-12-18",
+   "updated": "2026-12-18T12:10:32.955",
+   "apply_url": "https://www.karriere-in-nordhessen.de/stellenangebot/werkstudent-data-engineering-879632",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-879632-S",
+   "posted_via": "ontavio GmbH karriere-in-nordhessen.de",
+   "fulltime_flag": true,
+   "topic_hits": [
+    "machine learning"
+   ],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "data",
+    "daten",
+    "python"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": false,
+   "first_seen": "2026-12-18",
+   "description_excerpt": "Über unser Team In der Abteilung Data Science & Monitoring entwickeln und betreiben wir datengetriebene Lösungen für die digitalen Produkte von SMA. Mit modernen Methoden aus Data Engineering, Analytics und Machine Learning schaffen wir intelligente Services, die Transparenz erhöhen, Anlagenverfügbarkeit verbessern und einen nachhaltigen Mehrwert für unsere Kund*innen schaffen. Deine Mission – das erwartet dich bei uns: • Datenverarbeitung – Unterstützung bei der Aufbereitung, Strukturierung und Analyse von Daten aus unterschiedlichen Quellen, um eine verlässliche Datengrundlage für digitale Produkte und Services sicherzustellen. • Datenpipelines – Mitarbeit bei der Erstellung, Pflege und Weiterentwicklung von SQL-Abfragen sowie einfachen Datenpipelines im Umfeld moderner Datenplattformen. • Datenqualität – Analyse von Daten hinsichtlich Qualität, Vollständigkeit und Konsistenz sowie Unterstützung bei der Identifikation und Nachverfolgung von Optimierungspotenzialen. • Projektarbeit – Mitarbeit in Projekten rund um Datenintegration, Reporting-Lösungen und den Ausbau unserer Datenplattformen gemeinsam mit verschiedenen Fachbereichen. • Dokumentation & Austausch – Dokumentation technischer Zusammenhänge, Arbeitsergebnisse und Prozesse sowie enge Zusammenarbeit mit Kolleg*innen in einem Teamspirit auf Augenhöhe. Dein Profil – das bringst du mit: • Grundlegende Kenntnisse in SQL. • Grundlegende Kenntnisse in Python. • Analytisches Denkvermögen sowie eine strukturierte und sorgfäl",
+   "prelim": 0
+  },
+  {
+   "refnr": "15537-JOB-879598-S",
+   "title": "Werkstudent Data Science (m/w/d)",
+   "employer": "SMA Solar Technology AG",
+   "city": "Kassel, Hessen",
+   "region": "HESSEN",
+   "published": "2026-12-18",
+   "updated": "2026-12-18T12:10:29.873",
+   "apply_url": "https://www.karriere-in-nordhessen.de/stellenangebot/werkstudent-data-science-879598",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-879598-S",
+   "posted_via": "ontavio GmbH karriere-in-nordhessen.de",
+   "fulltime_flag": true,
+   "topic_hits": [
+    "machine learning"
+   ],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "data",
+    "daten",
+    "python"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": false,
+   "first_seen": "2026-12-18",
+   "description_excerpt": "Über unser Team Die Abteilung Data Science & Monitoring entwickelt datengetriebene Lösungen für die digitalen Produkte von SMA. Zu unseren Schwerpunkten gehören Predictive Analytics, Condition Monitoring, Anomalie- und Fehlererkennung sowie der produktive Einsatz von Machine Learning. Gemeinsam schaffen wir intelligente Services, die Transparenz, Verfügbarkeit und Kundennutzen über den gesamten Lebenszyklus von Energieanlagen steigern. Deine Mission – das erwartet dich bei uns: • Datenaufbereitung – Verarbeitung, Strukturierung und Qualitätssicherung von Daten aus unterschiedlichen Quellen, um eine verlässliche Grundlage für Analysen und Anwendungen zu schaffen. • Datenpipelines – Mitarbeit bei der Erstellung, Pflege und Weiterentwicklung von Datenabfragen sowie einfachen Datenpipelines für verschiedene Anwendungsfälle im Umfeld digitaler Produkte. • Datenanalyse – Untersuchungen zur Qualität, Vollständigkeit und Konsistenz von Daten durchführen und Verbesserungspotenziale identifizieren. • Datenplattformen – Projekte rund um Datenintegration, Reporting und moderne Datenplattformen unterstützen und dabei Einblicke in aktuelle Technologien und Arbeitsweisen gewinnen. • Zusammenarbeit & Dokumentation – Ergebnisse, Arbeitsschritte und technische Zusammenhänge nachvollziehbar dokumentieren sowie eng mit Kolleg*innen aus Data Science, Monitoring und angrenzenden Fachbereichen zusammenarbeiten. Dein Profil – das bringst du mit: • Grundlegende Kenntnisse in SQL und Datenbankabfragen",
+   "prelim": 0
+  },
+  {
    "refnr": "15939-BB-636414-7878-8038-S",
    "title": "Werkstudent Einkauf (m/w/d)",
    "employer": "Rheinmetall AG",
@@ -462,6 +585,35 @@
    "prelim": -1
   },
   {
+   "refnr": "15537-JOB-879638-S",
+   "title": "Werkstudent Vorentwicklung Leistungselektronik (m/w/d)",
+   "employer": "SMA Solar Technology AG",
+   "city": "Kassel, Hessen",
+   "region": "HESSEN",
+   "published": "2026-12-18",
+   "updated": "2026-12-18T12:10:33.486",
+   "apply_url": "https://www.karriere-in-nordhessen.de/stellenangebot/werkstudent-vorentwicklung-leistungselektronik-879638",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15537-JOB-879638-S",
+   "posted_via": "ontavio GmbH karriere-in-nordhessen.de",
+   "fulltime_flag": true,
+   "topic_hits": [
+    "simulation"
+   ],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "entwicklung",
+    "simulation"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": false,
+   "first_seen": "2026-12-18",
+   "description_excerpt": "Ready für Energietechnik von morgen? In der Vorentwicklung Large Scale arbeiten wir an den Technologien, die die Photovoltaik- und Batteriesysteme der nächsten Generation möglich machen. Wir entwickeln, bewerten und testen neue Konzepte – technisch fundiert, praxisnah und immer mit Blick auf Wirtschaftlichkeit. Als Student*in unterstützt du unsere Leistungselektronik Expert*innen bei der Entwicklung neuer Konverterstufen für moderne Energiesysteme. Du bekommst echte Einblicke in anspruchsvolle Entwicklungsprojekte – und kannst dein theoretisches Wissen direkt anwenden. Deine Mission – das erwartet dich bei uns: - Projektarbeit – Mitarbeit in Entwicklungsprojekten der Leistungselektronik, bei denen neue Konzepte bewertet, weitergedacht und in erste Lösungen überführt werden. - Systemübersicht – Erstellung und Pflege von Blockschaltbildern zur strukturierten Darstellung von Systemarchitekturen, zur Unterstützung der Konzeption und als Grundlage für die technische Dokumentation. - Aufbau & Test – Unterstützung beim Aufbau, Test und der Inbetriebnahme leistungselektronischer Konverter sowie der zugehörigen Ansteuerbaugruppen und Modelle im Laborumfeld. - Simulation & Berechnung – Durchführung von Berechnungen und Simulationen zur Auslegung, Analyse und Bewertung von Schaltungen und Regelungskonzepten. - Zusammenarbeit – Enge Abstimmung mit Entwickler*innen aus unterschiedlichen Disziplinen, um Ideen greifbar zu machen und gemeinsam tragfähige Lösungen zu entwickeln. Dein Profil –",
+   "prelim": -1
+  },
+  {
    "refnr": "12288-5022451239-S",
    "title": "Werkstudent (m/w/d) Kalkulation Krankenversicherung",
    "employer": "SIGNAL IDUNA",
@@ -513,33 +665,6 @@
    "preferred_state": true,
    "first_seen": "2026-12-16",
    "description_excerpt": "**Rolle und Aufgaben** - Unterstützung bei Arbeiten an dem Unternehmensmodell der Ergo Lebensversicherung AG - Allgemeine Modellpflege (bibliotheksübergreifende Vereinheitlichung von Steuerungslogiken / Parametertabellen / ÜA-Tabellen) in der aktuariellen Bewertungssoftware PROPHET - Erstellung von Dokumentionsunterlagen von Modelländerungen / Modellanpassungen - Unterstützung beim fachlichen Test von Produkt-Implementierungen im Rahmen des Migrationsprojektes ELBE - Abgleichsanalyse der Wertauswirkungen einzelner Migrationstranchen **Profil und Qualifikationen** - Mindestens mit „gut“ abgeschlossener Bachelor in (Wirtschafts-)Mathematik/Informatik - Grundkenntnisse in Versicherungsmathematik und Statistik - Idealerweise bereits durch Praktika erworbene Praxiserfahrung in Versicherungsunter-nehmen - Grundlegende IT- und Programmierkenntnisse (insbesondere Office-Anwendungen) - Gute konzeptionelle und analytische Fähigkeiten, hohes Maß an Sozialkompetenz **Angebot und Rahmenbedingungen** **Eine spannende Aufgabe, in der Du Dein Expertenwissen einbringen kannst** Wachse mit uns gemeinsam! Wir bieten Raum, um füreinander und miteinander die Zukunft von ERGO zu gestalten. Da Du zur erfolgreichen Entwicklung von ERGO beiträgst, kannst Du von uns als Arbeitgeber einiges erwarten, zum Beispiel flexible Arbeitszeiten, Möglichkeiten zur Entwicklung, eine faire Vergütung und sogar gratis Heißgetränke und Wasser. Mobiles Arbeiten ist bis zu 50 Prozent der monatlichen Arbeitszeit möglich",
-   "prelim": -1
-  },
-  {
-   "refnr": "12444-563465375182055-DT-S",
-   "title": "Werkstudent*in Sustainability & Business Development (m/w/d/-) - congstar GmbH",
-   "employer": "Deutsche Telekom AG",
-   "city": "Köln",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-15",
-   "updated": "2026-12-17T12:40:31.075",
-   "apply_url": "https://jobwelt.telekom.com/jpapps/n/ext",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12444-563465375182055-DT-S",
-   "posted_via": "Deutsche Telekom AG",
-   "fulltime_flag": true,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "development",
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-16",
-   "description_excerpt": "Das erwartet dich: - **Nachhaltigkeit:** Aktive Mitarbeit bei der Weiterentwicklung und Umsetzung unserer Nachhaltigkeitsaktivitäten rund um Kreislaufwirtschaft, Diversity und soziales Engagement. - **Business Development:** Unterstützung bei strategischen Fragestellungen sowie bei der Entwicklung und Bewertung neuer Geschäftsideen und Geschäftspotenziale. - **Research & Analyse:** Recherche und Analyse von Trends, Märkten und relevanten Entwicklungen sowie Ableitung konkreter Handlungsempfehlungen. - **Projektverantwortung:** Eigenständige Übernahme kleinerer Projekte, von der ersten Recherche über die Abstimmung bis hin zur Umsetzung. - **Teamwork:** Erstellung von Präsentationen und Entscheidungsgrundlagen, Vorbereitung von Workshops und enger Austausch mit unterschiedlichen Fachbereichen. Das hast du im Gepäck: - **Dein Background:** Eingeschriebene*r Student*in im Bereich BWL, Nachhaltigkeitsmanagement, Wirtschaftswissenschaften oder in einem vergleichbaren Studiengang. Erste Erfahrungen durch Praktika oder Werkstudent*innenjobs sind ein Plus, aber kein Muss. - **Deine Interessen:** Begeisterung für Nachhaltigkeit, neue Geschäftsmodelle, Trends und wirtschaftliche Zusammenhänge sowie Lust darauf, dich in neue Themen einzuarbeiten. - **Deine analytischen Skills:** Spaß an der Recherche und Analyse von Informationen und Zahlen sowie daran, daraus verständliche Erkenntnisse und Empfehlungen abzuleiten. - **Deine Arbeitsweise:** Selbstständige, strukturierte und zuverlässige",
    "prelim": -1
   },
   {
@@ -673,6 +798,32 @@
    "prelim": -2
   },
   {
+   "refnr": "13126-44638737-1217-S",
+   "title": "Werkstudent Digitalisierungsmanagement / Archiv (m/w/d)",
+   "employer": "Vetter Pharma GmbH & Co. KG",
+   "city": "Ravensburg, Württemberg",
+   "region": "BADEN_WUERTTEMBERG",
+   "published": "2026-12-18",
+   "updated": "2026-12-17T13:52:01.718",
+   "apply_url": "https://www.vetter-pharma.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13126-44638737-1217-S",
+   "posted_via": "Vetter Pharma-Fertigung GmbH & Co. KG",
+   "fulltime_flag": true,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "entwicklung"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-18",
+   "description_excerpt": "Vetter ist einer der weltweit führenden Pharmadienstleister für die keimfreie Abfüllung und Verpackung von Spritzen und anderen Injektionssystemen - unter anderem zur Behandlung von Krankheiten wie Multiple Sklerose, schwere rheumatische Arthritis und Krebs. Das global operierende Unternehmen unterstützt Arzneimittelhersteller von der frühen Entwicklung neuer Präparate bis zur weltweiten Marktversorgung. Menschen auf der ganzen Welt verlassen sich auf Vetter. Wir verlassen uns auf Sie: * Sie wirken aktiv bei der Einführung einer neuen Archivverwaltungssoftware mit und gestalten moderne Archivprozesse mit * Sie erhalten spannende Einblicke in die Balance zwischen regulatorisch konformer Dokumentation und wirtschaftlichem Archivmanagement * Sie lernen den gesamten Dokumentenlebenszyklus kennen - von der Chargenvergabe über den Freigabeprozess bis hin zur revisionssicheren Archivierung * Sie unterstützen bei der Digitalisierung pharmazeutischer Dokumente und tragen zur erfolgreichen Umsetzung unserer Digitalisierungsstrategie bei * Sie überarbeiten, aktualisieren und betreuen den abteilungsspezifischen SharePoint * Sie arbeiten in zukunftsweisenden Projekten mit, beispielsweise bei der Weiterentwicklung eines digitalen Langzeitarchivs oder der Implementierung eines ersetzenden Scanprozesses So machen Sie unser Team komplett: * Sie studieren Archivwissenschaften, Informationswissenschaften, Geschichtswissenschaften oder einen vergleichbaren Studiengang * Idealerweise konnten Sie ",
+   "prelim": -2
+  },
+  {
    "refnr": "12811-2399214-S",
    "title": "Werkstudent (m/w/d) in der Personalabteilung, Ratingen",
    "employer": "Neumann&Müller Veranstaltungstechnik",
@@ -696,136 +847,6 @@
    "preferred_state": true,
    "first_seen": "2026-12-16",
    "description_excerpt": "Wer wir sind Wir sind stark und erfolgreich - schon mehr als 45 Jahre - weil wir ein Team sind. Ein Team mit über 20 Standorten in Deutschland und unterschiedlichsten Berufsfeldern, die miteinander Hand-in-Hand interagieren - immer mit dem Blick auf kreative, kundenspezifische Techniklösungen für vielfältige Events. Damit Erlebnisse entstehen, die in Erinnerung bleiben. Wir sind N&M. Direkte Ansprechpartner:innen für alle Mitarbeitenden von N&M, das sind wir vom Team Human Ressources. Unser Ziel ist es die richtigen Menschen für uns zu gewinnen und langfristig zu halten. Egal ob Bewerbungs-, Vertrags- oder Personalgespräche, wir sind Sparringspartner:in, Berater:in und Kummerkasten in einem - damit wir der attraktivste Arbeitsgeber der Branche sind. Komm zu uns ins Team. Werde eine:r von uns und lass uns gemeinsam erfolgreich sein. Deine Aufgaben bei uns Du unterstützt unsere Personalreferentin vor Ort bei den täglich anfallenden administrativen Aufgaben und sorgst für einen reibungslosen Ablauf im HR-Bereich Du erstellst und verwaltest personalrelevante Dokumente wie Verträge, Arbeitszeugnisse und Bescheinigungen und kümmerst Dich um die sorgfältige Pflege der Personalstammdaten in unserer HR-Software rexx Du kümmerst Dich um die administrativen Abläufe rund um On-, Off- und Crossboardings und bist eine zuverlässige Anlaufstelle für unsere Mitarbeitenden Du unterstützt bei der Vorbereitung der Gehaltsabrechnungen sowie bei der Pflege der digitalen Zeiterfassung Du übernimmst",
-   "prelim": -2
-  },
-  {
-   "refnr": "18977-44631510-1214-S",
-   "title": "Werkstudent Lager & Logistik (m/w/d)",
-   "employer": "Stadtwerke Düsseldorf AG",
-   "city": "Düsseldorf",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-15",
-   "updated": "2026-12-14T12:22:26.014",
-   "apply_url": "https://www.swd-ag.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18977-44631510-1214-S",
-   "posted_via": "Stadtwerke Düsseldorf AG",
-   "fulltime_flag": null,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-15",
-   "description_excerpt": "Die Stadtwerke Düsseldorf AG sind der Energie- und Wasserversorger für weit über eine Million Menschen in Düsseldorf und den angrenzenden Regionen. Immer nah am Kunden arbeiten wir in den Sparten Strom, Erdgas, Fernwärme, Trinkwasser sowie erneuerbare Energien und Entsorgung. Als einer der größten Arbeitgeber und Ausbildungsbetriebe sind wir ein wesentlicher Wirtschaftsfaktor der Region und ein unverzichtbarer Förderer von Kunst, Kultur, Sport und Wissenschaft. * Du unterstützt uns bei der Analyse, Optimierung und Digitalisierung unserer logistischen Prozesse und bringst dabei eigene Ideen ein. * Außerdem wirkst du bei der Weiterentwicklung unserer Prozessdokumentationen, Arbeitsanweisungen und unseres internen Logistikhandbuchs mit. * Deine Aufgaben umfassen spannende Projekte rund um die Digitalisierung und Automatisierung, beispielsweise durch den Einsatz von Microsoft 365, künstlicher Intelligenz und weiteren digitalen Anwendungen. * Du übernimmst organisatorische und konzeptionelle Aufgaben in den Bereichen Inventur, Qualitätssicherung und Arbeitssicherheit. * Darüber hinaus erstellst du Auswertungen, Präsentationen und digitale Informationsmaterialien und unterstützt bei der Weiterentwicklung unserer internen Kommunikation. * Des Weiteren gestaltest du die Weiterentwicklung unserer Lager- und Logistikorganisation aktiv mit und unterstützt uns bei abwechslungsreichen Aufgaben im Tagesgeschäft. * Du studierst Wirtschaftswissenschaften, Wirtschaftsingenieurwesen, Wirtschaf",
-   "prelim": -2
-  },
-  {
-   "refnr": "10001-1004168182-S",
-   "title": "Werkstudent (m/w/d) Rechnungswesen & Prozessoptimierung",
-   "employer": "Helfrich Ingenieure Projektierungsgesellschaft mbH",
-   "city": "Oerlenbach",
-   "region": "BAYERN",
-   "published": "2026-12-16",
-   "updated": "2026-12-16T13:33:03.096",
-   "apply_url": "http://www.arbeitsagentur.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004168182-S",
-   "posted_via": "arbeitsagentur.de",
-   "fulltime_flag": false,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "software"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-16",
-   "description_excerpt": "Du möchtest dein Wissen aus dem Studium anwenden und kaufmännische Prozesse weiterentwickeln? Dann sammle bei uns wertvolle Praxiserfahrung für deine berufliche Zukunft! Deine Aufgaben bei uns - Analyse und Optimierung bestehender Prozesse in der Debitoren- und Kreditorenbuchhaltung - Verbesserung des Datenaustauschs zwischen kaufmännischen Anwendungen und DATEV - Weiterentwicklung der Automatisierung von Abläufen rund um Eingangsrechnungsprüfung, Zahlungsabwicklung und Liquiditätsplanung (Cash Flow) Dein Profil - laufendes Bachelor- oder Masterstudium der Wirtschaftswissenschaften oder vergleichbarer Studiengang - Interesse an kaufmännischen Prozessen und digitalen Softwarelösungen - Freude daran, Prozesse ganzheitlich zu verstehen und weiterzuentwickeln - sehr gute Kenntnisse in Excel, idealerweise erste Erfahrung mit DATEV oder vergleichbarer Software Das erwartet dich - flexible Wochenarbeitszeit, passend zu deinem Studium - praxisnahe Aufgaben, bei denen du dein Wissen aus dem Hörsaal anwenden kannst - spannende Einblicke in die kaufmännischen Prozesse eines mittelständischen Ingenieurbüros für Gebäudetechnik - strukturierte Einarbeitung und persönliche Betreuung durch erfahrene Kollegen - Corporate Benefits mit Vergünstigungen bei namhaften Partnern - kostenlose Verpflegung mit Kaffee, Wasser und frischem Obst Über uns Als Ingenieurbüro für Gebäudetechnik mit über 100 Mitarbeitern an den Standorten Bad Kissingen und Bamberg planen wir sowohl versorgungs- als auch elektr",
-   "prelim": -2
-  },
-  {
-   "refnr": "12265-528574_JB5323009-S",
-   "title": "Werkstudent Technisches Projektmanagement (m/w/d)",
-   "employer": "FERCHAU GmbH Niederlassung Hannover",
-   "city": "Hannover",
-   "region": "NIEDERSACHSEN",
-   "published": "2026-12-15",
-   "updated": "2026-12-15T07:48:27.266",
-   "apply_url": "https://www.ferchau.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-528574_JB5323009-S",
-   "posted_via": "FERCHAU Engineering GmbH",
-   "fulltime_flag": true,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-16",
-   "description_excerpt": "Menschen und Technologien zu verbinden, den Perfect Match für unsere Kunden zu gestalten, immer die richtigen Expert:innen für die jeweilige Herausforderung zu finden - das ist unser Anspruch bei FERCHAU. Wir realisieren spannende Projekte für namhafte Kunden in allen Technologiebereichen und für alle Branchen und überzeugen täglich mit fundierter Expertise und fachlichem Know-how. Join our Team! Als Werkstudent:in im technischen Projektmanagement bringst du frischen Wind in unser Team und sammelst wertvolle Praxiserfahrung für deine berufliche Zukunft. ## Werkstudent Technisches Projektmanagement (m/w/d) **Dein Aufgabengebiet** * Unterstützung bei der Erstellung und Weiterentwicklung technischer Konzepte für Großprojekte und Infrastrukturvorhaben * Mitarbeit bei der Vorbereitung und Erstellung von Ausschreibungen, Leistungsverzeichnissen und technischen Dokumentationen * Begleitung der Projektleitung bei der Planung, Steuerung und Nachverfolgung von Projekten * Analyse technischer und wirtschaftlicher Anforderungen sowie Erarbeitung von Lösungsvorschlägen * Erstellung und Aufbereitung von Präsentationen, Entscheidungsvorlagen und Projektunterlagen für interne und externe Stakeholder * Teilnahme an Projektmeetings, Workshops und Abstimmungsterminen sowie der organisatorischen Vor- und Nachbereitung **Deine Benefits bei uns** * Flexible Arbeitszeitgestaltung durch Gleitzeitregelungen und Vertrauensarbeitszeit * Möglichkeit zum mobilen Arbeiten * Satte Rabatte mit Einkaufsvergü",
-   "prelim": -2
-  },
-  {
-   "refnr": "12811-2399360-S",
-   "title": "Werkstudent (m/w/d),Berlin,Castrop-Rauxel",
-   "employer": "domoplan Baugesellschaft mbH",
-   "city": "Castrop-Rauxel",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-17",
-   "updated": "2026-12-17T07:08:02.272",
-   "apply_url": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-D-1350159?cp=BA",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2399360-S",
-   "posted_via": "finest-jobs.com",
-   "fulltime_flag": true,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-17",
-   "description_excerpt": "Wir bauen auf unser Team. Bei domoplan liegt Leidenschaft für komplexe Bauprojekte in der Luft - ob es um Projekte für öffentliche Institutionen, für gewerbliche Auftraggeber oder Investoren geht. Wir sind ein regionaler Marktführer im Bereich ,,Neubau\" und ,,Bauen im Bestand\" in NRW, Hessen sowie im Großraum Berlin/Brandenburg. Darüber hinaus erbringen wir überregional schlüsselfertige Bauleistungen. Als mittelständisches Unternehmen sind wir für unsere Kunden ein zuverlässiger und flexibler Partner. In unserem Team arbeiten Architekten, Ingenieure, Meister, Techniker und handwerklich ausgebildetes Personal gut und gerne zusammen. Unser Umgang miteinander ist professionell, fair und respektvoll: Wir sind Macher mit Herz und Verstand - ganz nach unserem Unternehmensmotto. Bist du bereit, etwas wirklich Neues zu erleben? Bei domoplan kannst du genau das: spannende Bauprojekte gestalten und Verantwortung übernehmen - bei einem Arbeitgeber, der dir Raum gibt, Dinge selbst zu bewegen. Als Teil der Echterhoff Holding verbindet domoplan die persönliche Atmosphäre und die Gestaltungsmöglichkeiten eines erfolgreichen Mittelständlers mit der Sicherheit und den Perspektiven einer starken Unternehmensgruppe. Das sind Aufgaben, denen Du dich gerne stellst: Im Tagesgeschäft unterstützen Sie die Bauleitung bei allen Aufgaben, die sich bei unseren spannenden Sanierungsbauprojekten ergeben. Sie arbeiten bei Qualitätskontrollen und -dokumentationen mit und nehmen an Vorbegehungen zur Abnahme ",
-   "prelim": -2
-  },
-  {
-   "refnr": "15861-0069377452-S",
-   "title": "Werkstudent*in (all genders) - Projektmanagement",
-   "employer": "Fraunhofer-Gesellschaft e.V. Zentrale München",
-   "city": "Duisburg",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-14",
-   "updated": "2026-12-14T15:21:54.579",
-   "apply_url": "https://www.fraunhofer.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15861-0069377452-S",
-   "posted_via": "Zentrale der Fraunhofer Gesellschaft e.V.",
-   "fulltime_flag": null,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "daten"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-15",
-   "description_excerpt": "**Willkommen bei der Forschungsfabrik Mikroelektronik Deutschland (FMD)! ** 13 Fraunhofer-Institute desVerbunds Mikroelektronikbündeln zusammen mit dem Leibniz-Institut für innovative Mikroelektronik (IHP) und dem Ferdinand-Braun-Institut, Leibniz-Institut für Höchstfrequenztechnik (FBH), ihre Expertise und die Forschungsinfrastruktur auf dem Gebiet mikroelektronischer Technologien und Systeme als »Forschungsfabrik Mikroelektronik Deutschland« (FMD). Die Idee dahinter: Ein One-Stop-Shop für Dienstleistungen, Anwendungslösungen und neue Technologien für viele unterschiedliche Kunden aus der Industrie. Die geschäftlichen Aktivitäten sowie die Öffentlichkeitsarbeit der FMD werden durch die zentrale Geschäftsstelle in Berlin koordiniert. Du hast Spaß am operativen Projektmanagement und möchtest gerne einen Einblick in ein großes europäisches Vorhaben, bei dem Vernetzung, Kooperation und gemeinsame Veranstaltungen geplant werden, erlangen? Dann schau Dir unser Angebot an! **Hier sorgst Du für Veränderung** * **Technischer Beratung & Konzeptentwicklung** : G3C bietet Unternehmen kostenlose und unabhängige Beratung zu Halbleitertechnologien, Konzeptentwicklung und Technologieauswahl. Wir helfen, technische Machbarkeit zu prüfen, Anforderungen zu präzisieren und geeignete Lösungen zu finden. * **Partnervermittlung & Infrastrukturzugang:** G3C vernetzt Klienten mit geeigneten Entwicklungspartnern, Forschungseinrichtungen und europäischen Pilotlinien. Zudem helfen wir, Chipdesign-Diens",
    "prelim": -2
   }
  ]
