@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22",
- "count": 27,
+ "generated": "2026-12-23",
+ "count": 30,
  "jobs": [
   {
    "refnr": "15158-2026290994-S",
@@ -66,6 +66,35 @@
    "prelim": 2
   },
   {
+   "refnr": "12288-5033614726-S",
+   "title": "Werkstudent (m/w/d) Entwicklung (Test & Validierung)",
+   "employer": "EBE Elektro-Bau-Elemente GmbH",
+   "city": "Leinfelden-Echterdingen",
+   "region": "BADEN_WUERTTEMBERG",
+   "published": "2026-12-22",
+   "updated": "2026-12-22T18:07:33.554",
+   "apply_url": "https://www.persy.jobs/persy/l/job-k2tyi-b",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12288-5033614726-S",
+   "posted_via": "XING GmbH & Co. KG",
+   "fulltime_flag": true,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "elektro",
+    "entwicklung",
+    "informatik",
+    "python"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-23",
+   "description_excerpt": "Standort Leinfelden (10-20 Wochenstunden vor Ort) Seit über 75 Jahren ist die EBE vertrauensvoller Partner von mittelständischen und großen Unternehmen, wenn es um die Entwicklung und Produktion von kundenspezifischen Sensorsystemen, HMI-Komponenten und Antriebstechnik geht. Wir übernehmen hierbei für unsere Kunden die komplette Entwicklung und Produktion bis hin zu Sonderanfertigungen. Unsere Produkte kommen in den verschiedensten Branchen – von Haushaltsgeräten bis zu Medizintechnikprodukten – zum Einsatz. Dies macht uns am Markt erfolgreich. Mit 125 Mitarbeitern an drei Standorten arbeiten wir kontinuierlich an der Weiterentwicklung unserer Technologien und der Optimierung unserer Prozesse. Wenn Sie Teil dieses familiären Unternehmens werden möchten und Lust darauf haben, mitzugestalten – dann freuen wir uns auf Ihre Bewerbung! Ihre Aufgaben Erstellung, Erprobung und Optimierung geeigneter Mess- und Prüfaufbauten für Sensoren und Drehgeber Unterstützung bei und Durchführung von Messungen zur Charakterisierung von Sensoren und Drehgebern Mitarbeit in der Erprobung von Kundensensoren Aufbereitung und Dokumentation der Messergebnisse Mitwirkung bei Produktneuentwicklungen Ihre Qualifikationen Immatrikulation in einer technischen Studienrichtung wie Verfahrenstechnik, Maschinenbau, Elektrotechnik, Physik oder Chemie Ingenieurswissenschaftliche Arbeitsweise bzw. Interesse und Spaß an genauem Arbeiten im Labor Kenntnisse in der Elektronik und/oder Informatik wünschenswert Progra",
+   "prelim": 1
+  },
+  {
    "refnr": "12288-5032623453-S",
    "title": "Werkstudent (m/w/d) Portfoliosteuerung mit Schwerpunkt Data-Automation",
    "employer": "SIGNAL IDUNA",
@@ -92,6 +121,35 @@
    "preferred_state": true,
    "first_seen": "2026-12-21",
    "description_excerpt": "Das sind wir SIGNAL IDUNA ist ein Versicherungs- und Finanzdienstleister mit Hauptsitz in Hamburg und Dortmund. In den letzten Jahren haben wir uns als Unternehmen stark verändert. Wir haben eine moderne Arbeitswelt geschaffen und innerhalb unserer neuen Organisationsstruktur etablieren sich agile Arbeitsweisen. Wir arbeiten nutzerzentriert, entscheiden datenbasiert und vertrauen einander. Wir sind bereit für Neues und haben Raum für Ideen. Wir möchten gemeinsam mit dir das Jetzt verändern. Das sind wir Wir verändern die Versicherungswelt – und suchen dich, um die Zukunft mitzugestalten. Als einer der größten deutschen Versicherer und Finanzdienstleister mit Hauptsitz in Hamburg und Dortmund haben wir uns in den letzten Jahren grundlegend transformiert. Unsere moderne und agile Arbeitswelt, in der wir nutzenzentriert arbeiten, ist von Offenheit und Mut geprägt. Dabei legen wir viel Wert auf gegenseitige Wertschätzung und Vertrauen. Wir heißen Vielfalt in all ihren Facetten willkommen und glauben, dass unterschiedliche Perspektiven und Erfahrungen entscheidend für Innovation sind. Werde Teil unseres Teams, bring deine Ideen ein und verändere mit uns das Jetzt. Dein Aufgabengebiet Im Team Agile Steuerung entwickeln wir die Steuerung unseres Konzern-Portfolios kontinuierlich weiter. Dazu wollen wir Daten aus unterschiedlichen Quellen zusammenführen, Informationen automatisiert aufbereiten und neue Möglichkeiten durch Künstliche Intelligenz erschließen. Als Werkstudent:in mit Sch",
+   "prelim": 1
+  },
+  {
+   "refnr": "12444-563465375292470-DT-S",
+   "title": "Werkstudent*in CRM Analytics (m/w/d/-) - congstar GmbH",
+   "employer": "Deutsche Telekom AG",
+   "city": "Köln",
+   "region": "NORDRHEIN_WESTFALEN",
+   "published": "2026-12-23",
+   "updated": "2026-12-23T15:03:28.599",
+   "apply_url": "https://jobwelt.telekom.com/jpapps/n/ext",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12444-563465375292470-DT-S",
+   "posted_via": "Deutsche Telekom AG",
+   "fulltime_flag": true,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "data",
+    "daten",
+    "entwicklung",
+    "python"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-23",
+   "description_excerpt": "**Das erwartet dich:** - **Mittendrin im CRM-Team:** Gemeinsam mit unserem Team unterstützt du dabei, datenbasierte Entscheidungen zu treffen und unsere Marketingmaßnahmen weiterzuentwickeln. - **Daten verstehen und nutzen:** Du analysierst Kund*innen-, Kampagnen- und Vertragsdaten, erkennst Zusammenhänge und leitest daraus konkrete Handlungsempfehlungen ab. - **Komplexes einfach darstellen:** Mit der Entwicklung und Optimierung interaktiver Dashboards und Modelle machst du komplexe Zusammenhänge einfach und verständlich. - **Moderne Tools und eigene Ideen:** Bei der Arbeit mit modernen Analyse- und KI-Tools hast du viel Gestaltungsspielraum, übernimmst neben wiederkehrenden Auswertungen Verantwortung für eigene Themen und bringst deine Ideen ein. - **Gemeinsam mehr erreichen:** In enger Zusammenarbeit mit CRM-Manager*innen, Data Scientist*innen und weiteren Fachbereichen arbeitest du daran, Fragestellungen bestmöglich zu lösen. **Das hast du im Gepäck:** - **Passender Studienhintergrund:** Dein Studium im Bereich Data Science, Statistik, BWL, Wirtschaftsinformatik, Marketing, Mathematik oder einem vergleichbaren Studiengang bildet die Grundlage für deine Tätigkeit bei uns. - **Erste praktische Erfahrungen:** Idealerweise konntest du bereits erste Einblicke in die Bereiche CRM, Analytics oder Data Science gewinnen. - **Technisches Know-how:** Mit mindestens einem Tool wie Excel, SQL, Power BI, Tableau, Databricks oder einer Programmiersprache wie R oder Python hast du bereits",
    "prelim": 1
   },
   {
@@ -237,57 +295,60 @@
    "prelim": 0
   },
   {
-   "refnr": "10001-1004196770-S",
-   "title": "Werkstudent Debitorenbuchhaltung (m/w/d)",
-   "employer": "proseat GmbH & Co. KG Espelkam p",
-   "city": "Espelkamp",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-22",
-   "updated": "2026-12-22T15:44:06.153",
-   "apply_url": "http://www.arbeitsagentur.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004196770-S",
-   "posted_via": "arbeitsagentur.de",
+   "refnr": "12811-2402873-S",
+   "title": "Working Student - Development (m|w|d), Wettenberg , DEU",
+   "employer": "PVA Löt- und Werkstofftechnik GmbH",
+   "city": "Wettenberg, Hessen",
+   "region": "HESSEN",
+   "published": "2026-12-23",
+   "updated": "2026-12-23T12:34:23.803",
+   "apply_url": "https://www.finest-jobs.com/stellenanzeige/Working-Student-Development-Mwd-1353277?cp=BA",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2402873-S",
+   "posted_via": "finest-jobs.com",
    "fulltime_flag": false,
-   "topic_hits": [],
+   "topic_hits": [
+    "simulation"
+   ],
    "core_hits_in_title": [],
    "broad_hits": [
-    "daten",
-    "entwicklung"
+    "development",
+    "python",
+    "simulation"
    ],
    "broad_only": true,
    "german_hard_required": false,
    "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-22",
-   "description_excerpt": "Proseat ist eines der führenden Unternehmen in Europa in der Herstellung von Formschaumteilen für die Automobilindustrie. Zur Verstärkung unseres Teams an unserem Produktions- und Entwicklungsstandort im ostwestfälischen Espelkamp suchen wir zum nächstmöglichen Zeitpunkt eine/n Werkstudent Debitorenbuchhaltung (m/w/d). **Deine Aufgaben bei uns:** - **Debitorenbuchhaltung:** Du unterstützt unser Team im operativen Tagesgeschäft und übernimmst die Buchung von Rechnungen in unserem ERP-System - **Stammdatenmanagement:** Du pflegst Kundenstammdaten und Verkaufspreise und stellst eine hohe Datenqualität sicher - **Kundenkommunikation:** Du unterstützt bei der Kommunikation mit unseren Kunden und der Klärung buchhalterischer Sachverhalte - **Abrechnungen und Auswertungen:** Du erstellst und dokumentierst Preisabrechnungen (Retrobillings) und bereitest Statistiken vor - **Monats- und Jahresabschlüsse:** Du wirkst bei Abschlussarbeiten mit und unterstützt bei der Vorbereitung von Unterlagen für die Wirtschaftsprüfung - **Projekte und Sonderaufgaben:** Du bearbeitest Ad-hoc-Anfragen und bringst dich aktiv in Projekte ein **Dein Profil:** - **Studium:** Du bist in einem wirtschaftswissenschaftlichen Studiengang oder einem vergleichbaren Studiengang immatrikuliert, idealerweise mit Schwerpunkt Finance, Accounting oder Controlling - **Excel-Kenntnisse:** Du verfügst über sehr gute Kenntnisse in Microsoft Excel und hast Freude am Umgang mit Zahlen und Daten - **Analytische Fähigkeiten:** ",
-   "prelim": -1
+   "english_mentioned": true,
+   "preferred_state": false,
+   "first_seen": "2026-12-23",
+   "description_excerpt": "PVA TePla ist ein international führendes Hightech-Unternehmen mit Sitz in Wettenberg, das Innovation und Teamgeist verbindet. Seit 1991 entwickeln und fertigen wir intelligente Systeme für die Herstellung, Veredelung und Inspektion von Hochleistungsmaterialien - für Branchen von der Halbleiterindustrie bis zur Luft- und Raumfahrt. Über 1.000 Mitarbeitende in 8 Ländern auf 3 Kontinenten gestalten gemeinsam in einer offenen Unternehmenskultur mit flachen Hierarchien effiziente, präzise und nachhaltige Lösungen für unsere Kunden. Deine Aufgaben Du unterstützt laufende Versuchsreihen: Durchführung, Auswertung und Dokumentation Du arbeitest in Entwicklungs- und Forschungsprojekten mit und pflegst den Projektstand Du bündelst Input zu Technologien und Anwendungsfällen, besonders zu KI in Fertigung und Messtechnik Du treibst neue Technologiethemen voran Du pflegst eine strukturierte Aufgaben- und Projektübersicht und implementierst die digitale Arbeitsanweisung Dein Profil Du studierst Maschinenbau, Werkstoffwissenschaften, Physik, Verfahrenstechnik oder etwas Vergleichbares Du hast Grundkenntnisse in Werkstofftechnik, Fertigungsverfahren oder Thermodynamik Du arbeitest selbstständig und hast Freude an technischen Fragestellungen Du beherrschst MS-Office sicher Von Vorteil sind Grundkenntnisse in CAD und/oder Simulation und erste Erfahrungen mit KI-Methoden oder Programmierung (z. B. Python) Du sprichst sehr gut Deutsch und gut Englisch, in Wort und Schrift Unsere Benefits Mobiles ",
+   "prelim": 0
   },
   {
-   "refnr": "19192-260615-38699523-S",
-   "title": "Werkstudent (m/w/d) Bauingenieurwesen",
-   "employer": "BauGPT",
-   "city": "Riedlingen, Württemberg",
-   "region": "BADEN_WUERTTEMBERG",
-   "published": "2026-12-22",
-   "updated": "2026-12-22T07:06:18.120",
-   "apply_url": "https://baugpt.com/jobs/werkstudent-bauingenieurwesen-786d022f-alt?utm_source=agenturfuerarbeit&utm_medium=jobboard&utm_campaign=afa_jobs_xml",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-260615-38699523-S",
-   "posted_via": "baugpt.com/jobs",
+   "refnr": "12444-563465375290195-DT-S",
+   "title": "Werkstudent*in Change & Communication (m/w/d/-) - congstar GmbH",
+   "employer": "Deutsche Telekom AG",
+   "city": "Köln",
+   "region": "NORDRHEIN_WESTFALEN",
+   "published": "2026-12-23",
+   "updated": "2026-12-23T12:03:29.801",
+   "apply_url": "https://jobwelt.telekom.com/jpapps/n/ext",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12444-563465375290195-DT-S",
+   "posted_via": "Deutsche Telekom AG",
    "fulltime_flag": true,
    "topic_hits": [],
    "core_hits_in_title": [],
    "broad_hits": [
-    "entwicklung",
-    "software"
+    "data",
+    "daten"
    ],
    "broad_only": true,
    "german_hard_required": false,
    "german_b_level_mentioned": false,
    "english_mentioned": false,
    "preferred_state": true,
-   "first_seen": "2026-12-19",
-   "description_excerpt": "Stellenangebot: Werkstudent (m/w/d) Bauingenieurwesen Arbeitsort: 88499 Riedlingen Vergütung: 28.500 € bis 43.100 € brutto pro Jahr Das Stellenprofil für \"Werkstudent (m/w/d) Bauingenieurwesen\" beschreibt einen konkreten beruflichen Aufgabenbereich und die hierfür erforderlichen fachlichen Voraussetzungen. Gesucht wird eine Person, die die aufgeführten Tätigkeiten eigenständig oder gemeinsam mit anderen Beteiligten bearbeiten kann. Die Stelle kann sowohl regelmäßig wiederkehrende Aufgaben als auch projektbezogene oder situationsabhängige Tätigkeiten umfassen. Die nachfolgenden Informationen geben einen detaillierten Überblick über das tatsächliche Tätigkeitsfeld, die Anforderungen sowie die weiteren Bedingungen der Position. Aufgabenbereiche, Anforderungen und Beschäftigungsbedingungen Im Auftrag unseres Kunden suchen wir einen Werkstudenten (m/w/d) im Bereich Bauingenieurwesen. Das bietet Dir unser Kunde: - Mitarbeit in einem vielseitigen Umfeld mit abwechslungsreichen Aufgaben rund um Infrastruktur- und Ingenieurthemen - Einblick in Planungs- und Entwicklungsprozesse sowie die Arbeit mit moderner technischer Ausstattung und aktueller Software - Begleitung durch erfahrene Fachkräfte im Projektalltag - Perspektive auf eine spätere Übernahme in ein festes Arbeitsverhältnis in Vollzeit, Teilzeit oder im hybriden Modell - Vergütung auf Minijob-Basis oder nach Vereinbarung - Übernahme von Übernachtungskosten - Fahrtkostenzuschuss Deine Aufgaben: - Unterstützung bei der Planung un",
+   "first_seen": "2026-12-23",
+   "description_excerpt": "**Das erwartet dich:** - **Mittendrin in IT, Data & AI:** Gemeinsam mit unserem Team unterstützt du spannende Projekte und das Tagesgeschäft rund um IT, Daten und künstliche Intelligenz. Dabei geht es nicht nur um Technologie, sondern vor allem um die Menschen dahinter. - **Veränderung mitgestalten:** Neue Technologien verändern unsere Arbeitswelt. Du hilfst uns dabei, diese Veränderungen verständlich zu machen, Menschen mitzunehmen und neue Themen im Unternehmen zu verankern. - **Komplexes einfach machen:** Ob Blogbeiträge, Newsletter, Präsentationen, Schulungsmaterialien oder Intranetcontent: Du bereitest Themen rund um IT, Data & AI kreativ und verständlich auf und bringst Informationen auf den Punkt. - **Gemeinsam mehr bewegen:** Bei Veranstaltungen, Workshops und Schulungen bringst du dich aktiv ein. Dabei bist du Teil eines Teams, das auf offenen Austausch, neue Ideen und Zusammenarbeit auf Augenhöhe setzt. - **Flexibilität, die zu deinem Studium passt:** Remote Work und gemeinsame Bürotage in unserem wunderschönen Rheinauhafen lassen sich gut mit deinem Studienalltag verbinden. Montags und donnerstags treffen wir uns vor Ort. **Das hast du im Gepäck:** - **Ein Studium, das zu uns passt:** Ob IT, Kommunikation, Medien, Wirtschaft, Change Management oder ein vergleichbarer Studiengang: Entscheidend ist für uns nicht allein deine Fachrichtung, sondern deine Motivation. - **Neugier auf Zukunftsthemen:** IT, Data & AI und digitale Veränderungen findest du spannend. Du musst",
    "prelim": -1
   },
   {
@@ -345,29 +406,29 @@
    "prelim": -1
   },
   {
-   "refnr": "20601-11143788v1-S",
-   "title": "Werkstudent Marktmanagement Gesundheit (m/w/d)",
-   "employer": "ERGO Group AG",
-   "city": "Köln",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-19",
-   "updated": "2026-12-22T12:11:58.673",
-   "apply_url": "https://ergo.com",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20601-11143788v1-S",
-   "posted_via": "ERGO Group AG",
+   "refnr": "19192-260615-47383742-S",
+   "title": "Werkstudent (m/w/d) Bauingenieurwesen",
+   "employer": "Ingenieurbüro Funk",
+   "city": "Riedlingen, Württemberg",
+   "region": "BADEN_WUERTTEMBERG",
+   "published": "2026-12-23",
+   "updated": "2026-12-23T07:06:02.821",
+   "apply_url": "https://baugpt.com/jobs/werkstudent-m-w-d-bauingenieurwesen-3gkqrui6-alt?utm_source=agenturfuerarbeit&utm_medium=jobboard&utm_campaign=afa_jobs_xml",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-260615-47383742-S",
+   "posted_via": "baugpt.com/jobs",
    "fulltime_flag": true,
    "topic_hits": [],
    "core_hits_in_title": [],
    "broad_hits": [
-    "entwicklung"
+    "software"
    ],
    "broad_only": true,
    "german_hard_required": false,
    "german_b_level_mentioned": false,
    "english_mentioned": false,
    "preferred_state": true,
-   "first_seen": "2026-12-19",
-   "description_excerpt": "**Aufgaben & Rolle:** - Gestalte mit: Du wirkst an spannenden und aktuellen Themen im Marktmanagement Gesundheit aktiv mit und erhältst vielseitige Einblicke in den Krankenversicherungsmarkt. - Analytischer Blick gefragt: Du untersuchst eigenständig Markt- und Wettbewerbsentwicklungen und bereitest deine Erkenntnisse strukturiert auf. - Kommunikation trifft Strategie: Du bist in abwechslungsreichen Projekten rund um die Vertriebskommunikation involviert und unterstützt dabei, komplexe Themen zielgruppengerecht zu transportieren. - Deine Ideen zählen: Du hinterfragst Bestehendes, bringst frische Perspektiven ein und erarbeitest gemeinsam mit uns neue Ansätze zur Weiterentwicklung unseres Teams. **Profil & Anforderungen:** - Du studierst erfolgreich im Bachelor oder Master, beispielsweise Wirtschafts- oder Sozialwissenschaften, und möchtest dein Wissen in der Praxis einsetzen. - Du hast idealerweise bereits Einblicke in Projektmanagement, Strategie, Vertrieb, Marketing oder Kommunikation gesammelt. - Du denkst analytisch und kreativ: Du hast Spaß daran, komplexe Zusammenhänge zu durchdringen, neue Lösungsansätze zu entwickeln. - Du bist digital fit: Mit MS Office, insbesondere Excel und PowerPoint, gehst du sicher um. KI-Tools nutzt du bereits intensiv und weißt, wie du diese effektiv einsetzen kannst. - Du möchtest etwas bewegen: Eigeninitiative, Verantwortungsbewusstsein und Teamgeist zeichnen dich aus. Du kommunizierst offen und willst persönlich wie fachlich wachsen. **Unse",
+   "first_seen": "2026-12-23",
+   "description_excerpt": "Stellenangebot: Werkstudent (m/w/d) Bauingenieurwesen Arbeitgeber: Ingenieurbüro Funk Arbeitsort: 88499 Riedlingen Vergütung: 28.500 € bis 43.100 € brutto pro Jahr Gesucht wird eine geeignete Fachkraft für die Position \"Werkstudent (m/w/d) Bauingenieurwesen\". Das Stellenangebot beschreibt ein konkretes Tätigkeitsfeld mit fachlichen Aufgaben, Verantwortlichkeiten und weiteren Anforderungen. Die ausgeschriebene Tätigkeit kann je nach Einsatzbereich praktische, technische, organisatorische, kaufmännische oder koordinierende Aufgaben beinhalten. Entscheidend für die konkrete Position sind die nachfolgend dargestellten Stelleninhalte. Zusätzlich zu den Aufgaben werden die erwarteten Qualifikationen sowie relevante Informationen zu den Arbeitsbedingungen und organisatorischen Voraussetzungen aufgeführt. Tätigkeiten, Qualifikationen und konkrete Rahmenbedingungen Wir sind ein traditionsreiches Ingenieurbüro mit dem Firmensitz in Riedlingen/Baden-Württemberg. In lockerer Arbeitsatmosphäre sammelst Du gemeinsam mit unserem 25-köpfigen Team Erfahrungen in anspruchsvollen Infrastrukturprojekten. Wir decken ein breites Spektrum an Planungs- und Entwicklungsleistungen ab. Dabei legen wir Wert auf flache Hierarchien, kurze Wege und die Nutzung innovativer Technik. Das Ingenieurbüro Funk ist Teil der IGS Ingenieure Weimar. Damit kannst Du zusätzlich auf ein großes Expertennetzwerk unterschiedlichster Fachbereiche deutschland- und weltweit zugreifen. Wir bieten: * einen abwechslungsreichen A",
    "prelim": -2
   },
   {
@@ -527,6 +588,33 @@
    "prelim": -2
   },
   {
+   "refnr": "13999-k53401.35380-S",
+   "title": "Werkstudent (m/w/d) im Personalwesen für 16,00 EUR/Std.",
+   "employer": "jobtimum GmbH",
+   "city": "Stralsund",
+   "region": "MECKLENBURG_VORPOMMERN",
+   "published": "2026-12-23",
+   "updated": "2026-12-23T10:31:01.208",
+   "apply_url": "https://www.sitte.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13999-k53401.35380-S",
+   "posted_via": "Sitte Engineering GmbH",
+   "fulltime_flag": null,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "entwicklung",
+    "software"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": false,
+   "first_seen": "2026-12-23",
+   "description_excerpt": "Werkstudent (m/w/d) im Personalwesen für 16,00 EUR/Std. Als Werkstudent\\*in im HR-Management unterstützen Sie unser Team in Stralsund aktiv im Tagesgeschäft und bekommen einen echten Einblick in moderne Recruiting- und Personalprozesse. Bei uns sind Sie nicht nur „dabei“ – Sie Übernehmen eigene Aufgaben und sammeln wertvolle Praxiserfahrung für Ihr Studium und den Berufseinstieg. # DAS WIRD SIE ÜBERZEUGEN - Unternehmenskultur, welche die berufliche und persönliche Entwicklung fördert - Moderne Arbeitsmittel und freundliches Arbeitsumfeld - Umfassende Einarbeitung sowie Weiterbildungsmöglichkeiten - Gute Erreichbarkeit mit ÖPNV # DAS SIND DEINE AUFGABEN - Als Werkstudent (m/w/d) in Stralsund werden Sie direkt in unsere Auswahlprozesse eingebunden und lernen dabei, wie strukturierte Auswahlverfahren aufgebaut sind. Sie koordinieren Interviewtermine und nehmen – immer an der Seite erfahrener Kolleg\\*innen – an Interviews mit unseren Kandidatinnen und Kandidaten teil - Sie lernen, wie Jobportale funktionieren und worauf es bei der zielgruppengerechten Ansprache ankommt. Sie verfassen und veröffentlichen Stellenanzeigen auf verschiedenen Kanälen und halten in der Pflege unserer Recruiting-Plattformen alles up to date - Als Werkstudent (m/w/d) unterstützen Sie uns zudem beim Onboarding neuer Mitarbeitender durch Erstellen von Arbeitsverträgen sowie die Pflege und Aktualisierung von Mitarbeitenden- und Bewerberdaten - Sie können als Werkstudent (m/w/d) bei jobtimum in Stralsund Ihr ",
+   "prelim": -4
+  },
+  {
    "refnr": "12811-2401770-S",
    "title": "Werkstudent*in für Planungsaufgaben und Qualitätssicherungsprozesse im ÖPNV (d/m/w), NAH.SH",
    "employer": "Nahverkehrsverbund Schleswig-Holstein GmbH (NAH.SH GmbH)",
@@ -634,6 +722,32 @@
    "prelim": -5
   },
   {
+   "refnr": "21080-0069594633-S",
+   "title": "Werkstudent (m/w/d) digitale Erfassung und Inventarisierung",
+   "employer": "Arbeiterwohlfahrt Soziale Dienste Chemnitz und Umgebung gGmbH",
+   "city": "Chemnitz, Sachsen",
+   "region": "SACHSEN",
+   "published": "2026-12-23",
+   "updated": "2026-12-23T13:41:26.285",
+   "apply_url": "https://www.awo-chemnitz.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21080-0069594633-S",
+   "posted_via": "AWO Soziale Dienste Chemnitz u Umgebung gGmbH",
+   "fulltime_flag": false,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "daten"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": false,
+   "first_seen": "2026-12-23",
+   "description_excerpt": "**Was wir uns von Ihnen wünschen: ** * Sie studieren Wirtschaftswissenschaften, Wirtschaftsinformatik, Betriebswirtschaftslehre, Wirtschaftsingenieurwesen oder einen vergleichbaren Studiengang. * Sie interessieren sich für digitale Technologien und haben Freude an der digitalen Erfassung, Verwaltung und Inventarisierung von Daten, Betriebsmitteln und Beständen. * Sie arbeiten sorgfältig, strukturiert und analytisch und gehen Aufgaben eigenständig sowie lösungsorientiert an. * Sie verfügen über gute Kenntnisse in den gängigen MS-Office-Anwendungen. * Sie haben ein gutes Verständnis für Datenstrukturen und Prozesse und bringen idealerweise Interesse an der Digitalisierung von Inventarisierungsabläufen mit. * Sie kommunizieren sicher auf Deutsch und arbeiten gerne eigenverantwortlich sowie im Team. ** Ihr Aufgabengebiet bei uns: ** * Sie erfassen und pflegen Bestands- und Inventardaten digital und sorgen für eine vollständige sowie strukturierte Datenbasis. * Sie unterstützen bei der systematischen Inventarisierung von Betriebsmitteln, Geräten und weiteren Unternehmensgegenständen. * Sie dokumentieren Inventargegenstände, erfassen relevante Informationen und ordnen diese den entsprechenden Kategorien und Standorten zu. * Sie unterstützen bei der Digitalisierung und Vereinheitlichung bestehender Inventarisierungsprozesse. * Sie wirken bei der Pflege und Aktualisierung digitaler Bestandsübersichten und Datenbanken mit. * Sie identifizieren Unstimmigkeiten und fehlende Angaben und ",
+   "prelim": -5
+  },
+  {
    "refnr": "14350-BB-5950-7878-178927-S",
    "title": "Werkstudent (w/m/d) Kaufmännische Standort- & Personaladministration",
    "employer": "Rhenus SE & CO. KG",
@@ -709,32 +823,6 @@
    "preferred_state": false,
    "first_seen": "2026-12-22",
    "description_excerpt": "# Praktikant/Werkstudent Digitalisierung von Vertriebsprozessen mit Office 365 (m/w/d) in Radeberg Die PRETTL Electronics Gruppe mit Hauptsitz in Radeberg ist einer der führenden deutschen Systemanbieter für Electronics Manufacturing Services (EMS). Als Fullservice-Partner reicht unser Leistungsspektrum von professionellen Lösungen für Entwicklung, Prototyping, Produktion, Logistik und After-Sales-Service bis über innovative Prozesse für Industrialisierung, Obsoleszenzmanagement und ReDesign. Zahlreiche Zertifizierungen garantieren einen qualitativ hochwertigen Support mit dem Fokus auf Energietechnik, Komponenten für Ladeinfrastruktur, Medizintechnik und Industrie. Das Unternehmen betreibt sechs Fertigungsstandorte in fünf Ländern. Die PRETTL Electronics gehört zur PRETTL Group – einem familiengeführten Unternehmen in dritter Generation. # Dein zukünftiges Aufgabengebiet als Praktikant/Werkstudent (m/w/d) Digitalisierung von Vertriebsprozessen mit Office 365 - Unterstützung bei der Digitalisierung und Automatisierung von Vertriebsprozessen - Mitarbeit bei der Bearbeitung von Kundenanfragen und der Lead-Steuerung - Aufbau und Pflege von SharePoint-Seiten, Microsoft Lists und Planner-Boards zur strukturierten Aufgabenverfolgung - Erstellung von Workflows zur Prozessoptimierung mit Power Automate - Dokumentation und Visualisierung von Vertriebsprozessen - Unterstützung bei der Einführung digitaler Tools im Vertriebsteam # Dein Profil - Laufendes Studium im Bereich Betriebswirts",
-   "prelim": -5
-  },
-  {
-   "refnr": "10001-1004190359-S",
-   "title": "Studentische Hilfskraft Kindertagesstätte (m/w/d) Frankfurt am Main",
-   "employer": "WUTOW Professional GmbH",
-   "city": "Frankfurt am Main",
-   "region": "HESSEN",
-   "published": "2026-12-21",
-   "updated": "2026-12-21T14:41:44.951",
-   "apply_url": "http://www.arbeitsagentur.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004190359-S",
-   "posted_via": "arbeitsagentur.de",
-   "fulltime_flag": null,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": false,
-   "first_seen": "2026-12-21",
-   "description_excerpt": "Sie studieren Erziehungswissenschaften, Soziale Arbeit oder Sozialpädagogik und möchten wertvolle Praxiserfahrung sammeln? Perfekt! **Wutow Professional GmbH** ist Ihr Experte für die Rekrutierung und Vermittlung von pädagogisch qualifizierten Fachkräften im Rhein-Main-Gebiet. **Studentische Hilfskraft Kindertagesstätte (m/w/d) Frankfurt am Main** Ihre Aufgaben: * Bildungs- und Erziehungsprozesse gestalten Sie altersgerecht und kindorientiert in Krippe oder Kindergarten * Sie beobachten, begleiten und dokumentieren die Entwicklung der Kinder * Theoretische Kenntnisse aus Ihrem Studium setzen Sie direkt in die pädagogische Praxis um * Im Team tauschen Sie sich regelmäßig aus und unterstützen sich gegenseitig Ihr Profil: * Sie studieren Erziehungswissenschaften, Soziale Arbeit oder Sozialpädagogik -- auch als pädagogische Hilfskraft (m/w/d), Kita-Hilfskraft (m/w/d) oder Betreuungsassistenz (m/w/d) sind Sie bei uns willkommen * Gute Deutschkenntnisse bringen Sie mit * Freude an der Arbeit mit Kindern und Einfühlungsvermögen zeichnen Sie aus * Auf unterschiedliche kulturelle Hintergründe und soziale Lebenslagen der Kinder können Sie sich flexibel einstellen Ihre Vorteile: * Sie sammeln wertvolle Praxiserfahrung, die Ihr Studium optimal ergänzt * Flexible Einsatzplanung nach Ihren Wünschen und Verfügbarkeiten * Ein internationales, wertschätzendes Team, in dem Vertrauen, Fairness und Teamgeist gelebt werden * Hospitation vor Einsatzbeginn, damit Sie Ihre Wunsch-Einrichtung kennenl",
    "prelim": -5
   }
  ]
