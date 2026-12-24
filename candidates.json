@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "count": 30,
  "jobs": [
   {
@@ -130,7 +130,7 @@
    "city": "Köln",
    "region": "NORDRHEIN_WESTFALEN",
    "published": "2026-12-23",
-   "updated": "2026-12-23T15:03:28.599",
+   "updated": "2026-12-23T16:29:09.965",
    "apply_url": "https://jobwelt.telekom.com/jpapps/n/ext",
    "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12444-563465375292470-DT-S",
    "posted_via": "Deutsche Telekom AG",
@@ -264,34 +264,6 @@
    "preferred_state": true,
    "first_seen": "2026-12-21",
    "description_excerpt": "Stellenangebot: Werkstudent Bauingenieurwesen (m/w/d) Arbeitgeber: SEH Engineering GmbH Arbeitsort: 47051 Duisburg Mit der Position \"Werkstudent Bauingenieurwesen (m/w/d)\" wird eine Stelle mit klar definierten Aufgaben und Anforderungen ausgeschrieben. Ziel ist die Besetzung mit einer geeigneten Fachkraft, die die beschriebenen Tätigkeiten entsprechend der fachlichen und organisatorischen Vorgaben übernimmt. Das Aufgabengebiet kann verschiedene Tätigkeiten und Verantwortungsbereiche miteinander verbinden. Hierzu können abhängig von der konkreten Stelle beispielsweise Planung, Ausführung, Koordination, Dokumentation, Projektarbeit oder Kommunikation mit Beteiligten gehören. Welche Aufgaben und Voraussetzungen tatsächlich für diese Stelle gelten, wird in der nachfolgenden Beschreibung vollständig dargestellt. Beschreibung des konkreten Einsatz- und Aufgabenbereichs Seit mehr als 200 Jahren ist Stahl der Werkstoff unserer Wahl. Wir bauen Brücken und Gebäude für öffentliche Auftraggeber und weltweite Konzerne. Unsere Entwicklung von einem Stahlbauunternehmen zu einem national und international agierenden Engineering-Unternehmen hat zu unserem umfassenden Produktportfolio geführt: Brückenbau – Stahlbau – Stahl- und Brückensanierungen – Systembrücken – Fördersysteme Für unser Unternehmen Stahlbau Engineering GmbH suchen wir am Standort Duisburg zum nächstmöglichen Zeitpunkt einen Werkstudenten (m/w/d) zur Begleitung unserer Projekte im Brückenbau. Ihre Aufgaben * Unterstützung des ",
-   "prelim": 0
-  },
-  {
-   "refnr": "19192-261118-09788887-S",
-   "title": "Werkstudent Bauingenieurwesen (m/w/d)",
-   "employer": "SEH Engineering GmbH",
-   "city": "Fürth, Bayern",
-   "region": "BAYERN",
-   "published": "2026-12-20",
-   "updated": "2026-12-20T07:18:34.138",
-   "apply_url": "https://baugpt.com/jobs/werkstudent-bauingenieurwesen-m-w-d-7appbrrw-alt?utm_source=agenturfuerarbeit&utm_medium=jobboard&utm_campaign=afa_jobs_xml",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-261118-09788887-S",
-   "posted_via": "baugpt.com/jobs",
-   "fulltime_flag": true,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "daten",
-    "entwicklung",
-    "software"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-20",
-   "description_excerpt": "Stellenangebot: Werkstudent Bauingenieurwesen (m/w/d) Arbeitgeber: SEH Engineering GmbH Arbeitsort: 90763 Fürth Zur Besetzung der Position \"Werkstudent Bauingenieurwesen (m/w/d)\" suchen wir eine geeignete Person mit Interesse an dem beschriebenen fachlichen Tätigkeitsfeld. Die Stelle beinhaltet konkrete Aufgaben und Verantwortlichkeiten sowie die dazugehörigen Anforderungen an Qualifikation, Kenntnisse und gegebenenfalls Berufserfahrung. Auch organisatorische und betriebliche Rahmenbedingungen sind Bestandteil des Stellenangebots. Die folgende ausführliche Beschreibung soll Interessierten ermöglichen, die Tätigkeit, das Anforderungsprofil und die Bedingungen der Stelle umfassend einzuschätzen. Detaillierte Aufgaben und Voraussetzungen Seit mehr als 200 Jahren ist Stahl der Werkstoff unserer Wahl. Wir bauen Brücken und Gebäude für öffentliche Auftraggeber und weltweite Konzerne. Unsere Entwicklung von einem Stahlbauunternehmen zu einem national und international agierenden Engineering-Unternehmen hat zu unserem umfassenden Produktportfolio geführt: Brückenbau – Stahlbau – Stahl- und Brückensanierungen – Systembrücken – Fördersysteme Die SEH Reconstruction GmbH hat sich auf Rekonstruktionen und Bauwerkssanierungen im Stahlbau spezialisiert. Ältere sanierungsbedürftige wie auch historisch denkmalgeschützte Bauwerke erfahren dadurch eine Verlängerung ihrer Lebensdauer. Für unser Unternehmen SEH Reconstruction GmbH suchen wir am Standort Fürth zum nächstmöglichen Zeitpunkt einen W",
    "prelim": 0
   },
   {
@@ -458,6 +430,32 @@
    "prelim": -2
   },
   {
+   "refnr": "20290-2402916-S",
+   "title": "Werkstudent/in (d/w/m) | DEG Impulse | Projektförderung",
+   "employer": "DEG-Deutsche Investitions- und Entwicklungsgesellschaft mbH",
+   "city": "Köln",
+   "region": "NORDRHEIN_WESTFALEN",
+   "published": "2026-12-23",
+   "updated": "2026-12-23T17:32:18.836",
+   "apply_url": "https://deginvest.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20290-2402916-S",
+   "posted_via": "DEG-Deutsche Investitions- und Entwicklungsge",
+   "fulltime_flag": false,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "entwicklung"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-24",
+   "description_excerpt": "### Wir setzen auf unternehmerische Entwicklung \\- und auf dich **Möchtest du dein theoretisches Wissen in die Praxis umsetzen?** Dann suchen wir dich für unsere Abteilung **Projektförderung** \\- zunächst befristet für 1 Jahr - als # **Werkstudent (d/w/m)** ### Dein Aufgabengebiet - Allgemeine, administrative Tätigkeiten zur Entlastung und Unterstützung der Kolleg/innen: - unterstützende Tätigkeiten bei der Bearbeitung von Förder\\- und Beratungsprojekten, der Durchführung von Ideenwettbewerben und der Due Diligence bei afrikanischen Startups - Erstellung von Listen, Auswertungen und Präsentationen, Pflege von Planungs\\- und Monitoring-Tools - Recherche und Vorbereitung von Infomaterial - Allgemeine, administrative Tätigkeiten zur Entlastung und Unterstützung des develoPPP Teams ### Dein Profil - Studiengang mit Bezug zu Finanzierung und/oder Internationaler Zusammenarbeit/Nachhaltigkeit - Interesse an den Themen Venture Capital in Africa, Impact Investing and Measurement - idealerweise Erfahrung in Entwicklungsländern, insbesondere (Süd\\- und Ost-) Afrika von Vorteil - sicherer Umgang in MS-Office, erste SAP und/oder CRM-Kenntnisse sind von Vorteil - Verhandlungssichere Deutsch\\- und Englischkenntnisse - strukturierte, projekt\\- und teamorientierte Arbeitsweise, organisiert, engagiert und flexibel Der Arbeitsumfang beträgt 15 \\- 20 Stunden / Woche; während der Semesterferien ist eine Erhöhung \\- je nach Arbeitsanfall \\- möglich. Voraussetzung für die Tätigkeit als Werkstudent",
+   "prelim": -2
+  },
+  {
    "refnr": "12444-563465375262578-DT-S",
    "title": "Werkstudent*in People Operations (m/w/d/-) - congstar GmbH",
    "employer": "Deutsche Telekom AG",
@@ -533,6 +531,32 @@
    "preferred_state": true,
    "first_seen": "2026-12-21",
    "description_excerpt": "#DESIGN YOUR CAREER Schwerpunkt Erweiterung des ITSM-Tools ,,ManageEngine\": Ticketsystem, Assetmanagement, Changemanagement, Workflows, CMDB und Reporting 10 bis 20 Stunden/Woche | Bis zu 80 % Remote Zur Unterstützung unseres Teams suchen wir ab sofort eine engagierte Werkstudentin bzw. einen engagierten Werkstudenten (m/w/d) im Bereich IT Service Management. Im Fokus der Tätigkeit stehen die konzeptionelle und operative Unterstützung bei der Erweiterung unseres ITSM-Tools - insbesondere im Hinblick auf die Weiterentwicklung des Ticketsystems, die Integration eines Assetmanagements, den Aufbau eines strukturierten Changemanagements, die Gestaltung von Workflows, den Aufbau einer CMDB sowie die Weiterentwicklung des Reportings. AUFGABEN Unterstützung bei der Erweiterung und Weiterentwicklung des bestehenden Ticketsystems Mitarbeit bei der Integration und Strukturierung eines Assetmanagements innerhalb des ITSM-Tools Unterstützung beim Aufbau und der Pflege einer Configuration Management Database (CMDB) Mitarbeit bei der Definition, Dokumentation und Optimierung von Change-Management-Prozessen Analyse, Modellierung und Umsetzung von Workflows zur Standardisierung und Automatisierung von IT-Service-Prozessen Erstellung und Pflege von Auswertungen, Dashboards und Reports zur Transparenz von Tickets, Assets, Changes und Konfigurationen Abstimmung mit internen Fachbereichen und IT-Stakeholdern zur Aufnahme von Anforderungen und zur Überführung in strukturierte Tool-Lösungen Unterst",
+   "prelim": -2
+  },
+  {
+   "refnr": "10001-1004203585-S",
+   "title": "Working Student (m/f/d) - Product Quality Engineer",
+   "employer": "Nexperia Germany GmbH",
+   "city": "Hamburg",
+   "region": "HAMBURG",
+   "published": "2026-12-23",
+   "updated": "2026-12-23T19:57:02.889",
+   "apply_url": "http://www.arbeitsagentur.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004203585-S",
+   "posted_via": "arbeitsagentur.de",
+   "fulltime_flag": false,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "data"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": true,
+   "preferred_state": true,
+   "first_seen": "2026-12-24",
+   "description_excerpt": "**About this role** As a Working Student you will gain exciting insights by supporting our Product Quality Engineering team in Hamburg. **What you will do** - Support with sample shipment to our customers, ensuring smooth and efficient delivery - Contribute to data analysis of reliability results, helping drive insights and improvements in our processes. - Assist in measurement of discrete semiconductor products, gaining hands-on experience in a technical environment. - Update product datasheets and other documentation, maintaining accuracy and relevance for stakeholders. **What you will need** - Bachelor/ Master student in electrical engineering, physics, (technical) business administration, business informatics or similar - Preferably experience with analysis and measurement tools for semiconductor devices - Proficiency in MS Office tools (Word, Excel, SharePoint) & KI Tools - Fluent in English and German - both written and spoken - Eager to learn new tools and techniques in a semiconductor environment - Very structured and conscientious way of working **Conditions** - Temporary contract - Weekly working hours: max. 18 hours / week - 21,40€ per hour - Location: Hamburg",
    "prelim": -2
   },
   {
@@ -722,32 +746,6 @@
    "prelim": -5
   },
   {
-   "refnr": "21080-0069594633-S",
-   "title": "Werkstudent (m/w/d) digitale Erfassung und Inventarisierung",
-   "employer": "Arbeiterwohlfahrt Soziale Dienste Chemnitz und Umgebung gGmbH",
-   "city": "Chemnitz, Sachsen",
-   "region": "SACHSEN",
-   "published": "2026-12-23",
-   "updated": "2026-12-23T13:41:26.285",
-   "apply_url": "https://www.awo-chemnitz.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21080-0069594633-S",
-   "posted_via": "AWO Soziale Dienste Chemnitz u Umgebung gGmbH",
-   "fulltime_flag": false,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "daten"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": false,
-   "first_seen": "2026-12-23",
-   "description_excerpt": "**Was wir uns von Ihnen wünschen: ** * Sie studieren Wirtschaftswissenschaften, Wirtschaftsinformatik, Betriebswirtschaftslehre, Wirtschaftsingenieurwesen oder einen vergleichbaren Studiengang. * Sie interessieren sich für digitale Technologien und haben Freude an der digitalen Erfassung, Verwaltung und Inventarisierung von Daten, Betriebsmitteln und Beständen. * Sie arbeiten sorgfältig, strukturiert und analytisch und gehen Aufgaben eigenständig sowie lösungsorientiert an. * Sie verfügen über gute Kenntnisse in den gängigen MS-Office-Anwendungen. * Sie haben ein gutes Verständnis für Datenstrukturen und Prozesse und bringen idealerweise Interesse an der Digitalisierung von Inventarisierungsabläufen mit. * Sie kommunizieren sicher auf Deutsch und arbeiten gerne eigenverantwortlich sowie im Team. ** Ihr Aufgabengebiet bei uns: ** * Sie erfassen und pflegen Bestands- und Inventardaten digital und sorgen für eine vollständige sowie strukturierte Datenbasis. * Sie unterstützen bei der systematischen Inventarisierung von Betriebsmitteln, Geräten und weiteren Unternehmensgegenständen. * Sie dokumentieren Inventargegenstände, erfassen relevante Informationen und ordnen diese den entsprechenden Kategorien und Standorten zu. * Sie unterstützen bei der Digitalisierung und Vereinheitlichung bestehender Inventarisierungsprozesse. * Sie wirken bei der Pflege und Aktualisierung digitaler Bestandsübersichten und Datenbanken mit. * Sie identifizieren Unstimmigkeiten und fehlende Angaben und ",
-   "prelim": -5
-  },
-  {
    "refnr": "14350-BB-5950-7878-178927-S",
    "title": "Werkstudent (w/m/d) Kaufmännische Standort- & Personaladministration",
    "employer": "Rhenus SE & CO. KG",
@@ -774,6 +772,32 @@
    "prelim": -5
   },
   {
+   "refnr": "21080-0069594633-S",
+   "title": "Werkstudent (m/w/d) digitale Erfassung und Inventarisierung",
+   "employer": "Arbeiterwohlfahrt Soziale Dienste Chemnitz und Umgebung gGmbH",
+   "city": "Chemnitz, Sachsen",
+   "region": "SACHSEN",
+   "published": "2026-12-23",
+   "updated": "2026-12-23T13:41:26.285",
+   "apply_url": "https://www.awo-chemnitz.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21080-0069594633-S",
+   "posted_via": "AWO Soziale Dienste Chemnitz u Umgebung gGmbH",
+   "fulltime_flag": false,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "daten"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": false,
+   "first_seen": "2026-12-23",
+   "description_excerpt": "**Was wir uns von Ihnen wünschen: ** * Sie studieren Wirtschaftswissenschaften, Wirtschaftsinformatik, Betriebswirtschaftslehre, Wirtschaftsingenieurwesen oder einen vergleichbaren Studiengang. * Sie interessieren sich für digitale Technologien und haben Freude an der digitalen Erfassung, Verwaltung und Inventarisierung von Daten, Betriebsmitteln und Beständen. * Sie arbeiten sorgfältig, strukturiert und analytisch und gehen Aufgaben eigenständig sowie lösungsorientiert an. * Sie verfügen über gute Kenntnisse in den gängigen MS-Office-Anwendungen. * Sie haben ein gutes Verständnis für Datenstrukturen und Prozesse und bringen idealerweise Interesse an der Digitalisierung von Inventarisierungsabläufen mit. * Sie kommunizieren sicher auf Deutsch und arbeiten gerne eigenverantwortlich sowie im Team. ** Ihr Aufgabengebiet bei uns: ** * Sie erfassen und pflegen Bestands- und Inventardaten digital und sorgen für eine vollständige sowie strukturierte Datenbasis. * Sie unterstützen bei der systematischen Inventarisierung von Betriebsmitteln, Geräten und weiteren Unternehmensgegenständen. * Sie dokumentieren Inventargegenstände, erfassen relevante Informationen und ordnen diese den entsprechenden Kategorien und Standorten zu. * Sie unterstützen bei der Digitalisierung und Vereinheitlichung bestehender Inventarisierungsprozesse. * Sie wirken bei der Pflege und Aktualisierung digitaler Bestandsübersichten und Datenbanken mit. * Sie identifizieren Unstimmigkeiten und fehlende Angaben und ",
+   "prelim": -5
+  },
+  {
    "refnr": "12288-5033227438-S",
    "title": "Werkstudent*in für das Information Security Management",
    "employer": "Stromnetz Berlin GmbH",
@@ -797,32 +821,6 @@
    "preferred_state": false,
    "first_seen": "2026-12-22",
    "description_excerpt": "Über uns Willst Du gemeinsam mit uns das 36.000 Kilometer lange Berliner Stromnetz fit halten, ausbauen und modernisieren? Willst Du Dich mit voller Kraft für unsere 3,7 Millionen Kund*innen und für eine zukunftsfähige Stadtgesellschaft engagieren? Dann unterstütze uns zum nächstmöglichen Zeitpunkt als Werkstudent*in für das Information Security Management im Fachgebiet IT in Berlin. Wir sind Stromnetz Berlin. Als Mitgestalter der Energiewende halten wir die Stadt am Laufen, geben ihr Energie und bringen sie zum Leuchten. Mehr über uns erfährst Du hier: Über uns - Stromnetz Berlin Die IT der Stromnetz Berlin GmbH unterstützt die Fachbereiche bei der Digitalisierung unserer Geschäftsprozesse. Cybersecurity ist eine Kernanforderung an Betreiber Kritischer Infrastrukturen. Als Mitglied unseres Information Security Teams erhalten Sie die Möglichkeit IT-Sicherheit aktiv umzusetzen, wo es wirklich darauf ankommt.​ Diese Aufgaben erwarten Dich: Unterstützung das CISO-Team durch eigenständige, toolgestützte Nachverfolgung von Maßnahmen aus Audits, Prüfungen und Risikomanagementmaßnahmen. ​ ​​Konzeption und Erstellung von Kommunikationsmaßnahmen zur Steigerung der Mitarbeiter*innen-Awareness.​ ​​Arbeit in spannenden abteilungsinternen oder bereichsübergreifenden Projekten zur Umsetzung von Security-Anforderungen. ​ Unterstützung interner und externer Sicherheitsaudits Planung, Durchführung und Dokumentation von Prüfungen und Kontrollen Wir suchen jemanden mit: Immatrikulation in einem",
-   "prelim": -5
-  },
-  {
-   "refnr": "19006-k61127.1495-S",
-   "title": "Praktikant/Werkstudent Digitalisierung von Vertriebsprozessen mit Office 365 (m/w/d)",
-   "employer": "PRETTL Electronics GmbH",
-   "city": "Radeberg, Sachsen",
-   "region": "SACHSEN",
-   "published": "2026-12-22",
-   "updated": "2026-12-22T10:33:01.394",
-   "apply_url": "https://www.prettl-electronics.com",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19006-k61127.1495-S",
-   "posted_via": "PRETTL Electronics GmbH",
-   "fulltime_flag": true,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": false,
-   "first_seen": "2026-12-22",
-   "description_excerpt": "# Praktikant/Werkstudent Digitalisierung von Vertriebsprozessen mit Office 365 (m/w/d) in Radeberg Die PRETTL Electronics Gruppe mit Hauptsitz in Radeberg ist einer der führenden deutschen Systemanbieter für Electronics Manufacturing Services (EMS). Als Fullservice-Partner reicht unser Leistungsspektrum von professionellen Lösungen für Entwicklung, Prototyping, Produktion, Logistik und After-Sales-Service bis über innovative Prozesse für Industrialisierung, Obsoleszenzmanagement und ReDesign. Zahlreiche Zertifizierungen garantieren einen qualitativ hochwertigen Support mit dem Fokus auf Energietechnik, Komponenten für Ladeinfrastruktur, Medizintechnik und Industrie. Das Unternehmen betreibt sechs Fertigungsstandorte in fünf Ländern. Die PRETTL Electronics gehört zur PRETTL Group – einem familiengeführten Unternehmen in dritter Generation. # Dein zukünftiges Aufgabengebiet als Praktikant/Werkstudent (m/w/d) Digitalisierung von Vertriebsprozessen mit Office 365 - Unterstützung bei der Digitalisierung und Automatisierung von Vertriebsprozessen - Mitarbeit bei der Bearbeitung von Kundenanfragen und der Lead-Steuerung - Aufbau und Pflege von SharePoint-Seiten, Microsoft Lists und Planner-Boards zur strukturierten Aufgabenverfolgung - Erstellung von Workflows zur Prozessoptimierung mit Power Automate - Dokumentation und Visualisierung von Vertriebsprozessen - Unterstützung bei der Einführung digitaler Tools im Vertriebsteam # Dein Profil - Laufendes Studium im Bereich Betriebswirts",
    "prelim": -5
   }
  ]
