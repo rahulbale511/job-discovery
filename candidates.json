@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30",
- "count": 14,
+ "generated": "2026-12-31",
+ "count": 17,
  "jobs": [
   {
    "refnr": "21119-2368658-S",
@@ -91,6 +91,62 @@
    "first_seen": "2026-12-28",
    "description_excerpt": "DSC SOFTWARE AG - Your Companion for Integrative PLM Unser Herz schlägt für Integration. Wir integrieren mit Begeisterung alle produktrelevanten Daten in die Unternehmensprozesse -- auf Basis von SAP. Gemeinsam mit unseren mehr als 1000 Kunden weltweit meistern wir als SAP-Partner die Herausforderungen der digitalen Transformation, sowohl im Produktentstehungsprozess als auch darüber hinaus. Dabei sind wir immer menschlich, partnerschaftlich und innovativ. Ein echter Companion eben. Nachhaltigkeit und gesellschaftliche Verantwortung stehen für uns im Mittelpunkt, um sowohl die Abläufe von Unternehmen als auch das Leben von Menschen zu verbessern. Dank der Unterstützung von DSC können sich unsere Kunden auf das Wesentliche konzentrieren: großartige Produkte und Services zu schaffen. Tag für Tag sind wir als Team von 195 Mitarbeitenden fasziniert von dem, was wir tun. Wir bleiben nie stehen und erschaffen ganz neue Möglichkeiten, die beeindrucken. Was dich ausmacht Du bist Student:in im Bereich (Wirtschafts-)Informatik, Maschinenbau, Elektrotechnik, Mechatronik oder einer vergleichbaren Fachrichtung Du kennst dich bereits mit einer oder mehrerer dieser Technologien aus: Java, Spring Boot, Docker, Kubernetes, React, Typescript, JavaScript, HTML, CSS, C++, C#, ABAP Du hast keine Scheu vor komplexen Systemen und es fällt dir leicht, neue Technologien, Programmiersprachen und Frameworks zu lernen Du beherrschst Deutsch und Englisch sicher in Wort und Schrift Du denkst strukturiert,",
    "prelim": 2
+  },
+  {
+   "refnr": "19192-261118-44136118-S",
+   "title": "Werkstudent Bauingenieurwesen (m/w/d)",
+   "employer": "SEH Engineering GmbH",
+   "city": "Fürth, Bayern",
+   "region": "BAYERN",
+   "published": "2026-12-31",
+   "updated": "2026-12-31T07:13:44.270",
+   "apply_url": "https://baugpt.com/jobs/werkstudent-bauingenieurwesen-m-w-d-et740ixn-alt?utm_source=agenturfuerarbeit&utm_medium=jobboard&utm_campaign=afa_jobs_xml",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-261118-44136118-S",
+   "posted_via": "baugpt.com/jobs",
+   "fulltime_flag": true,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "daten",
+    "entwicklung",
+    "software"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-31",
+   "description_excerpt": "Stellenangebot: Werkstudent Bauingenieurwesen (m/w/d) Arbeitgeber: SEH Engineering GmbH Arbeitsort: 90763 Fürth Für die Position \"Werkstudent Bauingenieurwesen (m/w/d)\" wird eine Fachkraft gesucht, die die im weiteren Verlauf beschriebenen Tätigkeiten zuverlässig und fachgerecht übernimmt. Die Stelle umfasst konkrete operative und organisatorische Aufgaben sowie Verantwortlichkeiten, die sich aus dem jeweiligen Einsatzbereich ergeben. Im Mittelpunkt stehen die fachlichen Aufgaben der ausgeschriebenen Position sowie die dafür erforderlichen Kenntnisse, Qualifikationen und Erfahrungen. Neben dem eigentlichen Tätigkeitsprofil sind auch die organisatorischen Rahmenbedingungen, mögliche Einsatzbereiche und weitere für die Beschäftigung relevante Angaben Bestandteil dieser Ausschreibung. Die nachfolgende Beschreibung gibt einen ausführlichen Überblick über das tatsächliche Aufgabengebiet und die Erwartungen an Bewerberinnen und Bewerber. Sie dient dazu, die Position möglichst vollständig und nachvollziehbar darzustellen. Konkrete Aufgaben, Anforderungen und Arbeitsbedingungen Seit mehr als 200 Jahren ist Stahl der Werkstoff unserer Wahl. Wir bauen Brücken und Gebäude für öffentliche Auftraggeber und weltweite Konzerne. Unsere Entwicklung von einem Stahlbauunternehmen zu einem national und international agierenden Engineering-Unternehmen hat zu unserem umfassenden Produktportfolio geführt: Brückenbau – Stahlbau – Stahl- und Brückensanierungen – Systembrücken – Fördersysteme Die SEH ",
+   "prelim": 0
+  },
+  {
+   "refnr": "19192-261202-68486135-S",
+   "title": "Werkstudent Bauingenieurwesen (m/w/d)",
+   "employer": "SEH Engineering GmbH",
+   "city": "Duisburg",
+   "region": "NORDRHEIN_WESTFALEN",
+   "published": "2026-12-31",
+   "updated": "2026-12-31T07:13:42.878",
+   "apply_url": "https://baugpt.com/jobs/werkstudent-bauingenieurwesen-m-w-d-b4p23rst-alt?utm_source=agenturfuerarbeit&utm_medium=jobboard&utm_campaign=afa_jobs_xml",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-261202-68486135-S",
+   "posted_via": "baugpt.com/jobs",
+   "fulltime_flag": true,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "daten",
+    "entwicklung",
+    "software"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-31",
+   "description_excerpt": "Stellenangebot: Werkstudent Bauingenieurwesen (m/w/d) Arbeitgeber: SEH Engineering GmbH Arbeitsort: 47051 Duisburg Gesucht wird eine geeignete Fachkraft für die Position \"Werkstudent Bauingenieurwesen (m/w/d)\". Das Stellenangebot beschreibt ein konkretes Tätigkeitsfeld mit fachlichen Aufgaben, Verantwortlichkeiten und weiteren Anforderungen. Die ausgeschriebene Tätigkeit kann je nach Einsatzbereich praktische, technische, organisatorische, kaufmännische oder koordinierende Aufgaben beinhalten. Entscheidend für die konkrete Position sind die nachfolgend dargestellten Stelleninhalte. Zusätzlich zu den Aufgaben werden die erwarteten Qualifikationen sowie relevante Informationen zu den Arbeitsbedingungen und organisatorischen Voraussetzungen aufgeführt. Tätigkeiten, Qualifikationen und konkrete Rahmenbedingungen Seit mehr als 200 Jahren ist Stahl der Werkstoff unserer Wahl. Wir bauen Brücken und Gebäude für öffentliche Auftraggeber und weltweite Konzerne. Unsere Entwicklung von einem Stahlbauunternehmen zu einem national und international agierenden Engineering-Unternehmen hat zu unserem umfassenden Produktportfolio geführt: Brückenbau – Stahlbau – Stahl- und Brückensanierungen – Systembrücken – Fördersysteme Für unser Unternehmen Stahlbau Engineering GmbH suchen wir am Standort Duisburg zum nächstmöglichen Zeitpunkt einen Werkstudenten (m/w/d) zur Begleitung unserer Projekte im Brückenbau. Ihre Aufgaben * Unterstützung des Projektteams bei der Planung und Durchführung von anspru",
+   "prelim": 0
   },
   {
    "refnr": "13999-k53401.35506-S",
@@ -221,6 +277,32 @@
    "preferred_state": true,
    "first_seen": "2026-12-28",
    "description_excerpt": "Die Mischung machts Leben heißt, sich immer wieder neu zu erfinden, nicht stillzustehen und in Bewegung zu bleiben. Auch HF ist immer in Bewegung und bietet seinen Kunden als Weltmarktführer zukunftsweisende Lösungen und Produkte, die sie erfolgreich machen. Wir ermöglichen mit unserer Arbeit effiziente und ökologische Mischprozesse für Reifen, technische Gummiwaren und Spezialanwendungen. Ihre Aufgaben Mitarbeit an spannenden R&D-Projekten: Von der Konstruktion über praktische Versuche in unserem Technikum bis hin zur Analyse von Ergebnissen am PC - bei uns kannst du Deine Interessen einbringen und wertvolle Praxiserfahrung für Dein Studium sammeln Unterstützung beim Bau von Prototypen: Begleite die Entwicklung neuer Lösungen von der Idee bis zur Umsetzung Eigenverantwortliches Arbeiten: Übernimm spannende Aufgaben und bringe Deine Ideen aktiv ein Perspektive für deine Abschlussarbeit: Auf Wunsch bieten wir Dir die Möglichkeit, Deine Bachelor- oder Masterarbeit zu einem spannenden, praxisnahen Thema bei uns anzufertigen Ihr Profil Studium im Bereich Maschinenbau, Wirtschaftsingenieurwesen, Elektrotechnik, Mechatronik oder einer verwandten Fachrichtung Begeisterung für Themen wie Konstruktion, Verfahrenstechnik, Analytik oder praktische Versuchsdurchführung Gute Deutschkenntnisse in Wort und Schrift Selbstständige, strukturierte Arbeitsweise Unser Angebot Wir bieten unter anderem folgende Benefits: Spannende Projekte in einem innovativen Umfeld Praxisnahe Einblicke in die Ent",
+   "prelim": -2
+  },
+  {
+   "refnr": "20778-2405550-S",
+   "title": "Werkstudent im Bereich Nachhaltige Transformation (m/w/d)",
+   "employer": "SozialBank AG",
+   "city": "Köln",
+   "region": "NORDRHEIN_WESTFALEN",
+   "published": "2026-12-30",
+   "updated": "2026-12-30T17:31:33.638",
+   "apply_url": "https://www.sozialbank.de",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20778-2405550-S",
+   "posted_via": "SozialBank AG",
+   "fulltime_flag": false,
+   "topic_hits": [],
+   "core_hits_in_title": [],
+   "broad_hits": [
+    "daten"
+   ],
+   "broad_only": true,
+   "german_hard_required": false,
+   "german_b_level_mentioned": false,
+   "english_mentioned": false,
+   "preferred_state": true,
+   "first_seen": "2026-12-31",
+   "description_excerpt": "### Dein Herz schlägt für Zahlen, gute Prozesse und die Sozial\\- und Gesundheitswirtschaft? Die SozialGestaltung GmbH ist Teil der SozialFinanz Gruppe und seit vielen Jahren spezialisiert auf die komplexen Herausforderungen der Sozial\\- und Gesundheitswirtschaft. Mit einem interdisziplinären Team aus u.a. Pflege, Ökonomie, Finanz\\- und Immobilienwirtschaft begleiten wir Einrichtungen und Träger dabei, ökonomisch tragfähige und zugleich sozial verantwortliche Projekte zu realisieren. Gemeinsam mit unseren Schwestergesellschaften SozialFactoring und SozialBank unter dem Dach der SozialFinanz AG bieten wir ganzheitliche Beratung für langfristigen Erfolg und zukunftssichere Lösungen, die einen nachhaltigen Mehrwert schaffen. ### Diese Aufgaben begeistern dich: - Mitarbeit in Beratungsprojekten rund um Transformation, Nachhaltigkeit, Organisation, Prozesse, Fördermittel, Risikomanagement und Compliance. - Recherche, Analyse und strukturierte Aufbereitung von Daten und Informationen. - Unterstützung bei Berechnungen, Auswertungen und Wirtschaftlichkeitsbetrachtungen. - Mitwirkung an Konzepten, Präsentationen, Workshops und Kundenterminen. - Einbringen eigener Ideen und Zusammenarbeit mit verschiedenen Fachbereichen. ### Das bringst Du mit: - Du studierst beispielsweise BWL, VWL, Wirtschaftsingenieurwesen, Wirtschaftsinformatik, Business Analytics, oder einen vergleichbaren Studiengang. - Du arbeitest gerne analytisch, recherchierst sorgfältig und hast Freude an Daten, Berechnungen ",
    "prelim": -2
   },
   {
