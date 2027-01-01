@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31",
- "count": 17,
+ "generated": "2027-01-01",
+ "count": 9,
  "jobs": [
   {
    "refnr": "21119-2368658-S",
@@ -32,65 +32,6 @@
    "first_seen": "2026-12-30",
    "description_excerpt": "Du möchtest IT-Prozesse im Arbeitsalltag verbessern und KI gezielt einsetzen? Bei Vitolus unterstützt du uns dabei, wiederkehrende Supportanfragen effizienter zu bearbeiten und durch Automatisierung nachhaltig zu reduzieren. Was bieten wir dir - Viel Handlungsspielraum sowie die Möglichkeit, deine Ideen und Anregungen einzubringen und umzusetzen - Flache Hierarchien, offene Kommunikation - Individuelle Aufstiegsmöglichkeiten und fachspezifische Weiterbildungen - Probonio Sachbezug i.H.v. 30 € oder Wellpass Mitgliedschaft - Betriebliche Altersvorsorge mit 20 % AG-Zuschuss - Mitarbeiterrabatte bei über 150 Partnern - Zentrale Lage im Herzen Münchens mit sehr guter Anbindung ans MVV-Netz und moderne Büroräume - Jeden Freitag Kuchen für alle, Kaffeespezialitäten vom Barista, bezuschusstes Mittagessen, Snacks - Integration in ein motiviertes Team und feste Ansprechpartner vor Ort - Firmenevents (z. B. Sommerfeier und Weihnachtsfeier) Was erwartet dich - Du analysierst wiederkehrende IT-Supportanfragen und entwickelst Lösungen, um diese zu vereinfachen oder zu automatisieren. - Du optimierst Abläufe bei der Einrichtung und Verwaltung von Benutzerkonten, Zugängen und Berechtigungen unter Berücksichtigung der notwendigen Freigaben. - Du entwickelst einen KI-gestützten IT-Assistenten, der Standardfragen beantwortet und komplexere Anliegen an die IT weiterleitet. - Du setzt automatisierte Workflows um, testest sie im Arbeitsalltag und unterstützt die Mitarbeitenden bei der Nutzung. Was",
    "prelim": 14
-  },
-  {
-   "refnr": "10001-1004205487-S",
-   "title": "Werkstudent KI-Research & Enablement (m/w/d)",
-   "employer": "GOTEC Gorschlüter GmbH",
-   "city": "Wülfrath",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-27",
-   "updated": "2026-12-27T16:05:21.767",
-   "apply_url": "http://www.arbeitsagentur.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004205487-S",
-   "posted_via": "arbeitsagentur.de",
-   "fulltime_flag": null,
-   "topic_hits": [],
-   "core_hits_in_title": [
-    "ki"
-   ],
-   "broad_hits": [
-    "data",
-    "informatik"
-   ],
-   "broad_only": false,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-28",
-   "description_excerpt": "Die GOTEC Group ist ein internationaler Partner der Automobilindustrie in den Bereichen Oberflächenbeschichtung, Kunststoffspritzguss, Metallverarbeitung und Maschinenbau. Für unser IT-Team suchen wir einen Werkstudenten (m/w/d), der KI-Trends einordnet, neue Funktionen praktisch testet und unsere Mitarbeitenden beim Einsatz von KI unterstützt. **Werkstudent KI-Research & Enablement (m/w/d)** **Standort: Wülfrath / Hybrid am GOTEC-Hauptsitz und remote** **Ihre Aufgaben** - Sie verfolgen KI-Trends und neue Funktionen in Microsoft 365 Copilot und ChatGPT und zeigen auf, welche für GOTEC relevant sind. - Sie testen KI-Anwendungen anhand konkreter Arbeitsaufgaben, dokumentieren Nutzen und Grenzen und wirken an Pilot- und Umsetzungsprojekten mit. - Sie unterstützen gemeinsam mit unseren KI-Botschaftern Mitarbeitende bei Anwenderfragen und erstellen kurze Anleitungen, FAQs und Prompt-Beispiele. - Sie greifen Rückmeldungen aus dem Arbeitsalltag auf und entwickeln mit den Fachbereichen Vorschläge für KI-Anwendungsfälle. - Sie arbeiten sich in Microsoft Power Automate ein und setzen gemeinsam mit dem IT-Team mehrstufige Workflows für wiederkehrende Geschäftsprozesse um. **Ihr Profil** - Sie sind in einem Studiengang eingeschrieben, zum Beispiel in Informatik, Wirtschaftsinformatik, Data Science, Betriebswirtschaft oder einem vergleichbaren Fach. - Sie interessieren sich für generative KI und haben idealerweise bereits mit Microsoft 365 Copilot, ChatGPT oder vergleichbaren Anwendungen ",
-   "prelim": 9
-  },
-  {
-   "refnr": "12811-2403548-S",
-   "title": "Studentische Hilfskräfte in der Software-Entwicklung (m/w/d) - Werkstudierendent..., DSC Software AG",
-   "employer": "DSC Software AG",
-   "city": "Karlsruhe, Baden",
-   "region": "BADEN_WUERTTEMBERG",
-   "published": "2026-12-28",
-   "updated": "2026-12-28T17:37:32.681",
-   "apply_url": "https://www.finest-jobs.com/stellenanzeige/Studentische-Hilfskraefte-In-Der-Software-Entwickl-739915?cp=BA",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2403548-S",
-   "posted_via": "finest-jobs.com",
-   "fulltime_flag": false,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "c++",
-    "daten",
-    "entwicklung",
-    "informatik",
-    "software"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": true,
-   "preferred_state": true,
-   "first_seen": "2026-12-28",
-   "description_excerpt": "DSC SOFTWARE AG - Your Companion for Integrative PLM Unser Herz schlägt für Integration. Wir integrieren mit Begeisterung alle produktrelevanten Daten in die Unternehmensprozesse -- auf Basis von SAP. Gemeinsam mit unseren mehr als 1000 Kunden weltweit meistern wir als SAP-Partner die Herausforderungen der digitalen Transformation, sowohl im Produktentstehungsprozess als auch darüber hinaus. Dabei sind wir immer menschlich, partnerschaftlich und innovativ. Ein echter Companion eben. Nachhaltigkeit und gesellschaftliche Verantwortung stehen für uns im Mittelpunkt, um sowohl die Abläufe von Unternehmen als auch das Leben von Menschen zu verbessern. Dank der Unterstützung von DSC können sich unsere Kunden auf das Wesentliche konzentrieren: großartige Produkte und Services zu schaffen. Tag für Tag sind wir als Team von 195 Mitarbeitenden fasziniert von dem, was wir tun. Wir bleiben nie stehen und erschaffen ganz neue Möglichkeiten, die beeindrucken. Was dich ausmacht Du bist Student:in im Bereich (Wirtschafts-)Informatik, Maschinenbau, Elektrotechnik, Mechatronik oder einer vergleichbaren Fachrichtung Du kennst dich bereits mit einer oder mehrerer dieser Technologien aus: Java, Spring Boot, Docker, Kubernetes, React, Typescript, JavaScript, HTML, CSS, C++, C#, ABAP Du hast keine Scheu vor komplexen Systemen und es fällt dir leicht, neue Technologien, Programmiersprachen und Frameworks zu lernen Du beherrschst Deutsch und Englisch sicher in Wort und Schrift Du denkst strukturiert,",
-   "prelim": 2
   },
   {
    "refnr": "19192-261118-44136118-S",
@@ -202,81 +143,29 @@
    "prelim": -2
   },
   {
-   "refnr": "19192-260615-54441151-S",
-   "title": "Werkstudent (m/w/d) Bauingenieurwesen",
-   "employer": "Ingenieurbüro Funk",
-   "city": "Riedlingen, Württemberg",
-   "region": "BADEN_WUERTTEMBERG",
-   "published": "2026-12-28",
-   "updated": "2026-12-28T07:29:09.868",
-   "apply_url": "https://baugpt.com/jobs/werkstudent-m-w-d-bauingenieurwesen-pbqap1yx-alt?utm_source=agenturfuerarbeit&utm_medium=jobboard&utm_campaign=afa_jobs_xml",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19192-260615-54441151-S",
-   "posted_via": "baugpt.com/jobs",
-   "fulltime_flag": true,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "software"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-28",
-   "description_excerpt": "Stellenangebot: Werkstudent (m/w/d) Bauingenieurwesen Arbeitgeber: Ingenieurbüro Funk Arbeitsort: 88499 Riedlingen Vergütung: 28.500 € bis 43.100 € brutto pro Jahr Für die Position \"Werkstudent (m/w/d) Bauingenieurwesen\" wird eine Fachkraft gesucht, die die im weiteren Verlauf beschriebenen Tätigkeiten zuverlässig und fachgerecht übernimmt. Die Stelle umfasst konkrete operative und organisatorische Aufgaben sowie Verantwortlichkeiten, die sich aus dem jeweiligen Einsatzbereich ergeben. Im Mittelpunkt stehen die fachlichen Aufgaben der ausgeschriebenen Position sowie die dafür erforderlichen Kenntnisse, Qualifikationen und Erfahrungen. Neben dem eigentlichen Tätigkeitsprofil sind auch die organisatorischen Rahmenbedingungen, mögliche Einsatzbereiche und weitere für die Beschäftigung relevante Angaben Bestandteil dieser Ausschreibung. Die nachfolgende Beschreibung gibt einen ausführlichen Überblick über das tatsächliche Aufgabengebiet und die Erwartungen an Bewerberinnen und Bewerber. Sie dient dazu, die Position möglichst vollständig und nachvollziehbar darzustellen. Konkrete Aufgaben, Anforderungen und Arbeitsbedingungen Wir sind ein traditionsreiches Ingenieurbüro mit dem Firmensitz in Riedlingen/Baden-Württemberg. In lockerer Arbeitsatmosphäre sammelst Du gemeinsam mit unserem 25-köpfigen Team Erfahrungen in anspruchsvollen Infrastrukturprojekten. Wir decken ein breites Spektrum an Planungs- und Entwicklungsleistungen ab. Dabei legen wir Wert auf flache Hierarchien, kurze W",
-   "prelim": -2
-  },
-  {
-   "refnr": "12265-312758_JB5330794-S",
-   "title": "Werkstudent (m/w/d) Projektmanagement Aviation",
-   "employer": "FERCHAU GmbH GB Aviation München",
-   "city": "Garching bei München",
-   "region": "BAYERN",
-   "published": "2026-12-28",
-   "updated": "2026-12-28T07:42:42.881",
+   "refnr": "12265-527419_JB5333456-S",
+   "title": "Werkstudent (m/w/d) Business Operations & Projektkoordination",
+   "employer": "FERCHAU Contract GmbH Köln CONTRACT",
+   "city": "Köln",
+   "region": "NORDRHEIN_WESTFALEN",
+   "published": "2027-01-01",
+   "updated": "2027-01-01T08:25:57.129",
    "apply_url": "https://www.ferchau.de",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-312758_JB5330794-S",
+   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-527419_JB5333456-S",
    "posted_via": "FERCHAU Engineering GmbH",
    "fulltime_flag": true,
    "topic_hits": [],
    "core_hits_in_title": [],
    "broad_hits": [
-    "entwicklung"
+    "daten"
    ],
    "broad_only": true,
    "german_hard_required": false,
    "german_b_level_mentioned": false,
    "english_mentioned": false,
    "preferred_state": true,
-   "first_seen": "2026-12-28",
-   "description_excerpt": "Menschen und Technologien zu verbinden, den Perfect Match für unsere Kunden zu gestalten, immer die richtigen Expert:innen für die jeweilige Herausforderung zu finden - das ist unser Anspruch bei FERCHAU und dafür suchen wir dich: als ambitionierte:r Kolleg:in, der:die wie wir Technologien auf die nächste Stufe bringen möchte. Wir realisieren spannende Projekte für namhafte Kunden in der Luft- und Raumfahrtindustrie und sorgen für sichere und nachhaltige Technologielösungen. Als Studierende:r unterstützt du deine Kolleg:innen mit aktuellem Hochschulwissen und bringst dich mit deinem Know-how ein. ## Werkstudent (m/w/d) Projektmanagement Aviation **Das sind deine Aufgaben in unserem Team** * Projektmanagement im Bereich Engineering und IT für die Luft- und Raumfahrtbranche * Organisation von Events * Besuch von Karrieremessen an Hochschulen und Universitäten * Unterstützung des Project-Management-Office **Das sind deine Perspektiven für die Zukunft** * Faszinierende und wegweisende Entwicklung von technologischen Lösungen für die Verteidigung und Sicherheit in der Luft- und Raumfahrtbranche * Die Möglichkeit, sich in einem talentierten und internationalen Team zu entfalten * Sehr gute Vereinbarkeit von Familie, Privatem und Beruf durch flexible Arbeitszeitmodelle mit bis zu 2 mobilen Arbeitstagen pro Woche * Karriereperspektiven und individuelle Weiterentwicklung innerhalb unseres Teams durch verschiedene Institute: u.a. Trainings in Soft- und Hardskills sowie vorgefertigte te",
-   "prelim": -2
-  },
-  {
-   "refnr": "12811-2403820-S",
-   "title": "Werkstudent Forschung & Entwicklung (m/w/d), Freudenberg",
-   "employer": "Harburg-Freudenberger Maschinenbau GmbH",
-   "city": "Freudenberg, Westfalen",
-   "region": "NORDRHEIN_WESTFALEN",
-   "published": "2026-12-28",
-   "updated": "2026-12-28T17:37:11.383",
-   "apply_url": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-Forschung-Amp-Entwicklung-D-1331094?cp=BA",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2403820-S",
-   "posted_via": "finest-jobs.com",
-   "fulltime_flag": false,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-28",
-   "description_excerpt": "Die Mischung machts Leben heißt, sich immer wieder neu zu erfinden, nicht stillzustehen und in Bewegung zu bleiben. Auch HF ist immer in Bewegung und bietet seinen Kunden als Weltmarktführer zukunftsweisende Lösungen und Produkte, die sie erfolgreich machen. Wir ermöglichen mit unserer Arbeit effiziente und ökologische Mischprozesse für Reifen, technische Gummiwaren und Spezialanwendungen. Ihre Aufgaben Mitarbeit an spannenden R&D-Projekten: Von der Konstruktion über praktische Versuche in unserem Technikum bis hin zur Analyse von Ergebnissen am PC - bei uns kannst du Deine Interessen einbringen und wertvolle Praxiserfahrung für Dein Studium sammeln Unterstützung beim Bau von Prototypen: Begleite die Entwicklung neuer Lösungen von der Idee bis zur Umsetzung Eigenverantwortliches Arbeiten: Übernimm spannende Aufgaben und bringe Deine Ideen aktiv ein Perspektive für deine Abschlussarbeit: Auf Wunsch bieten wir Dir die Möglichkeit, Deine Bachelor- oder Masterarbeit zu einem spannenden, praxisnahen Thema bei uns anzufertigen Ihr Profil Studium im Bereich Maschinenbau, Wirtschaftsingenieurwesen, Elektrotechnik, Mechatronik oder einer verwandten Fachrichtung Begeisterung für Themen wie Konstruktion, Verfahrenstechnik, Analytik oder praktische Versuchsdurchführung Gute Deutschkenntnisse in Wort und Schrift Selbstständige, strukturierte Arbeitsweise Unser Angebot Wir bieten unter anderem folgende Benefits: Spannende Projekte in einem innovativen Umfeld Praxisnahe Einblicke in die Ent",
+   "first_seen": "2027-01-01",
+   "description_excerpt": "Menschen und Technologien zu verbinden, den Perfect Match für unsere Kunden zu gestalten, immer die richtigen Expert:innen für die jeweilige Herausforderung zu finden - das ist unser Anspruch bei FERCHAU und dafür suchen wir dich als Werkstudent:in, der:die unser Team in der Niederlassung Köln CONTRACT optimal supportet. Als Studierende:r unterstützt du deine Kolleg:innen mit aktuellem Hochschulwissen und bringst dich mit deinem Know-how ein. MAKE THE DIFFERENCE - join our team! ## Werkstudent (m/w/d) Business Operations & Projektkoordination **Deine Aufgaben** * Du unterstützt bei der Prüfung, Erstellung und Nachverfolgung von Verträgen, Bestellungen und weiteren projektbezogenen Unterlagen * Du bist Ansprechpartner:in für unsere externen Berater:innen bei organisatorischen Fragestellungen und unterstützt bei der Betreuung während des Projekteinsatzes * Du unterstützt bei der Planung, Vorbereitung und Nachbereitung von internen Workshops, Meetings und Veranstaltungen * Du pflegst und aktualisierst projekt- und vertragsrelevante Daten in unseren Systemen und sorgst für eine hohe Datenqualität * Du arbeitest eng mit den Bereichen Vertrieb, Recruiting, Finance, HR und Legal zusammen und unterstützt bei der Abstimmung bereichsübergreifender Themen **Deine Benefits bei uns** * Flexible Arbeitszeitgestaltung durch Gleitzeitregelungen * Möglichkeit zur Übernahme von Verantwortung, Einbringung eigener Ideen und aktiver Mitgestaltung * Einblicke in das IT-Projektmanagement sowie Aufb",
    "prelim": -2
   },
   {
@@ -332,84 +221,6 @@
    "prelim": -2
   },
   {
-   "refnr": "12811-2403327-S",
-   "title": "Werkstudent im Wasserbau (m/w/d), Dorsch Engineers - München",
-   "employer": "Dorsch Engineers GmbH",
-   "city": "München",
-   "region": "BAYERN",
-   "published": "2026-12-28",
-   "updated": "2026-12-28T17:37:32.580",
-   "apply_url": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-Im-Wasserbau-D-1353936?cp=BA",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2403327-S",
-   "posted_via": "finest-jobs.com",
-   "fulltime_flag": false,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-28",
-   "description_excerpt": "Wir lassen Visionen wahr werden ... Dorsch Engineers GmbH vereint Fachkompetenz und umfassende Erfahrung in der Entwicklung technischer Infrastruktur und urbaner Lösungskonzepte. Wir sind in der Lage, Projekte in allen Lebenszyklen verantwortungsbewusst zu planen und kompetent zu betreuen. Unseren Fokus legen wir dabei vor allem auf die Fachgebiete Wasser und Umwelt, Transport und Luftverkehr-Airports, Innovative Planung, Architektur und Hochbau sowie Technische Gebäudeausrüstung. Dorsch Engineers ist Teil der Dorsch Europe, die mit gut 1.500 Mitarbeitenden an 26 Standorten zu den großen Ingenieurdienstleistern in Europa gehört. Unser Fachbereich Wasserbau verantwortet Planungsleistungen von Neubauten und Instandsetzungen wasserbaulicher Anlagen an Binnenwasserstraßen (Schleusen, Wehre, Hafen- und Stauanlagen, etc.) für den Hochwasserschutz (Hochwasserschutzwände, Rückhaltebecken, Pumpwerke, Deiche, Flutpolder, etc.) und die Wasserkraft. An vielen Gewässern in Deutschland, wie z.B. dem Neckar, Rhein, Donau oder Rhein-Herne-Kanal, sind unsere prominenten Wasserbauprojekte anzutreffen. Diese umfassen teilweise Bausummen im dreistelligen Millionenbereich. Zur Verstärkung unseres Wasserbau-Teams suchen wir Sie am Standort München. Ihre Aufgaben Unterstützung unserer Ingenieure bei projektbezogenen Aufgaben wie z.B. Erstellen von Ausschreibungsunterlagen, statischen Berechnungen oder Erarbeiten von konstruktiven Lösungen in spannenden multidisziplinären Wasserbauprojekten Aktive B",
-   "prelim": -2
-  },
-  {
-   "refnr": "12811-2402016-S",
-   "title": "Werkstudent*in Kundenservice & Marktkommunikation (w/m/d), Stadtwerke Springe",
-   "employer": "Stadtwerke Springe GmbH",
-   "city": "Springe, Deister",
-   "region": "NIEDERSACHSEN",
-   "published": "2026-12-28",
-   "updated": "2026-12-21T17:33:04.201",
-   "apply_url": "https://www.finest-jobs.com/stellenanzeige/Werkstudentin-Kundenservice-Amp-Marktkommunikation-1352267?cp=BA",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2402016-S",
-   "posted_via": "finest-jobs.com",
-   "fulltime_flag": false,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": true,
-   "first_seen": "2026-12-28",
-   "description_excerpt": "Werkstudent*in Kundenservice & Marktkommunikation (w/m/d) Wir gestalten die nachhaltige und digitale Energiewelt für morgen. Deine Aufgaben Betreue unsere Kund*innen persönlich, telefonisch und schriftlich Unterstütze bei der Erstellung von Energie- und Wasserabrechnungen Pflege Kunden- und Vertragsdaten in unseren IT-Systemen Analysiere bestehende Abläufe und bringe Ideen ein, um unsere Prozesse weiterzuentwickeln Das bringst Du mit Immatrikulation in einem betriebswirtschaftlichen oder vergleichbaren Studiengang Strukturierte, zuverlässige und eigenverantwortliche Arbeitsweise Sicherer Umgang mit IT-Systemen und digitalen Anwendungen Kundenorientiertes Auftreten sowie ausgeprägte Kommunikationsstärke und Teamfähigkeit 6 Gründe für Stadtwerke Springe Flexible Arbeitszeiten: Vereinbare dein Studium optimal mit deiner Praxiserfahrung bei uns durch Gleitzeit und Mobiles Arbeiten Faire Vergütung: Attraktive Bezahlung für deine wertvolle Mitarbeit Boost für deine Karriere: Sammle praxisnahe Erfahrungen und entdecke vielfältige Entwicklungsmöglichkeiten Unterstützung im Studienalltag: Nutze unser Beratungsangebot für eine gute Work-Life-Balance (nilo) Mobil zur Arbeit: Profitiere vom Zuschuss zum Deutschlandticket für deinen täglichen Weg zu uns Fitness nebenbei: Halte dich fit mit unserer Hansefit-Mitgliedschaft Das sind wir Die Stadtwerke Springe GmbH sind Grundversorger für Strom und Gas in der niedersächsischen Stadt Springe und betreiben drei Nahwärmenetze. Der Fokus des mehr",
-   "prelim": -2
-  },
-  {
-   "refnr": "12811-2403881-S",
-   "title": "Werkstudent (m/w/d) Foundation IT Operations & Projects, Stuttgart OL2",
-   "employer": "Lapp Service GmbH",
-   "city": "Stuttgart",
-   "region": "BADEN_WUERTTEMBERG",
-   "published": "2026-12-28",
-   "updated": "2026-12-28T17:37:19.459",
-   "apply_url": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-D-Foundation-It-Operations-Amp-Project-1246367?cp=BA",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2403881-S",
-   "posted_via": "finest-jobs.com",
-   "fulltime_flag": false,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "informatik"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": true,
-   "preferred_state": true,
-   "first_seen": "2026-12-28",
-   "description_excerpt": "LAPP Wir bei LAPP sind ein Familienunternehmen mit Hauptsitz in Stuttgart und führend in der Kabel- und Verbindungstechnologie. Gegründet 1959, befinden wir uns bis heute vollständig in Familienbesitz. Mit rund 5.700 Mitarbeitenden sind wir in über 80 Ländern aktiv - global vernetzt und regional verwurzelt. Arbeiten bei LAPP bedeutet mehr: Hier treffen Erfindergeist und Machermentalität auf gelebte Werte und Tradition. Wir bieten allen Mitarbeitenden den Freiraum, sich weiterzuentwickeln und neue Chancen zu ergreifen. Flexibilität und Eigenverantwortung sind uns genauso wichtig wie eine familienfreundliche Arbeitsumgebung. Wir schätzen alle Kolleginnen und Kollegen mit ihren Talenten, Ideen und Facetten. Denn jeder persönliche Beitrag zählt, um gemeinsam die Bedürfnisse unserer Kunden aus verschiedenen Branchen zu erfüllen. Zusammen halten wir so die Industrie am Leben: alive by LAPP - alive by YOU! Das sind Ihre Aufgaben Mitarbeit in IT-Projekten und Ausschreibungen (RFPs) (z. B. ServiceDesk, ServiceNow, Device as a Service, Managed NOC) Strukturierung und Dokumentation von Projekt- und Prozessinhalten Mitwirkung bei Governance- und Compliance-Themen (Hardware-Prozesse, ISMS-Dokumentation, Audit-Vorbereitung) Erstellung und Pflege von Wissensdatenbanken (Confluence, Knowledge-Base für ServiceNow) Erstellung von Präsentationen und Entscheidungsvorlagen (für Management-Runden, Community Calls, interne Kommunikation) Begleitung interner Tech Adoption Initiativen (z. B. Copilot ",
-   "prelim": -2
-  },
-  {
    "refnr": "12288-5035710809-S",
    "title": "Werkstudent Vertriebsinnendienst (m/w/d)",
    "employer": "DIS AG Germany",
@@ -435,32 +246,6 @@
    "first_seen": "2026-12-30",
    "description_excerpt": "Werkstudent (m/w/d) im Vertriebsinnendienst – Gestalte die Zukunft des Recruitings mit! Standort: Chemnitz Starttermin: 01.01.2027 Arbeitszeit: Flexibel neben dem Studium mit bis zu 20 Stunden pro Woche Du möchtest neben deinem Studium nicht nur Kaffee kochen und Unterlagen sortieren, sondern aktiv mitwirken und eigene Ideen einbringen? Du interessierst dich für Vertrieb, hast Spaß am Umgang mit Menschen und Zahlen und bist neugierig auf moderne KI-Anwendungen? Dann bist du bei der DIS AG in Chemnitz genau richtig! Als einer der führenden Personaldienstleister verbinden wir qualifizierte Talente mit namhaften Unternehmen. Bei uns erhältst du spannende Einblicke in die Vertriebswelt und kannst hautnah erleben, wie modernes Recruiting funktioniert. Dabei bist du von Anfang an Teil des Geschehens und hast die Möglichkeit, eigene Erfahrungen zu sammeln und die Zukunft des Vertriebs aktiv mitzugestalten. Deine Aufgaben Kein Tag ist wie der andere! Du unterstützt unser Vertriebsteam im Innendienst und bringst frische Ideen in unseren Alltag: Potenziale aufdecken: Du spürst aktuelle Chancen bei unseren Bestandskunden auf und identifizierst spannende Neukunden. Smart Matching mit KI: Du nutzt moderne KI-Tools, um Kandidatenprofile blitzschnell und passgenau mit den Anforderungen unserer Kunden zu matchen. Markt-Insider werden: Durch deine Markt- und Wettbewerbsanalysen weißt du immer genau, wo die Trends von morgen liegen. Kunden begeistern: Du steigst in die aktive Kundenansprache e",
    "prelim": -4
-  },
-  {
-   "refnr": "12811-2404211-S",
-   "title": "Werkstudent - HORBACH Wirtschaftsberatung Chemnitz, Horbach Wirtschaftsberatung Chemnitz",
-   "employer": "Horbach Wirtschaftsberatung Chemnitz",
-   "city": "Chemnitz, Sachsen",
-   "region": "SACHSEN",
-   "published": "2026-12-28",
-   "updated": "2026-12-28T17:36:21.459",
-   "apply_url": "https://www.finest-jobs.com/stellenanzeige/Werkstudent-Horbach-Wirtschaftsberatung-Chemnitz-1189967?cp=BA",
-   "arbeitsagentur_url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2404211-S",
-   "posted_via": "finest-jobs.com",
-   "fulltime_flag": true,
-   "topic_hits": [],
-   "core_hits_in_title": [],
-   "broad_hits": [
-    "entwicklung"
-   ],
-   "broad_only": true,
-   "german_hard_required": false,
-   "german_b_level_mentioned": false,
-   "english_mentioned": false,
-   "preferred_state": false,
-   "first_seen": "2026-12-28",
-   "description_excerpt": "Warum dein Nebenjob bei HORBACH? Ganz einfach: Wir setzen auf Offenheit, Ehrlichkeit und Transparenz. Bei uns weißt du von Anfang an, was dich erwartet &ndash; sowohl fachlich als auch finanziell. Du möchtest nicht nur studieren, sondern gleichzeitig echte Praxiserfahrung sammeln und dabei schon im Studium finanziell unabhängig sein? Bei uns kombinierst du dein Studium mit spannenden Einblicken in die Finanzberatung und Finanzplanung. Deine Aufgaben: Unterstützung im Vertrieb & in der Kundenberatung Mitarbeit bei der Entwicklung von Finanz- und Versicherungskonzepten Analyse wirtschaftlicher Fragestellungen für Privat- und Geschäftskunden Aufbau von Beratungskompetenz und Menschenkenntnis Dein Profil: Allgemeine Hochschulreife oder Fachhochschulreife Interesse an Wirtschaft, Finanzen und Vertrieb Kommunikationsstärke & Teamgeist Eigeninitiative und Leistungsbereitschaft Das bieten wir dir: Transparenz bei der Vergütung: Neben einer festen Vergütung erhältst du eine leistungsbezogene, nach oben offene Vergütung &ndash; klar und fair geregelt. Finanzielle Unabhängigkeit: Schon während des Studiums kannst du überdurchschnittlich verdienen. Praxisnähe statt grauer Theorie: Du arbeitest direkt in Beratungsprozessen mit und lernst, wie Finanz- und Versicherungslösungen in der Realität aussehen. Persönliche Betreuung: Erfahrene Mentoren begleiten dich individuell. Flexibilität: Homeoffice und freie Zeiteinteilung sind möglich &ndash; dein Studium und Privatleben bleiben im Gleichgew",
-   "prelim": -5
   }
  ]
 }
